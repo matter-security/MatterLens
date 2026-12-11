@@ -1,0 +1,26 @@
+# Xiaomi Home Android app under test. The APKs are not committed; they are
+# kept in `local_dir` (under the ignored workspace/).
+
+package = "com.xiaomi.smarthome"
+version_name = "11.9.704"
+version_code = 11090704
+min_sdk = 24
+target_sdk = 36
+abis = ["arm64-v8a"]
+source = "Google Play install on a test phone (last updated 2026-11-09), pulled with adb on 2026-11-16"
+
+local_dir = "workspace/xiaomi/apks/11.9.704"
+# Split app: install the original splits together (keeps the vendor signature).
+install = ["splits/base.apk", "splits/split_config.arm64_v8a.apk"]
+# For JADX: the splits merged into one unsigned APK with `apkeditor m`.
+analysis_apk = "merged.apk"
+
+[sha256]
+"splits/base.apk" = "2325d803d92255dace0c8126793d9d92afe8d6df3e6b1d6ec2067ba11b943a01"
+"splits/split_config.arm64_v8a.apk" = "b412cb787416c11ae86f93c7b5e38ba4d35a76f83761a7375236a9586c284be8"
+"merged.apk" = "c4522d35feb13b318f2ebccd5429657443cd447fa233608621612292c22cc68f"
+
+[requirements]
+# Adding a Matter device through the hub needs the phone on the hub's Wi-Fi
+# name (xiaomi-notes.md). The name itself is local: [network] wifi_ssid in the testbed.
+wifi_name_matches_hub = true

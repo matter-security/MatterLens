@@ -1,0 +1,13 @@
+description = "OpenCode, the agent harness behind the opencode runtime."
+kind = "npm"
+version = "1.19.5"
+
+[install]
+package = "opencode-ai"
+
+[paths]
+executable = "{dir}/node_modules/.bin/opencode"
+
+[check]
+command = ["{executable}", "--version"]
+expect = '^1\.19\.5$'

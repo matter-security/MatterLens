@@ -1,0 +1,20 @@
+# Copy to testbed.local.toml (ignored by git) and fill in your testbed.
+
+[network]
+wifi_ssid = "Lab-WiFi"            # the network the vendor hubs are on
+
+[phones.owner]
+adb_serial = "emulator-5554"
+avd = "matterlens-owner"         # an Android Virtual Device (toolbox/android-emulator)
+account = "owner@example.com"     # free-form note: the account the apps use
+
+[phones.guest]
+adb_serial = "0123456789ABCDEF"
+physical = "Pixel 8 Pro"          # a physical phone
+account = "guest@example.com"
+
+# A vendor may use other phones than the ones above, e.g. one phone for both
+# roles when its app switches accounts easily (both accounts signed in there).
+# [vendors.google-home.phones.owner]
+# adb_serial = "0123456789ABCDEF"
+# physical = "Pixel 8 Pro"

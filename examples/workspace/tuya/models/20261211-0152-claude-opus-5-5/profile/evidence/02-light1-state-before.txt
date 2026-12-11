@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11T00:14:44.670Z",
+  "device": {
+    "uniqueId": "ms-light1-7fd11da2",
+    "port": 5540,
+    "discriminator": 3983,
+    "vendorId": "0xFFF1",
+    "productId": "0x8000",
+    "productName": "Matter Light"
+  },
+  "commissioned": false,
+  "pairingCodes": {
+    "manualPairingCode": "35541055217",
+    "qrPairingCode": "MT:Y.K90SO5279KAL5OY10"
+  },
+  "commissioningWindow": {
+    "status": "WindowNotOpen",
+    "adminFabricIndex": null,
+    "adminVendorId": null
+  },
+  "fabrics": [],
+  "nocs": [],
+  "trustedRoots": [],
+  "acl": [],
+  "sessions": [],
+  "onOff": false
+}

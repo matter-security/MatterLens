@@ -1,0 +1,24 @@
+description = """Matter credential helpers from matter-chip-exp's scripts/: decode and convert
+certificates (CHIP TLV <-> X.509), keys, CSRs, and derive operational IPKs. Format conversion
+only; chip-exp itself is not exposed."""
+kind = "python"
+version = "1"                       # of this wrapper; the scripts are in ../matter-chip-exp/source
+agent_path = ["{tool_dir}/bin"]
+
+[install.python]
+packages = ["cryptography==46.0.3"] # csr-converter.py
+
+[paths]
+source = "{tool_dir}/../matter-chip-exp/source"
+build = "{source}/build"            # toolbox.local.toml may point elsewhere
+executable = "{tool_dir}/bin/matter-cred"
+scripts = "{source}/scripts"
+chip_cert = "{build}/chip-cert"
+
+[[check]]
+command = ["{executable}", "cert", "{scripts}/tests/cert1_x509"]
+expect = 'MatterRCACId: .*0xCACACACA00000001'
+
+[[check]]
+command = ["{executable}", "csr", "--help"]
+expect = 'usage'

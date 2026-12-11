@@ -1,0 +1,2 @@
+[{"label":"O-role-to-CM","api":"m.life.group.member.update","v":"4.0","post":{"memberId":318294433,"name":"Guest","role":0}},
+ {"label":"O-members-after-CM","api":"m.life.group.member.get","v":"3.0","post":{"groupId":"32987xxxx"}}]

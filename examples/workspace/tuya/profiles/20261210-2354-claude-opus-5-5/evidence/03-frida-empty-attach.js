@@ -1,0 +1,1 @@
+send("alive " + Process.id);

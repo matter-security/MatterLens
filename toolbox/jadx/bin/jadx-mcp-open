@@ -1,0 +1,50 @@
+#!/bin/sh
+# Open an APK in JADX-GUI for the JADX AI MCP plugin, with the window hidden.
+#
+#   jadx-mcp-open <apk>     start JADX-GUI on <apk>, wait until the plugin
+#                           serves the project on port 8650, then hide it
+#   jadx-mcp-open --show    bring the hidden window back
+#   jadx-mcp-open --close   quit it
+set -eu
+PORT=8650
+here="$(cd "$(dirname "$0")/.." && pwd)"
+root="${MATTERLENS_TOOLS_DIR:-$(cd "$here/../.." && pwd)/.tools}"
+gui="$(ls "$root"/jadx/*/bin/jadx-gui 2>/dev/null | sort -V | tail -1)"
+[ -n "$gui" ] || { echo "JADX is not installed; run: matterlens setup jadx" >&2; exit 1; }
+
+# Any JADX-GUI, also one started some other way (its launcher always passes
+# -Djadx.launchScript.path); only one can hold the plugin's port.
+pid() { pgrep -f "jadx.launchScript.path=.*jadx-gui" | head -1; }
+set_visible() {
+  osascript -e "tell application \"System Events\" to set visible of (first process whose unix id is $1) to $2" >/dev/null
+}
+
+case "${1:-}" in
+  --show)  p="$(pid)"; [ -n "$p" ] || { echo "JADX-GUI is not running" >&2; exit 1; }; set_visible "$p" true; exit ;;
+  --close) p="$(pid)"; [ -n "$p" ] && kill "$p"; exit 0 ;;
+  ""|-*)   sed -n '2,8p' "$0"; exit 1 ;;
+esac
+
+apk="$1"
+[ -f "$apk" ] || { echo "no such file: $apk" >&2; exit 1; }
+if [ -n "$(pid)" ] || curl -s -m 2 -o /dev/null "http://127.0.0.1:$PORT/health"; then
+  echo "JADX-GUI (or something else) already uses port $PORT; close it first: $0 --close" >&2
+  exit 1
+fi
+
+# apple.awt.UIElement: no Dock icon and no app switcher entry.
+JADX_GUI_OPTS="${JADX_GUI_OPTS:-} -Dapple.awt.UIElement=true" \
+  nohup "$gui" "$apk" > "${TMPDIR:-/tmp}/jadx-mcp-open.log" 2>&1 &
+
+# The plugin answers /health before the APK is fully loaded; wait until it
+# returns the project's main activity (large apps take minutes).
+i=0
+until curl -sf -m 30 -o /dev/null "http://127.0.0.1:$PORT/main-activity"; do
+  i=$((i + 1))
+  [ $i -le 300 ] || { echo "JADX AI MCP plugin did not answer on port $PORT" >&2; exit 1; }
+  sleep 2
+done
+p="$(pid)"
+[ -n "$p" ] || { echo "JADX-GUI exited; see ${TMPDIR:-/tmp}/jadx-mcp-open.log" >&2; exit 1; }
+set_visible "$p" false
+echo "JADX-GUI is serving $(basename "$apk") on port $PORT (window hidden; --show to see it)"

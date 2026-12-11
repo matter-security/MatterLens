@@ -1,0 +1,26 @@
+# Homey Android app under test. The APKs are not committed; they are kept in
+# `local_dir` (under the ignored workspace/).
+
+package = "app.homey"
+version_name = "10.1.4"
+version_code = 2144
+min_sdk = 32
+target_sdk = 36
+abis = ["arm64-v8a"]
+source = "Google Play install on a test phone (last updated 2026-11-08), pulled with adb on 2026-12-01"
+
+local_dir = "workspace/homey/apks/10.1.4"
+install = ["splits/base.apk", "splits/split_config.arm64_v8a.apk", "splits/split_config.es.apk", "splits/split_config.xxhdpi.apk"]
+# React Native: the app logic is Hermes bytecode in assets/index.android.bundle
+# (JADX shows only the native shell). Google Play's PairIP license check
+# (libpairipcore.so) stops the app unless Google Play installed and licensed
+# it, so it does not run on the Google APIs emulator.
+# For JADX: the splits merged into one unsigned APK with `apkeditor m`.
+analysis_apk = "merged.apk"
+
+[sha256]
+"splits/base.apk" = "7c5ff0d2562d3a4be5f453fbffb8a0b76d6593a2f3710db83aa4b2865ee1a04c"
+"splits/split_config.arm64_v8a.apk" = "514dc567543b237dca06e000931160010b1802a40d968f9411184b30c494f5f8"
+"splits/split_config.es.apk" = "73c4a6c74da00a01d42903f366190fdec6f2dbc5994c0d1640e89fcba9bf7a47"
+"splits/split_config.xxhdpi.apk" = "e1035c8ccaedc16d4c4cf9eb5afa3aede6c2b8aa7147c45c053b762b3c67723c"
+"merged.apk" = "ccea9749a4c092c6e0c6d2a8e31264f0cafab28690210f842d357676bb4563cb"

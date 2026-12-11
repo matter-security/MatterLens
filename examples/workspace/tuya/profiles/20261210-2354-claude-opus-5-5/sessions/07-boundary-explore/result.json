@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Session 07 is done. The main blocker from earlier sessions is gone: Frida works if the app is spawned (`frida -f`) and the Java hooks start after 20 s. Attaching to a running app still gets it killed. Through that, I read the app's API traffic in plain text and sent requests through the app's own signing and encryption, as both the owner and the guest. All Tuya clients sign and encrypt this way, so these requests look like ordinary app traffic to the cloud.\n\n**Where the cloud enforces roles**\n\n| Request | Owner | Administrator | Common Member | Removed guest |\n|---|---|---|---|---|\n| Controller NOC (`noc.issue type=2`) | yes | yes | yes | refused |\n| Device NOC (`noc.issue type=1`) | yes | yes | refused | refused |\n| Commissioning passcode | yes | yes | refused | refused |\n| ACL list, shared-device NOC chain | yes | yes | yes | refused |\n\n**Credential findings**\n- **Controller NOC:** the cloud signs whatever public key it is sent, including one generated on the Mac that no phone holds. The node id comes from the account and home, not the key. The cert is X.509, valid only 2 hours.\n- **Role in the CAT:** the CAT version tracks the role: 0xDC54E575 for owner and Administrator, 0xDC54E594 for Common Member. Neither CAT appears in the device ACLs.\n- **Device NOC:** the cloud signs any node id the caller writes in, including the owner's controller node 0x0CA280D2, a device's node id, 0 and 2^64−1. These certs are valid 20 years. With `needCat:true` it adds CAT 0xFD90BCD6, which is exactly the CAT every device ACL grants Administer. The Administrator guest got such a cert for the owner's node id. None of these certificates were used.\n- **Home scope:** the cloud checks the `gid` in the request body against the caller's homes; a home they're not in gets `PERMISSION_DENIED`.\n- **Separate roots per home:** each home has its own root key and fabric id, but every root carries the same id, 0xCACACACA00000001. The fabric id (40241093) is not the home gid (32987xxxx).\n- **Passcode in clear:** the commissioning passcode comes back in clear text, and owner and Administrator get the same value.\n\n**Correction to sessions 05/06:** they concluded that no phone changes a device's ACL when a guest leaves or re-joins. That no longer holds. During this session's app restarts, the owner's app rewrote both device ACLs and dropped the re-joined guest's node. The guest was still a member at that point. The rewrite happened because the cloud's ACL list no longer included the guest. I couldn't find what briefly put the guest's node back into that list afterwards: none of the eight guest requests I tested did. It's recorded as an open question.\n\n**Testbed now**\n- The guest is back as Administrator, named \"Guest\", with the same member id. Re-joining needed an invitation code, because the account invitation never appeared in the guest's app.\n- Neither device's ACL lists the guest any more, and the cloud still marks the guest `control:false`, so its app doesn't connect to the devices.\n- No Frida session is running; both apps are on their home pages.\n\n`end.json` is set to `continue`. Still to do: checking whether `node.alloc` gives a new node id on each call, and what puts a member back into the cloud's ACL list. Watching that may need hooks that start earlier than 20 s after launch.\n\nFiles are in the profile directory:\n- boundary.md\n- cloud-api.md\n- chip-sdk.md\n- scenarios/owner-remove-guest.md\n- journal.md\n- work/tool-notes.md\n- evidence/07-*",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 1891.306,
+  "steps": 171,
+  "tool_calls": 196,
+  "usage": {
+    "input_tokens": 334,
+    "output_tokens": 85506,
+    "reasoning_tokens": 23176,
+    "cache_read_tokens": 33232015,
+    "cache_write_tokens": 277040,
+    "cost_usd": 10.574178999999996
+  },
+  "error": null
+}

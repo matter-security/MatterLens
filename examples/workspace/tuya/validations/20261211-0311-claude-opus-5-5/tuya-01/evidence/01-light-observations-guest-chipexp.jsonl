@@ -1,0 +1,5 @@
+[MATTERLENS] MARK 2026-12-11T03:20:06+00:00 guest-chipexp-after-removal
+{"schemaVersion":1,"timestamp":"2026-12-11T03:20:10.154Z","event":"session.opened","data":{"name":"@1:ca280d2•441d","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T03:20:16.513Z","event":"session.opened","data":{"name":"@1:ca280d2•441e","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T03:20:16.536Z","event":"endpoint.on_off_changed","data":{"value":true}}
+{"schemaVersion":1,"timestamp":"2026-12-11T03:20:17.037Z","event":"session.opened","data":{"name":"@1:ca280d2•441f","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}

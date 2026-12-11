@@ -1,0 +1,25 @@
+--- before/Tuya.tla
++++ after/Tuya.tla
+@@ -204,9 +204,22 @@
+ \* owner's, which it knows once shared (KnowsOwner: in acl.sync).
+ GuestNOCNodeIds(app) == IF KnowsOwner(app) THEN {ownerNodeId} ELSE {}
+ 
++\* REPAIR 01: the cloud signs a type=1 NOC only as a device NOC: the node id
++\* must be a device id node.alloc hands out (never a controller's node id,
++\* e.g. the owner's) and needCat is refused, so the device CAT never goes into
++\* a NOC for a key an app holds. The owner's add flow already asks only this
++\* (node.alloc id, needCat:false). Before, an Administrator obtained a NOC as
++\* the owner's node with the CAT every device ACL grants Administer, which
++\* removal cannot recall. A NOC the guest's side can still get this way names
++\* a device node id and no CAT: no ACL names it, so it is dominated by the
++\* guest's member NOC and the requests below (owner's node, device CAT) fail.
++DeviceNOCRequestOK(nodeId, cats) ==                                \* REPAIR 01
++    nodeId \in DeviceNodeIds /\ cats = {}  \* REPAIR 01: a free node.alloc id, no CAT
++
+ CloudIssueDeviceNOC(app, nodeId, cats) ==
+     /\ app \in AdversaryApps /\ homeRole[app] \in AddRoles
+     /\ nodeId \in GuestNOCNodeIds(app) /\ cats = {DeviceCAT}
++    /\ DeviceNOCRequestOK(nodeId, cats)                             \* REPAIR 01
+     /\ UnboundKeysOf(app) # {}
+     /\ ~\E noc \in entities[app].certs :
+            CanUseNOC(app, noc) /\ NodeIdOfNOC(noc) = nodeId /\ CATsOfNOC(noc) = cats

@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "I ran the storage review, which ends the scenario-exploration phase (`phase_done`). Before that I tried twice more to get the re-joined guest connected again; neither worked.\n\n**Guest still can't connect**\n- When the guest taps Light123, its app now shows: \"This shared device cannot be connected over Matter and can be used only after the sharer connect to it over the LAN\" (`evidence/06-guest-light1-tap-toast.png`).\n- In the code (`g5q#D`), that message appears only when the cloud sends `control=false` for the device and the ACL-sync status call says `overLimit=false`. So the cloud is withholding control from the guest. This is still inferred: I saw the message, not the responses.\n- I found a second way the app writes ACLs. Each time the home page loads, it asks the cloud (`thing.m.matter.device.acl.sync.list`) which devices still need an ACL sync and writes them. The owner's app wrote nothing in sessions 05 or 06, so the cloud is not asking the owner to sync these devices (inferred).\n- The owner opening Matter Service only read the device's fabric list and vendor/product id; neither device changed.\n- After a restart, the guest's Matter controller does load TestHome's fabric (`0x026607C5`, node `0x059E1314`), but it never starts a secure session with either device. Both devices' access lists still give that node full admin rights. The cloud flag is the only thing keeping the guest app off them.\n\n**Storage review** (`app-data.md`, `evidence/06-storage-inventory.txt`)\n- The only Matter material on either phone is:\n  - the encrypted Matter store, which holds the NOCs and fabric keys;\n  - the app's own encrypted Matter cache;\n  - one controller key in the Android Keystore (`OperationalKeypair`).\n- The guest phone holds two fabrics (its own home and TestHome) under that single key.\n- Every other file was searched and holds nothing Matter-related. The guest's spare `thing_matter_kv` file is empty, which settles that open question.\n- The Matter files can't be decrypted from copies: their keys trace back to the Android Keystore, so reading them needs the app running on the phone, which Frida can't attach to.\n- The app's own log files are encrypted too, and the app's internal log lines don't reach logcat.\n\n**For you before the next phase (boundary exploration)**\n- **The Frida block:** the app still kills itself when Frida attaches, which blocks making the app send changed requests. A setup change on your side may be needed (for example a renamed frida-server or a non-default port).\n- **The guest's lost control:** whether to try restoring it, for example by re-inviting the guest with an invitation code.\n\nNeither device's fabric or access list changed this session. The journal, `cloud-api.md`, `chip-sdk.md`, `scenarios/owner-remove-guest.md` and `sessions/06-scenario-explore/end.json` are updated.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 424.584,
+  "steps": 68,
+  "tool_calls": 68,
+  "usage": {
+    "input_tokens": 130,
+    "output_tokens": 30809,
+    "reasoning_tokens": 6630,
+    "cache_read_tokens": 6452336,
+    "cache_write_tokens": 103953,
+    "cost_usd": 2.7387912000000014
+  },
+  "error": null
+}

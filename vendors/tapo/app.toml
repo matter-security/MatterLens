@@ -1,0 +1,25 @@
+# Tapo Android app under test. The APKs are not committed; they are
+# kept in `local_dir` (under the ignored workspace/).
+
+package = "com.tplink.iot"
+version_name = "3.22.806"
+version_code = 7276
+min_sdk = 24
+target_sdk = 36
+abis = ["arm64-v8a"]
+source = "Google Play install on a test phone (last updated 2026-11-16), pulled with adb on 2026-11-25"
+
+local_dir = "workspace/tapo/apks/3.22.806"
+install = ["splits/base.apk", "splits/split_asset_pack.apk", "splits/split_config.arm64_v8a.apk", "splits/split_config.en.apk", "splits/split_config.xxhdpi.apk", "splits/split_config.zh.apk"]
+# Not packed; libCHIPController.so in the arm64 split.
+# For JADX: the splits merged into one unsigned APK with `apkeditor m`.
+analysis_apk = "merged.apk"
+
+[sha256]
+"splits/base.apk" = "78aac1692521cfc19645f659f5ae89abd888794c39c47e366ecac3204034bf3c"
+"splits/split_asset_pack.apk" = "61d4427b3d5b2dfb57a702afb30f9f49ca99a967fc6f88244e14e7c7df9f76a3"
+"splits/split_config.arm64_v8a.apk" = "a8592641eccddead31e6bf91440a73bfdf1b0fe437a7b8e3e6cc5228f8b8cf2a"
+"splits/split_config.en.apk" = "caf4b30bfd636f2597858f3d87a8dbe0a64f353e60f4b3639b370f2c947d611e"
+"splits/split_config.xxhdpi.apk" = "7e9a168241fd3b1d9874a422d66ac8a6690e85757a024a5edf86cbbbb5b55b5b"
+"splits/split_config.zh.apk" = "8ccf44594bd2108e46285694e6dfdeaa837fc79a49a74f6170ba29a6f7fc31a5"
+"merged.apk" = "06cb1143780e3c0c7acb00f002b3149cb4d9e09a4669c2446e998e48f18dfe75"

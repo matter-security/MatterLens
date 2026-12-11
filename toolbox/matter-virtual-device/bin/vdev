@@ -1,0 +1,481 @@
+#!/usr/bin/env python3
+"""Manage instrumented virtual Matter devices (see ../README.md).
+
+Each device is an instance directory with its own copy of the device code, its
+own Matter storage, a log and a state snapshot:
+
+    <devices dir>/<name>/
+        instance.json   port, discriminator, passcode, advertised identity
+        code/           editable copy of the template's src/ (node_modules linked)
+        storage/        persisted Matter state (fabrics, ACL, ...)
+        device.log      everything the device prints (appended across starts)
+        state.json      current fabrics, NOCs, ACL, sessions, pairing codes
+        pid             present while running
+
+The devices dir is $MATTERLENS_DEVICES_DIR, by default workspace/devices/ in
+the MatterLens repository. A profile run sets it to the run's own devices/,
+so devices of different runs never mix; a new device's discriminator and
+unique id are random, and its port is checked again at start, because other
+runs' devices may use the same values.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import random
+import shutil
+import signal
+import socket
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+TEMPLATE = Path(__file__).resolve().parent.parent
+REPOSITORY = TEMPLATE.parent.parent
+MARK_PREFIX = "[MATTERLENS] MARK "
+OBSERVATION_PREFIX = "[MATTERLENS] MATTERLENS_OBSERVATION "
+INVALID_PASSCODES = {
+    0, 11111111, 22222222, 33333333, 44444444, 55555555,
+    66666666, 77777777, 88888888, 99999999, 12345678, 87654321,
+}
+
+
+class VdevError(Exception):
+    pass
+
+
+def node_modules() -> Path:
+    """The installed matter.js: `matterlens setup matter-virtual-device`, else `npm ci` here."""
+    version = json.loads((TEMPLATE / "package.json").read_text())["dependencies"]["@matter/main"]
+    tools = Path(os.environ.get("MATTERLENS_TOOLS_DIR", REPOSITORY / ".tools"))
+    for candidate in (tools / "matter-virtual-device" / version / "node_modules", TEMPLATE / "node_modules"):
+        if (candidate / "@matter" / "main").is_dir():
+            return candidate
+    raise VdevError("matter.js is not installed: run `matterlens setup matter-virtual-device`")
+
+
+def devices_dir() -> Path:
+    return Path(os.environ.get("MATTERLENS_DEVICES_DIR", REPOSITORY / "workspace" / "devices"))
+
+
+def instance_dir(name: str) -> Path:
+    path = devices_dir() / name
+    if not (path / "instance.json").is_file():
+        raise VdevError(f"no device named {name!r} (see `vdev list`)")
+    return path
+
+
+def load_config(path: Path) -> dict:
+    return json.loads((path / "instance.json").read_text())
+
+
+def all_instances() -> list[Path]:
+    root = devices_dir()
+    if not root.is_dir():
+        return []
+    return sorted(p for p in root.iterdir() if (p / "instance.json").is_file())
+
+
+def running_pid(path: Path) -> int | None:
+    pid_file = path / "pid"
+    if not pid_file.is_file():
+        return None
+    try:
+        pid = int(pid_file.read_text().strip())
+        os.kill(pid, 0)
+    except (ValueError, ProcessLookupError, PermissionError):
+        pid_file.unlink(missing_ok=True)
+        return None
+    command = subprocess.run(["ps", "-p", str(pid), "-o", "command="], capture_output=True, text=True).stdout
+    if str(path) not in command:
+        pid_file.unlink(missing_ok=True)
+        return None
+    return pid
+
+
+def udp_port_free(port: int) -> bool:
+    try:
+        with socket.socket(socket.AF_INET6, socket.SOCK_DGRAM) as sock:
+            sock.bind(("::", port))
+        return True
+    except OSError:
+        return False
+
+
+def random_passcode() -> int:
+    while True:
+        passcode = random.randint(1, 99999998)
+        if passcode not in INVALID_PASSCODES:
+            return passcode
+
+
+def append_log(path: Path, line: str) -> None:
+    with open(path / "device.log", "a", encoding="utf-8") as log:
+        log.write(line + "\n")
+
+
+def now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+# --- commands ---------------------------------------------------------------
+
+
+def cmd_create(args: argparse.Namespace) -> None:
+    root = devices_dir()
+    path = root / args.name
+    if path.exists():
+        raise VdevError(f"device {args.name!r} already exists at {path}")
+    modules = node_modules()
+
+    used_ports, used_discriminators = set(), set()
+    for other in all_instances():
+        config = load_config(other)
+        used_ports.add(config["port"])
+        used_discriminators.add(config["discriminator"])
+    port = args.port
+    if port is None:
+        port = next(p for p in range(5540, 5640) if p not in used_ports and udp_port_free(p))
+    discriminator = args.discriminator
+    if discriminator is None:
+        discriminator = random.choice([d for d in range(1000, 4096) if d not in used_discriminators])
+
+    config = {
+        "name": args.name,
+        "port": port,
+        "discriminator": discriminator,
+        "passcode": args.passcode or random_passcode(),
+        "uniqueId": f"ms-{args.name}-{random.getrandbits(32):08x}",
+        "vendorName": args.vendor_name,
+        "productName": args.product_name,
+        "productLabel": args.product_label or args.product_name,
+        "created": now(),
+    }
+    (path / "code").mkdir(parents=True)
+    shutil.copytree(TEMPLATE / "src", path / "code" / "src")
+    shutil.copy2(TEMPLATE / "package.json", path / "code" / "package.json")
+    (path / "code" / "node_modules").symlink_to(modules, target_is_directory=True)
+    (path / "storage").mkdir()
+    (path / "instance.json").write_text(json.dumps(config, indent=2) + "\n")
+    print(f"created {args.name}: port {port}, discriminator {discriminator}, passcode {config['passcode']}")
+    print(f"code (editable): {path / 'code' / 'src'}")
+
+
+def start(path: Path, wait: float = 30.0) -> None:
+    if running_pid(path) is not None:
+        raise VdevError(f"{path.name} is already running")
+    node = shutil.which("node")
+    if node is None:
+        raise VdevError("node not found on PATH")
+    config = load_config(path)
+    if not udp_port_free(config["port"]):
+        raise VdevError(f"port {config['port']} of {path.name} is in use (another device running?)")
+    state_file = path / "state.json"
+    state_file.unlink(missing_ok=True)
+    command = [
+        node, str(path / "code" / "src" / "device.js"),
+        f"--storage-path={path / 'storage'}",
+        f"--statefile={state_file}",
+        f"--uniqueid={config['uniqueId']}",
+        f"--port={config['port']}",
+        f"--discriminator={config['discriminator']}",
+        f"--passcode={config['passcode']}",
+        f"--vendorname={config['vendorName']}",
+        f"--productname={config['productName']}",
+        f"--productlabel={config['productLabel']}",
+    ]
+    append_log(path, f"{MARK_PREFIX}{now()} start")
+    with open(path / "device.log", "a", encoding="utf-8") as log:
+        process = subprocess.Popen(
+            command, cwd=path / "code", stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT,
+            start_new_session=True,
+        )
+    (path / "pid").write_text(f"{process.pid}\n")
+    deadline = time.monotonic() + wait
+    while time.monotonic() < deadline:
+        if process.poll() is not None:
+            (path / "pid").unlink(missing_ok=True)
+            raise VdevError(f"{path.name} exited with {process.returncode}; see `vdev log {path.name}`")
+        if state_file.is_file():
+            state = json.loads(state_file.read_text())
+            codes = state.get("pairingCodes") or {}
+            status = "commissioned" if state.get("commissioned") else "not commissioned"
+            print(f"{path.name} running (pid {process.pid}, port {config['port']}, {status})")
+            print(f"manual pairing code: {codes.get('manualPairingCode')}")
+            print(f"QR payload: {codes.get('qrPairingCode')}")
+            return
+        time.sleep(0.3)
+    raise VdevError(f"{path.name} started (pid {process.pid}) but wrote no state within {wait:.0f}s")
+
+
+def stop(path: Path) -> bool:
+    pid = running_pid(path)
+    if pid is None:
+        return False
+    os.killpg(pid, signal.SIGTERM)
+    for _ in range(50):
+        if running_pid(path) is None:
+            break
+        time.sleep(0.1)
+    else:
+        os.killpg(pid, signal.SIGKILL)
+    (path / "pid").unlink(missing_ok=True)
+    append_log(path, f"{MARK_PREFIX}{now()} stop")
+    return True
+
+
+def cmd_start(args: argparse.Namespace) -> None:
+    start(instance_dir(args.name))
+
+
+def cmd_stop(args: argparse.Namespace) -> None:
+    path = instance_dir(args.name)
+    print(f"{args.name} stopped" if stop(path) else f"{args.name} was not running")
+
+
+def cmd_reset(args: argparse.Namespace) -> None:
+    """Factory reset: forget all fabrics, then start again if it was running."""
+    path = instance_dir(args.name)
+    was_running = stop(path)
+    shutil.rmtree(path / "storage")
+    (path / "storage").mkdir()
+    (path / "state.json").unlink(missing_ok=True)
+    append_log(path, f"{MARK_PREFIX}{now()} factory-reset")
+    print(f"{args.name}: storage cleared (factory reset)")
+    if was_running or args.start:
+        start(path)
+
+
+def cmd_remove(args: argparse.Namespace) -> None:
+    path = instance_dir(args.name)
+    stop(path)
+    shutil.rmtree(path)
+    print(f"removed {args.name}")
+
+
+def cmd_list(_args: argparse.Namespace) -> None:
+    instances = all_instances()
+    if not instances:
+        print(f"no devices in {devices_dir()}")
+        return
+    for path in instances:
+        config = load_config(path)
+        running = running_pid(path) is not None
+        state = read_state(path)
+        fabrics = len(state.get("fabrics", [])) if state else "?"
+        code = (state.get("pairingCodes") or {}).get("manualPairingCode") if state else None
+        print(
+            f"{path.name:<16} {'running' if running else 'stopped':<8} port {config['port']}  "
+            f"discriminator {config['discriminator']}  fabrics {fabrics}  "
+            f"code {code or '-'}  ({config['productName']})"
+        )
+
+
+def read_state(path: Path) -> dict | None:
+    try:
+        return json.loads((path / "state.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+
+
+def cmd_state(args: argparse.Namespace) -> None:
+    path = instance_dir(args.name)
+    state = read_state(path)
+    if state is None:
+        raise VdevError(f"no state yet: start {args.name} first")
+    if running_pid(path) is None:
+        print(f"# {args.name} is stopped; this is its last known state", file=sys.stderr)
+    if not args.certificates:
+        for entry in state.get("nocs", []):
+            for kind in ("noc", "icac"):
+                if entry.get(kind):
+                    entry[kind].pop("tlvBase64", None)
+        for root in state.get("trustedRoots", []):
+            root.pop("tlvBase64", None)
+        for fabric in state.get("fabrics", []):
+            fabric.pop("rootPublicKeyBase64", None)
+    print(json.dumps(state, indent=2))
+
+
+GALLERY = "/sdcard/Pictures"
+
+
+def cmd_qr(args: argparse.Namespace) -> None:
+    """Render the device's QR code as a PNG and, with --push, put it into a
+    phone's gallery so that an app's scanner can pick it ("from album")."""
+    path = instance_dir(args.name)
+    state = read_state(path)
+    if state is None or running_pid(path) is None:
+        raise VdevError(f"{args.name} is not running: `vdev start {args.name}`")
+    payload = (state.get("pairingCodes") or {}).get("qrPairingCode")
+    if not payload:
+        raise VdevError(f"{args.name} has no QR payload (already commissioned?)")
+    output = Path(args.output) if args.output else path / "qr.png"
+    node = shutil.which("node")
+    if node is None:
+        raise VdevError("node not found on PATH")
+    script = TEMPLATE / "src" / "qr.js"
+    result = subprocess.run([node, str(script), str(node_modules()), payload, str(output)],
+                            capture_output=True, text=True)
+    if result.returncode != 0:
+        raise VdevError(f"cannot render the QR code: {result.stderr.strip()}")
+    print(f"QR payload: {payload}")
+    print(f"image: {output}")
+    if args.push:
+        adb = shutil.which("adb")
+        if adb is None:
+            raise VdevError("adb not found on PATH")
+        remote = f"{GALLERY}/matter-{args.name}.png"
+        for command in (
+            [adb, "-s", args.push, "push", str(output), remote],
+            # Index it at once so that photo pickers list it.
+            [adb, "-s", args.push, "shell", "am", "broadcast", "-a",
+             "android.intent.action.MEDIA_SCANNER_SCAN_FILE", "-d", f"file://{remote}"],
+        ):
+            done = subprocess.run(command, capture_output=True, text=True)
+            if done.returncode != 0:
+                raise VdevError(f"{' '.join(command[3:5])} failed: {done.stderr.strip() or done.stdout.strip()}")
+        print(f"in the gallery of {args.push}: {remote}")
+
+
+def cmd_pairing_code(args: argparse.Namespace) -> None:
+    path = instance_dir(args.name)
+    state = read_state(path)
+    if state is None or running_pid(path) is None:
+        raise VdevError(f"{args.name} is not running: `vdev start {args.name}`")
+    codes = state.get("pairingCodes") or {}
+    print(f"manual pairing code: {codes.get('manualPairingCode')}")
+    print(f"QR payload: {codes.get('qrPairingCode')}")
+    print(f"commissioning window: {state['commissioningWindow']['status']}, "
+          f"commissioned: {state.get('commissioned')}")
+
+
+def cmd_mark(args: argparse.Namespace) -> None:
+    path = instance_dir(args.name)
+    label = " ".join(args.label) or "mark"
+    append_log(path, f"{MARK_PREFIX}{now()} {label}")
+    print(f"marked {args.name}: {label}")
+
+
+def cmd_log(args: argparse.Namespace) -> None:
+    path = instance_dir(args.name)
+    log = path / "device.log"
+    if not log.is_file():
+        raise VdevError(f"{args.name} has no log yet")
+    lines = log.read_text(encoding="utf-8", errors="replace").splitlines()
+    if args.since_mark:
+        marks = [i for i, line in enumerate(lines) if line.startswith(MARK_PREFIX)]
+        if args.label:
+            marks = [i for i in marks if lines[i].endswith(" " + args.label)]
+        if marks:
+            lines = lines[marks[-1]:]
+    if args.observations:
+        lines = [
+            line[len(OBSERVATION_PREFIX):] if line.startswith(OBSERVATION_PREFIX) else line
+            for line in lines
+            if line.startswith(OBSERVATION_PREFIX) or line.startswith(MARK_PREFIX)
+        ]
+    elif args.interactions:
+        lines = interaction_blocks(lines)
+    if args.tail:
+        lines = lines[-args.tail:]
+    print("\n".join(lines))
+
+
+def interaction_blocks(lines: list[str]) -> list[str]:
+    """Keep only marks and the readable ▶/◀ interaction blocks."""
+    kept, inside, rules = [], False, 0
+    for line in lines:
+        if line.startswith(MARK_PREFIX):
+            kept.append(line)
+        elif line.startswith("[MATTERLENS] ▶") or line.startswith("[MATTERLENS] ◀"):
+            inside, rules = True, 0
+            kept.append(line)
+        elif inside:
+            kept.append(line)
+            if line.startswith("─"):
+                rules += 1
+                if rules == 2:
+                    inside = False
+                    kept.append("")
+    return kept
+
+
+def cmd_path(args: argparse.Namespace) -> None:
+    print(instance_dir(args.name))
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(prog="vdev", description=__doc__.split("\n\n")[0])
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p = sub.add_parser("create", help="create a device instance")
+    p.add_argument("name")
+    p.add_argument("--port", type=int, help="UDP port (default: first free from 5540)")
+    p.add_argument("--discriminator", type=int, help="default: first unused from 3840")
+    p.add_argument("--passcode", type=int, help="setup passcode (default: random)")
+    p.add_argument("--vendor-name", default="Matter")
+    p.add_argument("--product-name", default="Matter Light")
+    p.add_argument("--product-label")
+    p.set_defaults(func=cmd_create)
+
+    for name, func, text in [
+        ("start", cmd_start, "start a device in the background"),
+        ("stop", cmd_stop, "stop a device"),
+        ("remove", cmd_remove, "stop and delete a device instance"),
+        ("pairing-code", cmd_pairing_code, "show the manual pairing code and QR payload"),
+        ("path", cmd_path, "print the instance directory"),
+    ]:
+        p = sub.add_parser(name, help=text)
+        p.add_argument("name")
+        p.set_defaults(func=func)
+
+    p = sub.add_parser("qr", help="render the QR code as a PNG; --push puts it into a phone's gallery")
+    p.add_argument("name")
+    p.add_argument("--output", help="PNG file to write (default: qr.png in the instance directory)")
+    p.add_argument("--push", metavar="SERIAL", help="adb serial of a phone to copy it to")
+    p.set_defaults(func=cmd_qr)
+
+    p = sub.add_parser("reset", help="factory reset: clear all fabrics (restarts if running)")
+    p.add_argument("name")
+    p.add_argument("--start", action="store_true", help="start it even if it was stopped")
+    p.set_defaults(func=cmd_reset)
+
+    p = sub.add_parser("list", help="list device instances")
+    p.set_defaults(func=cmd_list)
+
+    p = sub.add_parser("state", help="show fabrics, NOCs, ACL, sessions, commissioning window")
+    p.add_argument("name")
+    p.add_argument("--certificates", action="store_true", help="include certificate TLV (base64)")
+    p.set_defaults(func=cmd_state)
+
+    p = sub.add_parser("mark", help="write a labelled marker into the device log")
+    p.add_argument("name")
+    p.add_argument("label", nargs="*")
+    p.set_defaults(func=cmd_mark)
+
+    p = sub.add_parser("log", help="show the device log")
+    p.add_argument("name")
+    p.add_argument("--since-mark", action="store_true", help="only after the latest marker")
+    p.add_argument("--label", help="with --since-mark: the latest marker with this label")
+    group = p.add_mutually_exclusive_group()
+    group.add_argument("--observations", action="store_true", help="only JSON observation lines")
+    group.add_argument("--interactions", action="store_true", help="only readable ▶/◀ blocks")
+    p.add_argument("--tail", type=int, help="only the last N lines")
+    p.set_defaults(func=cmd_log)
+
+    args = parser.parse_args()
+    try:
+        args.func(args)
+    except VdevError as error:
+        print(f"vdev: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

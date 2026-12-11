@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11T00:15:54.038Z",
+  "device": {
+    "uniqueId": "ms-light1-7fd11da2",
+    "port": 5540,
+    "discriminator": 3983,
+    "vendorId": "0xFFF1",
+    "productId": "0x8000",
+    "productName": "Matter Light"
+  },
+  "commissioned": true,
+  "pairingCodes": {
+    "manualPairingCode": "35541055217",
+    "qrPairingCode": "MT:Y.K90SO5279KAL5OY10"
+  },
+  "commissioningWindow": {
+    "status": "WindowNotOpen",
+    "adminFabricIndex": null,
+    "adminVendorId": null
+  },
+  "fabrics": [
+    {
+      "fabricIndex": 1,
+      "fabricId": "0x26607C5",
+      "nodeId": "0x100000001",
+      "vendorId": "0x125D",
+      "label": "Tuya",
+      "rootPublicKeyBase64": "BKTck9sQ4bgq1R0JHgwAfGHDqurI9LriuXKIXwjhJDn8zEgdEeriMiH3KBa7dFMPvZOQgyt/g7IHc52Z8KZuWvI=",
+      "ipkEpochKey": "7468696e67636c6970736d6174746572",
+      "operationalIpk": "3c0c79d828aa6e2f81b07ef4844e8f04"
+    }
+  ],
+  "nocs": [
+    {
+      "fabricIndex": 1,
+      "noc": {
+        "subject": {
+          "nodeId": "0x100000001",
+          "fabricId": "0x26607C5"
+        },
+        "issuer": {
+          "rcacId": "0xCACACACA00000001"
+        },
+        "notBefore": "2026-12-11T00:15:50.000Z",
+        "notAfter": "2046-12-06T00:15:50.000Z",
+        "tlvBase64": "FTABCQFX5H+K5VcKuiQCATcDJxQBAAAAysrKyhgmBDb9rTImBTYDRlg3BicRAQAAAAEAAAAmFcUHZgIYJAcBJAgBMAlBBLTIyrI4OJGadRRo0fuzgDSkCwJ5G7PsvT9VU2HYJzCsjhpAH3qdlfkIRV2KH1cReW+xHcqfk6kpedFtirzwlpY3CjUBKAEYJAIBNgMEAgQBGDAEFEgY+YgNcs6bbgaacfzJOMABiGGAMAUULOVsfZCHmXWicl7JH/5GWO6f6RgYMAtAuozFzDevQniVyR/nGxgH0AIbRkBX7gVPR4gHJWQE33/TYp0hCG9DtFJeEWiYuOjADDv3ogmiYys2KxWzCLHlLxg="
+      }
+    }
+  ],
+  "trustedRoots": [
+    {
+      "subject": {
+        "rcacId": "0xCACACACA00000001"
+      },
+      "issuer": {
+        "rcacId": "0xCACACACA00000001"
+      },
+      "notBefore": "2023-02-21T08:15:55.000Z",
+      "notAfter": "2043-02-16T08:15:55.000Z",
+      "tlvBase64": "FTABCQFxkpcWULiISiQCATcDJxQBAAAAysrKyhgmBDs6hysmBTtAH1E3BicUAQAAAMrKysoYJAcBJAgBMAlBBKTck9sQ4bgq1R0JHgwAfGHDqurI9LriuXKIXwjhJDn8zEgdEeriMiH3KBa7dFMPvZOQgyt/g7IHc52Z8KZuWvI3CjUBKQEYJAJgMAQULOVsfZCHmXWicl7JH/5GWO6f6RgwBRQs5Wx9kIeZdaJyXskf/kZY7p/pGBgwC0Ds11YTyKhQZDByWGjxYMHr6D6zO6sumo9UiSHOH272ngEpgBwr1pEwy8AzAjgNBp1039uwYae0/VIVkmlEiNT2GA=="
+    }
+  ],
+  "acl": [
+    {
+      "fabricIndex": 1,
+      "privilege": "Administer",
+      "authMode": "Case",
+      "subjects": [
+        "CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]",
+        "node 0x000000000CA280D2 (211976402)",
+        "node 0x00000000059E1314 (94245652)"
+      ],
+      "targets": null
+    }
+  ],
+  "sessions": [
+    {
+      "name": "@1:ca280d2\u2022147c",
+      "peerNodeId": "0xCA280D2",
+      "fabricIndex": 1
+    }
+  ],
+  "onOff": false
+}

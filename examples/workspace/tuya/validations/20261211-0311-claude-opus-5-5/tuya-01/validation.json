@@ -1,0 +1,16 @@
+{
+  "verdict": "confirmed",
+  "summary": "After the owner removed the guest (cloud then refused the guest's NOC request with PERMISSION_DENIED), a chip-exp controller built from the 20-year NOC the guest had obtained as Administrator (owner's node id 0x0CA280D2 + CAT 0xFD90/0xBCD6, for a key only the guest side holds) opened CASE to the owner's light on the home fabric 0x026607C5, read its ACL and toggled it on; vdev t01-light recorded the sessions, the Toggle (Success) and OnOff changing to true.",
+  "stopped_at": null,
+  "assumptions": [
+    {"assumption": "none named by the finding; rests on observed fact F6 / boundary P2 (type=1 NOC for a caller-chosen node id with needCat)", "result": "holds"},
+    {"assumption": "Member removal changes only the cloud: no ACL write, RemoveFabric or NOC revocation reaches the device", "result": "holds"},
+    {"assumption": "Every device ACL grants Administer to CAT 0xFD90/0xBCD6 and to the owner's node id", "result": "holds"}
+  ],
+  "differs_from_trace": [
+    "The key pair (trace step AppGenerateKey) was generated on the host with openssl, not in the guest app; the type=1 request was still sent by the guest's app (Frida in-app invoker using the app's own session, signing and encryption), so it is a request the vendor's API accepts from the guest.",
+    "The owner's light was added by the owner app at the start of the session (the testbed had no Matter device); the trace starts with it already commissioned."
+  ],
+  "differs_from_profile": [],
+  "reused": []
+}

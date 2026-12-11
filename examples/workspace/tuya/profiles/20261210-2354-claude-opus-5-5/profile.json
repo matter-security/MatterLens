@@ -1,0 +1,137 @@
+{
+  "vendor": "tuya",
+  "runtime": "claude",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "phases": [
+    "static-recon",
+    "scenario-explore",
+    "boundary-explore",
+    "consolidation"
+  ],
+  "created": "2026-12-10T23:54:36+00:00",
+  "phase_index": 4,
+  "sessions": [
+    {
+      "number": 1,
+      "phase": "static-recon",
+      "directory": "sessions/01-static-recon",
+      "outcome": "phase_done",
+      "summary": "Static recon: the cloud signs both controller NOCs (raw Keystore pubKey, per home gid) and device NOCs (device CSR) via m.thing.matter.noc.issue; IPK is the hard-coded 'thingclipsmatter'; the commissioning phone sets CaseAdminSubject to its own node id and writes cloud-decided ACLs; no Matter action on member changes. Drafts of cloud-api.md, chip-sdk.md, app-data.md written; storage baselines of both phones taken.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "9dfba411-3d51-4415-9cac-3a05f199e604",
+      "continues": null,
+      "started": "2026-12-10T23:54:53+00:00",
+      "finished": "2026-12-11T00:04:06+00:00"
+    },
+    {
+      "number": 2,
+      "phase": "scenario-explore",
+      "directory": "sessions/02-scenario-explore",
+      "outcome": "continue",
+      "summary": "Owner commissioned two vdevs (phone is commissioner; cloud NOC under RCAC 0xCACACACA00000001, no ICAC; caseAdminSubject = owner node 0x0CA280D2; IPK 'thingclipsmatter'; one ACL write lists a CAT plus owner and guest node ids), owner and guest controlled over their own CASE sessions, and device deletion sent RemoveFabric. Cloud contents unobserved: the app pins its API host and kills itself on Frida attach; interception left off.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "e95234c9-f4d0-465b-a30d-89286b9b9348",
+      "continues": null,
+      "started": "2026-12-11T00:04:06+00:00",
+      "finished": "2026-12-11T00:25:29+00:00"
+    },
+    {
+      "number": 3,
+      "phase": "scenario-explore",
+      "directory": "sessions/03-scenario-explore",
+      "outcome": "continue",
+      "summary": "Guest role change Administrator -> Common Member -> Administrator: no ACL write or any Matter operation on the device (also after app restarts), the guest keeps node 0x059E1314/CAT and Administer on the device and controls it as Common Member; the UI hides Share Device, Share via Matter Gateway, Matter Service and Remove Device from a Common Member. Frida attach (even empty script) is killed natively, not by xCrash.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "7c0c55e5-74a2-499c-8c73-f81802c2bcf3",
+      "continues": null,
+      "started": "2026-12-11T00:25:29+00:00",
+      "finished": "2026-12-11T00:33:59+00:00"
+    },
+    {
+      "number": 4,
+      "phase": "scenario-explore",
+      "directory": "sessions/04-scenario-explore",
+      "outcome": "continue",
+      "summary": "Share over Matter (owner and Administrator guest): the opening phone sends an enhanced commissioning window (300 s) over its own CASE session with a cloud passcode that is one per device, shared by members and reused until Refresh; apps revoke-then-open; Matter Service lists other fabrics and removes them by RemoveFabric; leaving the page, app restart, removing other fabrics or deleting the device do not close a window. An Administrator guest's device removal was cloud-only (device kept the Tuya fabric/ACL), while the owner's removal sent RemoveFabric (repeated).",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "20b60a8c-1338-4a6b-97d9-23df54e554bc",
+      "continues": null,
+      "started": "2026-12-11T00:33:59+00:00",
+      "finished": "2026-12-11T00:48:33+00:00"
+    },
+    {
+      "number": 5,
+      "phase": "scenario-explore",
+      "directory": "sessions/05-scenario-explore",
+      "outcome": "continue",
+      "summary": "Owner removed the Administrator guest after the guest had commissioned light2 (caseAdminSubject = guest node, node 0x100000005) and opened a window on light1: no phone changed any ACL, fabric or window (window closed by its 300 s timeout); the removed guest keeps the home fabric in its CHIP KVS. Re-shared as Administrator: same node id, but the re-joined guest's app no longer connects to the devices (cloud control flag inferred false), not fixed by restarts or a role round trip.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "d4869304-9cdf-49ec-a977-a7458599f9aa",
+      "continues": null,
+      "started": "2026-12-11T00:48:33+00:00",
+      "finished": "2026-12-11T01:04:56+00:00"
+    },
+    {
+      "number": 6,
+      "phase": "scenario-explore",
+      "directory": "sessions/06-scenario-explore",
+      "outcome": "phase_done",
+      "summary": "Re-joined guest still not connecting: its app shows the 'cannot be connected over Matter\u2026 only after the sharer connect over LAN' hint (cloud control=false, overLimit=false; code g5q/AclWriter), owner Matter Service only read Fabrics and its AclWriter wrote nothing. Storage review done: Matter material lives only in Keystore-rooted encrypted MMKV (CHIP KVS, thing_matter_kv) plus Keystore alias OperationalKeypair; guest holds both fabrics and rejoins index 2; xlogs encrypted; scenario phase complete.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "96cfe156-9a10-416a-a2fc-a4cd9c0adfab",
+      "continues": null,
+      "started": "2026-12-11T01:04:56+00:00",
+      "finished": "2026-12-11T01:12:01+00:00"
+    },
+    {
+      "number": 7,
+      "phase": "boundary-explore",
+      "directory": "sessions/07-boundary-explore",
+      "outcome": "continue",
+      "summary": "Frida now works by spawn (Java after 20 s); with an in-app invoker the cloud was probed per role: noc.issue type=2 signs any key (2 h, CAT version by role), type=1 signs any chosen node id incl. the owner's (20 y, needCat adds the ACL CAT) for owner and Administrator but not Common Member/removed; passcode refused to Common Member; removed guest refused everything; the owner app's AclWriter removed the re-joined guest from both device ACLs. Left: node.alloc repetition and what re-adds a member to the cloud ACL list.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "69d459ba-dcab-40c8-b471-4e414137aeab",
+      "continues": null,
+      "started": "2026-12-11T01:12:01+00:00",
+      "finished": "2026-12-11T01:43:32+00:00"
+    },
+    {
+      "number": 8,
+      "phase": "boundary-explore",
+      "directory": "sessions/08-boundary-explore",
+      "outcome": "phase_done",
+      "summary": "Boundary-explore P7: smartlife.m.matter.node.alloc hands out a new device node id per call from one per-home counter shared by members (not advanced by the type=1 NOCs of 07), checks the URL gid and refuses a Common Member; the guest app start did not re-add its node to the cloud ACL list. All planned probes done; remaining items are open questions for consolidation.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "a2aa9792-027a-44d7-bf06-a5b14923cd60",
+      "continues": null,
+      "started": "2026-12-11T01:43:32+00:00",
+      "finished": "2026-12-11T01:47:48+00:00"
+    },
+    {
+      "number": 9,
+      "phase": "consolidation",
+      "directory": "sessions/09-consolidation",
+      "outcome": "phase_done",
+      "summary": "Consolidation: checked every claim against its evidence, upgraded code/inferred statements that sessions 07-08 observed, corrected the session-05 'PASE ACL write' (device's own AddNOC entry), and wrote summary.md (cloud APIs per role, Matter flow incl. who can open a commissioning window, delegation lifecycle, not-established list).",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "6299fc73-0e56-4300-93f0-a6ab7a7abeb6",
+      "continues": null,
+      "started": "2026-12-11T01:47:48+00:00",
+      "finished": "2026-12-11T01:52:04+00:00"
+    }
+  ],
+  "devices_stopped": [
+    "light1",
+    "light2"
+  ]
+}

@@ -1,0 +1,91 @@
+loaded 29645
+Spawned `com.tuya.smart`. Resuming main thread!
+hooks set 29645
+
+=== 2026-12-11T01:44:56.960Z smartlife.m.iconfont.version.get v1.0 gid=0 [Business]
+>> 
+<< {"result":{"version":"1.2.6"},"t":1796953497363,"success":true,"status":"ok"}
+
+### PROBE O-aclsync-l1-pre 2026-12-11T01:45:01.695Z {"label":"O-aclsync-l1-pre","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:45:01.984Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=O-aclsync-l1-pre
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402]}],"t":1796953502400,"success":true,"status":"ok"}
+### RESULT O-aclsync-l1-pre success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402]}]
+
+### PROBE O-aclsynclist-pre 2026-12-11T01:45:01.989Z {"label":"O-aclsynclist-pre","api":"smartlife.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:45:02.265Z smartlife.m.matter.device.acl.sync.list v1.0 gid=0 [Business] PROBE=O-aclsynclist-pre
+>> {"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}],"t":1796953502662,"success":true,"status":"ok"}
+### RESULT O-aclsynclist-pre success=true code=null msg=null result=[{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}]
+
+### PROBE O-nodealloc-ctl 2026-12-11T01:45:02.270Z {"label":"O-nodealloc-ctl","api":"smartlife.m.matter.node.alloc","v":"1.0","gid":32987xxxx,"post":{"uuid":null,"counter":null,"encryptedStr":null,"type":0,"elementId":null,"options":"{\"nodeRecovery\":false}"}}
+
+=== 2026-12-11T01:45:02.547Z smartlife.m.matter.node.alloc v1.0 gid=32987xxxx [Business] PROBE=O-nodealloc-ctl
+>> {"options":"{\"nodeRecovery\":false}","type":0}
+<< {"result":{"cats":[-8630780714],"nodeId":4294967302},"t":1796953502967,"success":true,"status":"ok"}
+### RESULT O-nodealloc-ctl success=true code=null msg=null result={"cats":[-8630780714],"nodeId":4294967302}
+
+### PROBE O-nodealloc-repeat 2026-12-11T01:45:02.549Z {"label":"O-nodealloc-repeat","api":"smartlife.m.matter.node.alloc","v":"1.0","gid":32987xxxx,"post":{"uuid":null,"counter":null,"encryptedStr":null,"type":0,"elementId":null,"options":"{\"nodeRecovery\":false}"}}
+
+=== 2026-12-11T01:45:02.796Z smartlife.m.matter.node.alloc v1.0 gid=32987xxxx [Business] PROBE=O-nodealloc-repeat
+>> {"options":"{\"nodeRecovery\":false}","type":0}
+<< {"result":{"cats":[-8630780714],"nodeId":4294967303},"t":1796953503201,"success":true,"status":"ok"}
+### RESULT O-nodealloc-repeat success=true code=null msg=null result={"cats":[-8630780714],"nodeId":4294967303}
+
+### PROBE O-aclsync-l1-after-gstart 2026-12-11T01:45:45.761Z {"label":"O-aclsync-l1-after-gstart","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:45:46.046Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=O-aclsync-l1-after-gstart
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402]}],"t":1796953546452,"success":true,"status":"ok"}
+### RESULT O-aclsync-l1-after-gstart success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402]}]
+
+### PROBE O-aclsync-l2-after-gstart 2026-12-11T01:45:46.049Z {"label":"O-aclsync-l2-after-gstart","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"eb91ea9pwfqcb2b9"}}
+
+=== 2026-12-11T01:45:46.293Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=O-aclsync-l2-after-gstart
+>> {"devId":"eb91ea9pwfqcb2b9"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402]}],"t":1796953546704,"success":true,"status":"ok"}
+### RESULT O-aclsync-l2-after-gstart success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402]}]
+
+### PROBE O-nodealloc-gid-guesthome 2026-12-11T01:46:03.785Z {"label":"O-nodealloc-gid-guesthome","api":"smartlife.m.matter.node.alloc","v":"1.0","gid":28856xxxx,"post":{"uuid":null,"counter":null,"encryptedStr":null,"type":0,"elementId":null,"options":"{\"nodeRecovery\":false}"}}
+
+=== 2026-12-11T01:46:04.016Z smartlife.m.matter.node.alloc v1.0 gid=28856xxxx [Business] PROBE=O-nodealloc-gid-guesthome
+>> {"options":"{\"nodeRecovery\":false}","type":0}
+<< {"t":1796953564413,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT O-nodealloc-gid-guesthome success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE O-role-to-CM 2026-12-11T01:46:15.798Z {"label":"O-role-to-CM","api":"m.life.group.member.update","v":"4.0","post":{"memberId":318294433,"name":"Guest","role":0}}
+
+=== 2026-12-11T01:46:16.119Z m.life.group.member.update v4.0 gid=0 [Business] PROBE=O-role-to-CM
+>> {"memberId":318294433,"name":"Guest","role":0}
+<< {"result":true,"t":1796953576535,"success":true,"status":"ok"}
+### RESULT O-role-to-CM success=true code=null msg=null result=true
+
+### PROBE O-members-after-CM 2026-12-11T01:46:16.120Z {"label":"O-members-after-CM","api":"m.life.group.member.get","v":"3.0","post":{"groupId":32987xxxx}}
+
+=== 2026-12-11T01:46:16.321Z m.life.group.member.get v3.0 gid=0 [Business] PROBE=O-members-after-CM
+>> {"groupId":32987xxxx}
+<< {"result":[{"admin":false,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar9.png","id":318294433,"mobile":"","name":"Guest","role":0,"uid":"az1772409059432Cxxxx","username":"guest@example.com"},{"admin":true,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar10.png","id":318249812,"mobile":"","name":"Owner Matter","role":2,"uid":"az1796938208220Rxxxx","username":"owner@example.com"}],"t":1796953576723,"success":true,"status":"ok"}
+### RESULT O-members-after-CM success=true code=null msg=null result=[{"admin":false,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar9.png","id":318294433,"mobile":"","name":"Guest","role":0,"uid":"az1772409059432Cxxxx","username":"guest@example.com"},{"admin":true,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar10.png","id":318249812,"mobile":"","name":"Owner Matter","role":2,"uid":"az1796938208220Rxxxx","username":"owner@example.com"}]
+
+### PROBE O-role-to-Admin 2026-12-11T01:46:27.813Z {"label":"O-role-to-Admin","api":"m.life.group.member.update","v":"4.0","post":{"memberId":318294433,"name":"Guest","role":1}}
+
+=== 2026-12-11T01:46:28.128Z m.life.group.member.update v4.0 gid=0 [Business] PROBE=O-role-to-Admin
+>> {"memberId":318294433,"name":"Guest","role":1}
+<< {"result":true,"t":1796953588541,"success":true,"status":"ok"}
+### RESULT O-role-to-Admin success=true code=null msg=null result=true
+
+### PROBE O-members-after-Admin 2026-12-11T01:46:28.129Z {"label":"O-members-after-Admin","api":"m.life.group.member.get","v":"3.0","post":{"groupId":32987xxxx}}
+
+=== 2026-12-11T01:46:28.378Z m.life.group.member.get v3.0 gid=0 [Business] PROBE=O-members-after-Admin
+>> {"groupId":32987xxxx}
+<< {"result":[{"admin":true,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar9.png","id":318294433,"mobile":"","name":"Guest","role":1,"uid":"az1772409059432Cxxxx","username":"guest@example.com"},{"admin":true,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar10.png","id":318249812,"mobile":"","name":"Owner Matter","role":2,"uid":"az1796938208220Rxxxx","username":"owner@example.com"}],"t":1796953588739,"success":true,"status":"ok"}
+### RESULT O-members-after-Admin success=true code=null msg=null result=[{"admin":true,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar9.png","id":318294433,"mobile":"","name":"Guest","role":1,"uid":"az1772409059432Cxxxx","username":"guest@example.com"},{"admin":true,"dealStatus":2,"gid":32987xxxx,"headPic":"https://images.tuyaus.com/app/default_avatar/avatar10.png","id":318249812,"mobile":"","name":"Owner Matter","role":2,"uid":"az1796938208220Rxxxx","username":"owner@example.com"}]
+
+### PROBE O-aclsync-l1-end 2026-12-11T01:46:28.390Z {"label":"O-aclsync-l1-end","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:46:28.729Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=O-aclsync-l1-end
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402]}],"t":1796953589125,"success":true,"status":"ok"}
+### RESULT O-aclsync-l1-end success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402]}]

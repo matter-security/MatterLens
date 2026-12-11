@@ -1,0 +1,13 @@
+description = "chip-tool: the Matter SDK's reference controller, built with chip-exp."
+kind = "system"               # built in ../matter-chip-exp/source (see its README)
+stages = ["profile", "validation"]
+agent_path = ["{tool_dir}/bin"]   # a wrapper, so that chip-exp next to it stays out of profiling
+
+[paths]
+build = "{tool_dir}/../matter-chip-exp/source/build"   # toolbox.local.toml may point elsewhere
+executable = "{build}/chip-tool"
+
+[check]
+command = ["{executable}"]    # no arguments: prints usage and exits with 1
+exit_code = 1
+expect = 'Usage:'

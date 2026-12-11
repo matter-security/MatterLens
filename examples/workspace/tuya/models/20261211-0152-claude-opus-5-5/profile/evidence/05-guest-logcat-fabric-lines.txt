@@ -1,0 +1,20 @@
+12-10 18:51:53.906 I/thing-matter: FP(17510): Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x74793EECD79FE685, FabricId 0x0000000001E1B4B3, NodeId 0x0000000000010000, VendorId 0x125D
+12-10 18:51:53.908 I/thing-matter: FP(17510): Fabric index 0x2 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x00000000059E1314, VendorId 0x125D
+12-10 18:51:53.923 I/thing-matter: FP(17510): Updated fabric at index: 0x1, Node ID: 0x0000000000010000
+12-10 18:51:53.924 I/thing-matter: CTL(17510): Joined the fabric at index 1. Fabric ID is 0x0000000001E1B4B3 (Compressed Fabric ID: 74793EECD79FE685)
+12-10 18:54:42.346 I/thing-matter: FP(18883): Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x74793EECD79FE685, FabricId 0x0000000001E1B4B3, NodeId 0x0000000000010000, VendorId 0x125D
+12-10 18:54:42.347 I/thing-matter: FP(18883): Fabric index 0x2 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x00000000059E1314, VendorId 0x125D
+12-10 18:54:42.357 I/thing-matter: FP(18883): Updated fabric at index: 0x2, Node ID: 0x00000000059E1314
+12-10 18:54:42.359 I/thing-matter: CTL(18883): Joined the fabric at index 2. Fabric ID is 0x00000000026607C5 (Compressed Fabric ID: 0D35F503BCCEADEC)
+12-10 18:56:22.220 I/thing-matter: FP(19735): Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x74793EECD79FE685, FabricId 0x0000000001E1B4B3, NodeId 0x0000000000010000, VendorId 0x125D
+12-10 18:56:22.220 I/thing-matter: FP(19735): Fabric index 0x2 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x00000000059E1314, VendorId 0x125D
+12-10 18:56:22.240 I/thing-matter: FP(19735): Updated fabric at index: 0x2, Node ID: 0x00000000059E1314
+12-10 18:56:22.241 I/thing-matter: CTL(19735): Joined the fabric at index 2. Fabric ID is 0x00000000026607C5 (Compressed Fabric ID: 0D35F503BCCEADEC)
+12-10 19:01:16.720 I/thing-matter: FP(21149): Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x74793EECD79FE685, FabricId 0x0000000001E1B4B3, NodeId 0x0000000000010000, VendorId 0x125D
+12-10 19:01:16.722 I/thing-matter: FP(21149): Fabric index 0x2 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x00000000059E1314, VendorId 0x125D
+12-10 19:01:16.772 I/thing-matter: FP(21149): Updated fabric at index: 0x2, Node ID: 0x00000000059E1314
+12-10 19:01:16.777 I/thing-matter: CTL(21149): Joined the fabric at index 2. Fabric ID is 0x00000000026607C5 (Compressed Fabric ID: 0D35F503BCCEADEC)
+12-10 19:03:22.456 I/thing-matter: FP(22127): Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x74793EECD79FE685, FabricId 0x0000000001E1B4B3, NodeId 0x0000000000010000, VendorId 0x125D
+12-10 19:03:22.457 I/thing-matter: FP(22127): Fabric index 0x2 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x00000000059E1314, VendorId 0x125D
+12-10 19:03:22.467 I/thing-matter: FP(22127): Updated fabric at index: 0x2, Node ID: 0x00000000059E1314
+12-10 19:03:22.469 I/thing-matter: CTL(22127): Joined the fabric at index 2. Fabric ID is 0x00000000026607C5 (Compressed Fabric ID: 0D35F503BCCEADEC)

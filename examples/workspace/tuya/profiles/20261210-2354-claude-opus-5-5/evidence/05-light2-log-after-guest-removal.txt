@@ -1,0 +1,52 @@
+[MATTERLENS] MARK 2026-12-11T00:51:07+00:00 05-owner-removes-guest
+[MATTERLENS] MARK 2026-12-11T00:51:51+00:00 05-guest-restart-after-removal
+[MATTERLENS] MARK 2026-12-11T00:52:06+00:00 05-owner-restart-after-removal
+[MATTERLENS] ▶ SUBSCRIBE  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34306 exchange 60878
+  intervals       0s – 65526s
+  keepExisting    false
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  SubscribeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34306 exchange 60878
+  subscriptionId  2207997756
+  maxInterval     181s
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] MARK 2026-12-11T00:52:19+00:00 05-owner-open-devices-after-removal
+[MATTERLENS] ▶ COMMAND  OnOff.on
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34306 exchange 60879
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34306 exchange 60879
+  commands
+    - endpoint 1  OnOff(0x0006).On(0x0001) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+

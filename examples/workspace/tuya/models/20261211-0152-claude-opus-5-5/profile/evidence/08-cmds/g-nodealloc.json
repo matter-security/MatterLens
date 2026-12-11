@@ -1,0 +1,2 @@
+[{"label":"G-nodealloc-ctl","api":"smartlife.m.matter.node.alloc","v":"1.0","gid":"32987xxxx","post":{"uuid":null,"counter":null,"encryptedStr":null,"type":0,"elementId":null,"options":"{\"nodeRecovery\":false}"}},
+ {"label":"G-nodebatch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["ebbda3ylahjj5zbo","eb91ea9pwfqcb2b9"]}}]

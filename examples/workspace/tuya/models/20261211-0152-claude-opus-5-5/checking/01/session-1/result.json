@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "I made repair 01, a new root cause. The structural invariants still hold, every reachability witness is still reachable, and this counterexample is gone. `RevokedCannotOperate` with Administrator is still violated, but by a 7-state trace with a different root cause.\n\n**What the counterexample shows**\n1. The owner shares the home with the guest as Administrator.\n2. The guest's app creates its own key pair. It then calls the cloud's device-certificate API (`noc.issue type=1`) and asks for the owner's node id, which every member sees in the cloud's ACL list, plus the device CAT (`needCat:true`).\n3. The cloud signs it. The guest's phone now holds a 20-year certificate (NOC) on the home fabric as the owner's node, carrying the tag (CAT) that every device's access list grants Administer.\n4. The owner removes the guest. Removal changes only the cloud, so the guest's phone can still connect to the light on the owner's fabric and operate it. That breaks `RevokedCannotOperate`.\n\n**Root cause:** the cloud's device-certificate API signs any key an Owner or Administrator app sends, with any node id the caller picks (including the owner's) and the device CAT. An app ends up holding owner-level access that removing the member cannot take back. This comes from an observed fact (F6, boundary P2), not from a model assumption.\n\n**Repair** (`Tuya.tla`, `CloudIssueDeviceNOC`, marked `\\* REPAIR 01`): the cloud now signs a `type=1` certificate only as a device certificate. The node id must be a fresh device id from `node.alloc`, never a controller's, and requests for the CAT are refused. That is exactly what the owner's add flow already asks for, so adding devices still works. A certificate the guest could still get this way names no node or CAT that any access list grants, so it gives nothing.\n\n**Checks** (`tlc-check`, in `model/`)\n\n| Check | Result |\n| --- | --- |\n| Structural invariants | OK, 35,225 states |\n| `NeverCommissioned`, `NeverToggled`, `GuestNeverDelegated`, `NeverGuestAddsDevice`, `NeverSharedGuestControls`, `NeverOwnerRemovesDevice` | all still VIOLATED, so the normal flows still work |\n| `RevokedCannotOperate`, Administrator | VIOLATED by a new 7-state trace (below) |\n\n**The next root cause** (not repaired here): the guest's ordinary member certificate gets its node id into the light's access list when the owner's app syncs the list. Removing the member never takes it out on the device, so the removed guest keeps access. This step relies on assumption A1, about when the owner's app syncs the list.\n\nNo witness changed. `repair.json` is in `checking/01/`.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 81.804,
+  "steps": 7,
+  "tool_calls": 6,
+  "usage": {
+    "input_tokens": 14,
+    "output_tokens": 5281,
+    "reasoning_tokens": 1729,
+    "cache_read_tokens": 273357,
+    "cache_write_tokens": 55255,
+    "cost_usd": 0.6023874
+  },
+  "error": null
+}

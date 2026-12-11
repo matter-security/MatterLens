@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Fact mapping for Tuya is finished and the session is marked `phase_done`. No TLA+ has been written yet, as this phase requires; the model-construction session writes it.\n\n**What's in `model-notes.md`:**\n- **Entities:** the cloud (holds the home's root key and signs every certificate), the owner's app, the guest's app, one owner light already in the owner's home, and a device the guest brings. There is no hub: Tuya phones add and control devices directly.\n- **Roles:** the guest can be an Administrator, a Common Member, or the recipient of one shared device (`\"DeviceShare\"`). Owner and Administrator count as admin roles. No normal role gets a way to add a device to another ecosystem, so `WindowRoles` is empty. The guest brings a device because an Administrator may add devices.\n- **Facts F1–F22:** each mapped to a model action, guard or starting value. The ones that matter most for the two properties:\n  - The cloud signs a device certificate for any node id the caller asks for. It adds the tag that every device's access list grants admin rights to whenever asked. It does this for Owner and Administrator callers.\n  - The cloud signs a controller certificate for any public key, with no proof that the caller holds the key.\n  - The cloud's access list for a device names each member's phone; the owner's app writes that list to the device.\n  - Removing a member changes only the cloud. Nothing changes on the devices: access entries, fabrics and any open pairing window stay as they were.\n  - A re-invited guest stays off the cloud's access list.\n- **Assumptions A1–A5:**\n  - A1: the owner's app may rewrite a device's access list whenever it differs from the cloud's. The profile saw this once and not in two other sessions, so the model lets it happen or not.\n  - A2–A5: how single-device sharing works. The profile never tested it; the vendor notes and the cloud's existing rules point to these choices.\n- **Left out:**\n  - The owner sharing a device to another ecosystem (out of scope).\n  - The tag on controller certificates, which no access list names.\n  - The cloud's per-request intermediate certificates.\n  - Certificate expiry: controller certificates last 2 hours; the model has no time.\n  - The app's client-side \"may control\" flag.\n  - Attestation, timeouts, and the guest's own Tuya home.\n- **Library changes:** none planned. The access-list rewrite will be written inside the vendor action.\n\n**Other files:**\n- `journal.md` lists the steps for model construction (actions, starting state, the two reachability checks to add, pool sizes).\n- `sessions/01-fact-mapping/end.json` holds the session status.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 235.525,
+  "steps": 14,
+  "tool_calls": 13,
+  "usage": {
+    "input_tokens": 26,
+    "output_tokens": 21990,
+    "reasoning_tokens": 9928,
+    "cache_read_tokens": 895473,
+    "cache_write_tokens": 117514,
+    "cost_usd": 1.5591106000000001
+  },
+  "error": null
+}

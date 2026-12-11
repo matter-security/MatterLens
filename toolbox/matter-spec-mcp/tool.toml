@@ -1,0 +1,16 @@
+description = "Matter Core Specification retrieval with page and section citations."
+kind = "system"             # source in source/; build its corpus once (see source/README.md)
+
+[paths]
+source = "{tool_dir}/source"
+
+[[check]]
+command = ["{uv}", "run", "--directory", "{source}", "python", "-c", "import matter_spec_mcp; print('ok')"]
+expect = '^ok$'
+
+[[check]]
+command = ["{uv}", "run", "--directory", "{source}", "python", "-c", "from matter_spec_mcp.corpus import Corpus; print(sorted(Corpus().documents))"]
+expect = "'\\d"
+
+[mcp]
+command = ["{uv}", "run", "--directory", "{source}", "matter-spec-mcp"]

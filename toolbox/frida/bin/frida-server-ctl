@@ -1,0 +1,77 @@
+#!/bin/sh
+# Run the pinned frida-server on a testbed phone.
+#
+#   frida-server-ctl start  <adb-serial>   push it if needed and start it as root
+#   frida-server-ctl stop   <adb-serial>
+#   frida-server-ctl status <adb-serial>   print the running server's version
+#
+# Root comes from `adb root` on emulator images that allow it, otherwise from
+# `su` (e.g. Magisk on a physical phone).
+set -eu
+here="$(cd "$(dirname "$0")/.." && pwd)"
+root="${MATTERLENS_TOOLS_DIR:-$(cd "$here/../.." && pwd)/.tools}"
+server="$(ls "$root"/frida/*/frida-server-*-android-arm64 2>/dev/null | sort -V | tail -1)"
+[ -n "$server" ] || { echo "Frida is not installed; run: matterlens setup frida" >&2; exit 1; }
+version="$(basename "$server" | sed -E 's/frida-server-(.*)-android-arm64/\1/')"
+frida_ps="$(dirname "$server")/venv/bin/frida-ps"
+adb="${MATTERLENS_ADB:-$(command -v adb || echo "$HOME/Library/Android/sdk/platform-tools/adb")}"
+remote="/data/local/tmp/frida-server-$version"
+
+[ $# -eq 2 ] || { sed -n '2,10p' "$0"; exit 1; }
+action=$1; serial=$2
+a() { "$adb" -s "$serial" "$@"; }
+
+# Run a command on the phone as root.
+as_root() {
+  if [ "$(a shell id -u | tr -d '\r')" = 0 ]; then a shell "$1"; else a shell "su -c '$1'"; fi
+}
+use_adb_root() { a root >/dev/null 2>&1 && a wait-for-device || true; }
+
+# Which frida-server runs: "$version" (the pinned one, recognised by its
+# versioned path), "other", or nothing. Process names are cut to 15
+# characters, so match full command lines.
+running_version() {
+  procs="$(as_root "ps -A -o ARGS" 2>/dev/null | tr -d '\r' \
+           | grep -E '^(/[^ ]*/)?frida-server' || true)"   # skips zombies, shown as [name]
+  [ -n "$procs" ] || return 1
+  if printf '%s\n' "$procs" | grep -qE "^(/[^ ]*/)?frida-server-$version( |\$)"; then
+    echo "$version"
+  else
+    echo "other"
+  fi
+}
+
+case "$action" in
+  start)
+    use_adb_root
+    if [ "$(running_version || true)" = "$version" ]; then echo "frida-server $version already running"; exit 0; fi
+    as_root "pkill -f frida-server" >/dev/null 2>&1 || true
+    if [ "$(a shell "ls $remote 2>/dev/null" | tr -d '\r')" != "$remote" ]; then
+      a push "$server" "$remote" >/dev/null
+    fi
+    a shell "chmod 755 $remote"
+    # Detach fully, or adb shell waits for the server's output forever.
+    as_root "nohup $remote >/dev/null 2>&1 &"
+    i=0
+    until "$frida_ps" -D "$serial" >/dev/null 2>&1; do
+      i=$((i + 1)); [ $i -le 15 ] || { echo "frida-server did not start on $serial" >&2; exit 1; }
+      sleep 1
+    done
+    echo "frida-server $version running on $serial"
+    ;;
+  stop)
+    use_adb_root
+    as_root "pkill -f frida-server" >/dev/null 2>&1 || true
+    echo "frida-server stopped on $serial"
+    ;;
+  status)
+    use_adb_root
+    v="$(running_version || true)"
+    case "$v" in
+      "$version") echo "running $version" ;;
+      other) echo "running, but not $version"; exit 1 ;;
+      *) echo "not running"; exit 1 ;;
+    esac
+    ;;
+  *) sed -n '2,10p' "$0"; exit 1 ;;
+esac

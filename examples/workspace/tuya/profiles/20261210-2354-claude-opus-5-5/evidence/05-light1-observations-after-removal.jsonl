@@ -1,0 +1,10 @@
+[MATTERLENS] MARK 2026-12-11T00:51:07+00:00 05-owner-removes-guest
+[MATTERLENS] MARK 2026-12-11T00:51:50+00:00 05-guest-restart-after-removal
+[MATTERLENS] MARK 2026-12-11T00:52:06+00:00 05-owner-restart-after-removal
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:09.903Z","event":"session.opened","data":{"name":"@1:ca280d2•1489","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:09.904Z","event":"session.closed","data":{"name":"@1:ca280d2•147c","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:09.918Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•1488","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:09.919Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•1488","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:09.926Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•1489","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:09.928Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•1489","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":2}}
+[MATTERLENS] MARK 2026-12-11T00:52:19+00:00 05-owner-open-devices-after-removal

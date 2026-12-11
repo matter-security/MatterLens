@@ -1,0 +1,7 @@
+[{"label":"GRM-node.batch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}},
+ {"label":"GRM-noc2","api":"m.thing.matter.noc.issue","v":"1.0","gid":"32987xxxx","post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}},
+ {"label":"GRM-noc1","api":"m.thing.matter.noc.issue","v":"1.0","gid":"32987xxxx","post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":211976402, \"needCat\":true}"}},
+ {"label":"GRM-passcode-l1","api":"smartlife.m.matter.derivation.passcode.get","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","forceRefresh":false}},
+ {"label":"GRM-aclsync-l1","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}},
+ {"label":"GRM-sharednoc-l1","api":"smartlife.m.matter.noc.issue","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}},
+ {"label":"GRM-devauth-l1","api":"m.life.app.matter.device.auth","v":"2.0","post":{"devId":"ebbda3ylahjj5zbo"}}]

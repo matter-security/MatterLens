@@ -1,0 +1,14 @@
+== owner
+< ./files/thingmmkv/thing_matter_kvaz1796938208220Rxxxx
+< ./files/thingmmkv/thing_matter_kvaz1796938208220Rxxxx.crc
+> ./files/thingmmkv/thing_matter_kvaz1796938208220Rxxxx
+> ./files/thingmmkv/thing_matter_kvaz1796938208220Rxxxx.crc
+== guest
+< ./files/thingmmkv/MatterKeyValueStorageManageraz1772409059432Cxxxx
+< ./files/thingmmkv/MatterKeyValueStorageManageraz1772409059432Cxxxx.crc
+> ./files/thingmmkv/MatterKeyValueStorageManageraz1772409059432Cxxxx
+> ./files/thingmmkv/MatterKeyValueStorageManageraz1772409059432Cxxxx.crc
+< ./files/thingmmkv/thing_matter_kvaz1772409059432Cxxxx
+< ./files/thingmmkv/thing_matter_kvaz1772409059432Cxxxx.crc
+> ./files/thingmmkv/thing_matter_kvaz1772409059432Cxxxx
+> ./files/thingmmkv/thing_matter_kvaz1772409059432Cxxxx.crc

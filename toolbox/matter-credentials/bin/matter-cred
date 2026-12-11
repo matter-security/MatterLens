@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Matter credential helpers (see ../README.md).
+
+    matter-cred cert <cert>       certificate: CHIP TLV <-> X.509 DER, subject fields, public key
+    matter-cred keypair <key>     key / public key: raw bytes, Matter OperationalKeystore TLV
+    matter-cred ipk <epoch_key> <fabric_id> <root_public_key>
+                                  compressed fabric id and operational IPK
+    matter-cred csr <b64>         CSR -> public key, or keypair -> CSR
+
+Arguments are literal values (base64, hex, ...) or file paths. Runs the
+matching script from matter-chip-exp's scripts/ with only `chip-cert` added to
+PATH.
+"""
+
+import os
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+SCRIPTS = {"cert": "cert-converter.py", "keypair": "keypair-converter.py",
+           "ipk": "ipk-converter.py", "csr": "csr-converter.py"}
+
+repository = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(repository / "src"))
+from matterlens.tooling import ToolError, load_tools  # noqa: E402
+
+if len(sys.argv) < 2 or sys.argv[1] not in SCRIPTS:
+    print(__doc__, file=sys.stderr)
+    sys.exit(2)
+try:
+    tool = load_tools()["matter-credentials"]
+    scripts, chip_cert = Path(tool.path("scripts")), Path(tool.path("chip_cert"))
+    python = tool.path("python") if tool.installed else sys.executable
+except ToolError as error:
+    sys.exit(f"matter-cred: {error}")
+
+with tempfile.TemporaryDirectory(prefix="matter-cred-") as bin_dir:
+    os.symlink(chip_cert, Path(bin_dir) / "chip-cert")
+    env = {**os.environ, "PATH": f"{bin_dir}{os.pathsep}{os.environ.get('PATH', '')}"}
+    command = [python, str(scripts / SCRIPTS[sys.argv[1]]), *sys.argv[2:]]
+    sys.exit(subprocess.run(command, env=env).returncode)

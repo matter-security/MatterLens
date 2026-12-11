@@ -1,0 +1,37 @@
+# Google Home Android app under test. The APKs are not committed; they are
+# kept in `local_dir` (under the ignored workspace/).
+
+package = "com.google.android.apps.chromecast.app"
+version_name = "4.38.26.0"
+version_code = 30592293
+min_sdk = 32
+target_sdk = 37
+abis = ["arm64-v8a"]
+source = "Google Play install on a test phone (last updated 2026-11-20), pulled with adb on 2026-11-25"
+
+local_dir = "workspace/google-home/apks/4.38.26.0"
+install = ["splits/base.apk", "splits/split_config.arm64_v8a.apk", "splits/split_config.en.apk", "splits/split_config.xxhdpi.apk", "splits/split_config.zh.apk"]
+# Not packed. No CHIP library in the APK: Matter commissioning goes through
+# Google Play services, which are not in this APK. Its Home and Homegraph
+# modules (Google Play services 26.45.31, pulled from the phone's
+# app_chimera on 2026-11-25) are kept in `gms/` next to the analysis APK.
+# For JADX: the splits merged into one unsigned APK with `apkeditor m`.
+analysis_apk = "merged.apk"
+
+[sha256]
+"splits/base.apk" = "9dd307f0327d5da1502707089032bd893c4016a7e6952b8008c83e040a9e9385"
+"splits/split_config.arm64_v8a.apk" = "bdb4399f5506447baeda9ff008bc1332ac26a0a60d61cbe1f604dc96f7aa3e93"
+"splits/split_config.en.apk" = "b26710115f7e9cd7dc6f75e24c44826c3f7b2a399c7728d8eb90d5711e7c8d82"
+"splits/split_config.xxhdpi.apk" = "0420944dcfa4a51e4d95a7ea28ea3472e3522f9fcdd4c5de9aa538c0073d21cc"
+"splits/split_config.zh.apk" = "24e5c714dc590cfcd363a1d03586ef9b777e6c8afa2ea8bc90d83dec4e8c1a3e"
+"merged.apk" = "1eb9cdec747da830f4781719e04a8bf291b24f30a8b04c72bca89bf88466b261"
+"gms/dl-Home.optional_264531100400.apk" = "2a638d0cfe684175a03931176746013b19aeb6bd0b428849cf8d47dbdf7bb0ca"
+"gms/dl-Homegraph.optional_264531100000.apk" = "3345658c6811642c53a389ce68f18a3406277c13aaf31f699a62e33b682484c6"
+
+# Packages analysed with the app; preflight compares them with the phones.
+# Google Play services runs Matter commissioning and control (its Home module,
+# pulled into gms/ above). It updates on its own: a different version on a
+# phone means gms/ should be pulled again.
+[[components]]
+package = "com.google.android.gms"
+version_name = "26.45.31"

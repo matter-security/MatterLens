@@ -1,0 +1,40 @@
+description = """JADX decompiler (CLI and GUI) together with JADX AI MCP: a JADX-GUI plugin that \
+serves the open project over HTTP (port 8650) and an MCP server that forwards tool calls to it."""
+# One install directory holds both; the version names both pinned releases.
+kind = "python"
+version = "1.5.6-mcp6.5.0"
+agent_path = ["{dir}/bin", "{tool_dir}/bin"]   # jadx, jadx-gui; jadx-mcp-open
+
+[[install.artifacts]]
+url = "https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip"
+sha256 = "545ea2be9c242511bc145755cf4bda2485ade42966e096f8b4d3da2a230e8974"
+unpack = true
+
+[[install.artifacts]]
+url = "https://github.com/zinja-coder/jadx-ai-mcp/releases/download/v6.5.0/jadx-mcp-server-6.5.0.zip"
+sha256 = "835d9e7386f9cb57bffb56adb2553a4fa334856b1a6e0a8fe1854112a4a5ffa4"
+unpack = true
+
+[[install.artifacts]]
+url = "https://github.com/zinja-coder/jadx-ai-mcp/releases/download/v6.5.0/jadx-ai-mcp-6.5.0.jar"
+sha256 = "adff61083c63b6cd45bf828ed34b00ae212ba2ac35785593645504955f1cbcca"
+
+[install.python]
+requirements = "{dir}/jadx-mcp-server/requirements.txt"
+
+[paths]
+executable = "{dir}/bin/jadx"
+gui = "{dir}/bin/jadx-gui"
+mcp_server = "{dir}/jadx-mcp-server/jadx_mcp_server.py"
+plugin = "{dir}/jadx-ai-mcp-6.5.0.jar"
+
+[[check]]
+command = ["{executable}", "--version"]
+expect = '^1\.5\.6$'
+
+[[check]]
+command = ["{python}", "{mcp_server}", "--help"]
+expect = 'jadx-port'
+
+[mcp]
+command = ["{python}", "{mcp_server}", "--jadx-port", "8650"]

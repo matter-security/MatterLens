@@ -1,0 +1,21 @@
+[MATTERLENS] MARK 2026-12-11T00:26:38+00:00 guest-cm-toggle-norestart
+[MATTERLENS] ▶ COMMAND  OnOff.on
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::e4c8:f5ff:feb0:8cdb%en0:27200
+  nodeId    0x00000000059E1314 (94245652)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x00000000059E1314 (94245652) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5245 exchange 35179
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::e4c8:f5ff:feb0:8cdb%en0:27200
+  nodeId    0x00000000059E1314 (94245652)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x00000000059E1314 (94245652) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5245 exchange 35179
+  commands
+    - endpoint 1  OnOff(0x0006).On(0x0001) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+

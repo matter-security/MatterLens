@@ -1,0 +1,2 @@
+{"status": "phase_done", "summary": "tuya-01 confirmed: as Administrator the guest app obtained a 20-year type=1 NOC for the owner's node id with CAT 0xFD90/0xBCD6; after the owner removed the guest, chip-exp with that NOC opened CASE to the owner's light t01-light on fabric 0x026607C5 and toggled it on (vdev log). Guest re-shared as Administrator; t01-light kept in the home for later findings.",
+ "human_request": null, "human_request_id": null}

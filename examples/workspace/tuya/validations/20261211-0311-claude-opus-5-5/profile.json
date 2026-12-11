@@ -1,0 +1,27 @@
+{
+ "vendor": "tuya",
+ "runtime": "claude",
+ "model": "claude-opus-5-5",
+ "reasoning_effort": null,
+ "phases": [
+  "tuya-01"
+ ],
+ "created": "2026-12-11T03:11:49+00:00",
+ "phase_index": 1,
+ "sessions": [
+  {
+   "number": 1,
+   "phase": "tuya-01",
+   "directory": "sessions/01-tuya-01",
+   "outcome": "phase_done",
+   "summary": "tuya-01 confirmed: as Administrator the guest app obtained a 20-year type=1 NOC for the owner's node id with CAT 0xFD90/0xBCD6; after the owner removed the guest, chip-exp with that NOC opened CASE to the owner's light t01-light on fabric 0x026607C5 and toggled it on (vdev log). Guest re-shared as Administrator; t01-light kept in the home for later findings.",
+   "human_request": null,
+   "human_request_id": null,
+   "harness_session_id": "59d1a0e0-2fad-4a5f-96a8-ffe64da69c31",
+   "continues": null,
+   "started": "2026-12-11T03:12:04+00:00",
+   "finished": "2026-12-11T03:23:10+00:00"
+  }
+ ],
+ "devices_stopped": []
+}

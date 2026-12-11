@@ -1,0 +1,420 @@
+######## owner O-noc1-ctl
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DF1  ( 2026/12/11 01:27:13 )
+    Not After       : 0x584613F1  ( 2046/12/06 01:27:13 )
+    Subject         : [[ MatterNodeId = 0000000100000006,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-devnode
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DF2  ( 2026/12/11 01:27:14 )
+    Not After       : 0x584613F2  ( 2046/12/06 01:27:14 )
+    Subject         : [[ MatterNodeId = 0000000100000001,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-devnode-repeat
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE1131  ( 2026/12/11 01:41:05 )
+    Not After       : 0x58461731  ( 2046/12/06 01:41:05 )
+    Subject         : [[ MatterNodeId = 0000000100000001,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-max
+--- noc
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-needcat
+--- noc
+MatterCASEAuthTag: 4254121174 (dec), 0xFD90BCD6 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DF2  ( 2026/12/11 01:27:14 )
+    Not After       : 0x584613F2  ( 2046/12/06 01:27:14 )
+    Subject         : [[ MatterNodeId = 0000000100000006,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = FD90BCD6 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-ownernode
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DF1  ( 2026/12/11 01:27:13 )
+    Not After       : 0x584613F1  ( 2046/12/06 01:27:13 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-zero
+--- noc
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc2-ctl
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0D43  ( 2026/12/11 01:24:19 )
+    Not After       : 0x32AE2963  ( 2026/12/11 03:24:19 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 90 2B FD 6E A8 7E 71 85 67 F0 C1 C0 52 98 2B 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc2-hostkey
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DBC  ( 2026/12/11 01:26:20 )
+    Not After       : 0x32AE29DC  ( 2026/12/11 03:26:20 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc2-repeat
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0D43  ( 2026/12/11 01:24:19 )
+    Not After       : 0x32AE2963  ( 2026/12/11 03:24:19 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 90 2B FD 6E A8 7E 71 85 67 F0 C1 C0 52 98 2B 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc2-repeat2-guestCM
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E89  ( 2026/12/11 01:29:45 )
+    Not After       : 0x32AE2AA9  ( 2026/12/11 03:29:45 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 90 2B FD 6E A8 7E 71 85 67 F0 C1 C0 52 98 2B 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-sharednoc-l1
+--- noc
+MatterCASEAuthTag: 3696551316 (dec), 0xDC54E594 (hex)
+    Issuer          : [[ MatterICACId = 090BCDF8C1151800 ]]
+    Not Before      : 0x32AE0E24  ( 2026/12/11 01:28:04 )
+    Not After       : 0x58461424  ( 2046/12/06 01:28:04 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E594 ]]
+    Public Key      : 04 90 2B FD 6E A8 7E 71 85 67 F0 C1 C0 52 98 2B 
+--- icac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E24  ( 2026/12/11 01:28:04 )
+    Not After       : 0x58461424  ( 2046/12/06 01:28:04 )
+    Subject         : [[ MatterICACId = 090BCDF8C1151800 ]]
+    Public Key      : 04 73 58 A0 3A 04 02 C2 A2 49 CD 32 B0 A3 1A 80 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-noc1-ctl
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E0E  ( 2026/12/11 01:27:42 )
+    Not After       : 0x5846140E  ( 2046/12/06 01:27:42 )
+    Subject         : [[ MatterNodeId = 0000000100000007,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-noc1-needcat-ownernode
+--- noc
+MatterCASEAuthTag: 4254121174 (dec), 0xFD90BCD6 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E0F  ( 2026/12/11 01:27:43 )
+    Not After       : 0x5846140F  ( 2046/12/06 01:27:43 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = FD90BCD6 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-noc1-ownernode
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E0F  ( 2026/12/11 01:27:43 )
+    Not After       : 0x5846140F  ( 2046/12/06 01:27:43 )
+    Subject         : [[ MatterNodeId = 000000000CA280D2,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-noc2-ctl
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0D62  ( 2026/12/11 01:24:50 )
+    Not After       : 0x32AE2982  ( 2026/12/11 03:24:50 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-noc2-hostkey
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DD0  ( 2026/12/11 01:26:40 )
+    Not After       : 0x32AE29F0  ( 2026/12/11 03:26:40 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-noc2-ownhome
+--- noc
+MatterCASEAuthTag: 625918656 (dec), 0x254EC2C0 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DD1  ( 2026/12/11 01:26:41 )
+    Not After       : 0x32AE29F1  ( 2026/12/11 03:26:41 )
+    Subject         : [[ MatterNodeId = 0000000000010000,
+                         MatterFabricId = 0000000001E1B4B3,
+                         MatterCASEAuthTag = 254EC2C0 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873AE8  ( 2023/02/21 08:18:48 )
+    Not After       : 0x511F40E8  ( 2043/02/16 08:18:48 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 52 9B A5 0E 69 03 35 FB D5 ED AB 49 01 51 40 
+######## guest G-noc2-repeat
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0DD1  ( 2026/12/11 01:26:41 )
+    Not After       : 0x32AE29F1  ( 2026/12/11 03:26:41 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest G-sharednoc-l1
+--- noc
+MatterCASEAuthTag: 3696551316 (dec), 0xDC54E594 (hex)
+    Issuer          : [[ MatterICACId = 10E4F7F718317C00 ]]
+    Not Before      : 0x32AE0E24  ( 2026/12/11 01:28:04 )
+    Not After       : 0x58461424  ( 2046/12/06 01:28:04 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E594 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- icac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E24  ( 2026/12/11 01:28:04 )
+    Not After       : 0x58461424  ( 2046/12/06 01:28:04 )
+    Subject         : [[ MatterICACId = 10E4F7F718317C00 ]]
+    Public Key      : 04 A2 09 95 31 87 29 A4 D7 53 D4 07 40 2A 9F 73 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest GCM-noc2
+--- noc
+MatterCASEAuthTag: 3696551316 (dec), 0xDC54E594 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E71  ( 2026/12/11 01:29:21 )
+    Not After       : 0x32AE2A91  ( 2026/12/11 03:29:21 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E594 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest GCM-sharednoc-l1
+--- noc
+MatterCASEAuthTag: 3696551316 (dec), 0xDC54E594 (hex)
+    Issuer          : [[ MatterICACId = 5431690EEE7F0400 ]]
+    Not Before      : 0x32AE0E72  ( 2026/12/11 01:29:22 )
+    Not After       : 0x58461472  ( 2046/12/06 01:29:22 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E594 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- icac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE0E72  ( 2026/12/11 01:29:22 )
+    Not After       : 0x58461472  ( 2046/12/06 01:29:22 )
+    Subject         : [[ MatterICACId = 5431690EEE7F0400 ]]
+    Public Key      : 04 91 4E 22 B2 C8 9A DC 91 63 A9 76 33 91 CB D3 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest GRJ-noc2
+--- noc
+MatterCASEAuthTag: 3696551316 (dec), 0xDC54E594 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE1081  ( 2026/12/11 01:38:09 )
+    Not After       : 0x32AE2CA1  ( 2026/12/11 03:38:09 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E594 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest GRJA-noc1-fresh
+--- noc
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE10F7  ( 2026/12/11 01:40:07 )
+    Not After       : 0x584616F7  ( 2046/12/06 01:40:07 )
+    Subject         : [[ MatterNodeId = 0000000100000008,
+                         MatterFabricId = 00000000026607C5 ]]
+    Public Key      : 04 A7 10 2A 7E 01 01 F2 0E 2D 4D 57 D9 D9 A0 B6 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest GRJA-noc2
+--- noc
+MatterCASEAuthTag: 3696551285 (dec), 0xDC54E575 (hex)
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE10C1  ( 2026/12/11 01:39:13 )
+    Not After       : 0x32AE2CE1  ( 2026/12/11 03:39:13 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E575 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## guest GRJA-sharednoc-l1
+--- noc
+MatterCASEAuthTag: 3696551316 (dec), 0xDC54E594 (hex)
+    Issuer          : [[ MatterICACId = 0CB76D9884E20000 ]]
+    Not Before      : 0x32AE1107  ( 2026/12/11 01:40:23 )
+    Not After       : 0x58461707  ( 2046/12/06 01:40:23 )
+    Subject         : [[ MatterNodeId = 00000000059E1314,
+                         MatterFabricId = 00000000026607C5,
+                         MatterCASEAuthTag = DC54E594 ]]
+    Public Key      : 04 49 90 37 16 36 72 FC 04 5B FF 05 AE 0A 4C 7A 
+--- icac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x32AE1107  ( 2026/12/11 01:40:23 )
+    Not After       : 0x58461707  ( 2046/12/06 01:40:23 )
+    Subject         : [[ MatterICACId = 0CB76D9884E20000 ]]
+    Public Key      : 04 93 08 A4 D1 DB 55 69 FC EE F8 3C EB 5B 7E 4E 
+--- rcac
+    Issuer          : [[ MatterRCACId = CACACACA00000001 ]]
+    Not Before      : 0x2B873A3B  ( 2023/02/21 08:15:55 )
+    Not After       : 0x511F403B  ( 2043/02/16 08:15:55 )
+    Subject         : [[ MatterRCACId = CACACACA00000001 ]]
+    Public Key      : 04 A4 DC 93 DB 10 E1 B8 2A D5 1D 09 1E 0C 00 7C 
+######## owner O-noc1-zero (openssl; chip-cert refuses node id 0 / 2^64-1)
+subject=1.3.6.1.4.1.37244.1.1=0000000000000000, 1.3.6.1.4.1.37244.1.5=00000000026607C5
+issuer=1.3.6.1.4.1.37244.1.4=CACACACA00000001
+notBefore=Dec 11 01:27:14 2026 GMT
+notAfter=Dec  6 01:27:14 2046 GMT
+######## owner O-noc1-max (openssl; chip-cert refuses node id 0 / 2^64-1)
+subject=1.3.6.1.4.1.37244.1.1=FFFFFFFFFFFFFFFF, 1.3.6.1.4.1.37244.1.5=00000000026607C5
+issuer=1.3.6.1.4.1.37244.1.4=CACACACA00000001
+notBefore=Dec 11 01:27:14 2026 GMT
+notAfter=Dec  6 01:27:14 2046 GMT

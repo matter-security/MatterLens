@@ -1,0 +1,21 @@
+[MATTERLENS] MARK 2026-12-11T00:27:17+00:00 owner-open-device
+[MATTERLENS] ▶ COMMAND  OnOff.off
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:20883
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5246 exchange 24815
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:20883
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5246 exchange 24815
+  commands
+    - endpoint 1  OnOff(0x0006).Off(0x0000) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+

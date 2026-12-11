@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "I've written the Tuya model (`Tuya.tla`, `Tuya.cfg`) and it checks: the structural invariants hold, every witness is reachable, and each shared role finishes. I've marked the phase `phase_done`.\n\n**What's in the model**\n- **Parties:** the cloud (holds the home's root key and signs every NOC, the operational certificates devices use to authenticate), the owner's and guest's apps, the owner's `light`, and a `guestDevice` the guest brings, since an Administrator may add devices. There is no hub.\n- **Cloud APIs:**\n  - `noc.issue` type=2: the controller NOC for the caller's own node id.\n  - `noc.issue` type=1: a device NOC for any node id, with or without the device CAT that every device ACL grants Administer.\n  - `smartlife.m.matter.noc.issue`: the single-device-share path.\n  - `derivation.passcode.get`: the window passcode.\n- **Matter flows:**\n  - The adding member's phone commissions the device and names its own node as the device's first administrator.\n  - The phone then replaces the whole ACL with the cloud's `acl.sync` list, as an inline write that is allowed only with Administer.\n  - Each phone controls devices over its own CASE session.\n  - Share over Matter, and the owner deleting a device (RemoveFabric).\n- **Sharing and removal:** the guest's node enters the cloud's ACL list the first time it is shared. Removal changes only the cloud. After re-sharing, the node stays out of the list.\n- **Library:** no changes. The three files are used as they are.\n\n**Narrowing to keep the checks small** (each is recorded in `model-notes.md`):\n- **Guest's type=1 requests:** only with the device CAT and the owner's node id. Every other value gives the guest nothing more than this one.\n- **Guest's device:** it does not open CASE sessions itself. The guest's app can do what such a session would allow, and the properties still count the device's capability.\n- **Certificate, key and node ids:** the cfg reserves separate ids for the apps' NOCs and for the guest's device. This was the change that made the Administrator check finish: it had passed 4.5M states and timed out after 10 minutes. Ids are opaque, so this changes no behaviour.\n- **Left out:** the phone revoking an already open window before Share over Matter, and the owner closing CASE sessions. Neither would give the guest anything.\n\n**Checks** (`tlc-out/`)\n\n| Check | Result |\n| --- | --- |\n| cfg invariants, all roles together | OK, 376,601 states, 97 s |\n| Administrator alone | OK, 223,473 states, 58 s |\n| CommonMember alone / DeviceShare alone | OK, 1,053 states each, 1 s |\n| `NeverCommissioned`, `NeverToggled`, `GuestNeverDelegated` | violated, so reachable |\n| `NeverGuestAddsDevice`, `NeverSharedGuestControls` (also per CommonMember and DeviceShare), `NeverOwnerRemovesDevice` | violated, so reachable |\n\n`NeverCommissioned` is violated in the initial state because the light starts already commissioned. I confirmed that the two security properties evaluate, but checking them is the next stage's job, so I'm not reporting results here.\n\n`model-notes.md`, `journal.md` and `sessions/02-model-construction/end.json` are updated.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 3842.464,
+  "steps": 34,
+  "tool_calls": 33,
+  "usage": {
+    "input_tokens": 64,
+    "output_tokens": 56636,
+    "reasoning_tokens": 23497,
+    "cache_read_tokens": 3674287,
+    "cache_write_tokens": 135209,
+    "cost_usd": 2.9495054000000005
+  },
+  "error": null
+}

@@ -1,0 +1,2 @@
+{"time": "2026-12-11T00:06:59+00:00", "phone": "emulator-5554", "action": "off", "result": "ok", "reason": "Tuya app pins a1.tuyaus.com (ThingCertificatePinner): home page fails to load under interception; API plaintext read with Frida hooks instead"}
+{"time": "2026-12-11T00:07:15+00:00", "phone": "PIXEL-SERIAL", "action": "off", "result": "ok", "reason": "Tuya app pins a1.tuyaus.com (ThingCertificatePinner): home page fails to load under interception; API plaintext read with Frida hooks instead"}

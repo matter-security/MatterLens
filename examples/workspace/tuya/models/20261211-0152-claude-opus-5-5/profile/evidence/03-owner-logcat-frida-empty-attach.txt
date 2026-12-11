@@ -1,0 +1,872 @@
+12-10 18:32:36.342 I/logd    (  152): logdr: UID=0 GID=0 PID=5883 b tail=0 logMask=bf pid=0 start=0ns deadline=0ns
+12-10 18:32:37.453 D/AT      (  459): AT< +CSQ: 2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,99,107,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647,2147483647
+12-10 18:32:37.463 D/StatusBarIconController(  762): ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-10 18:32:38.353 I/ActivityManager(  545): Process com.tuya.smart (pid 4779) has died: fg  TOP 
+12-10 18:32:38.353 I/am_proc_died(  545): [0,4779,com.tuya.smart,0,2]
+12-10 18:32:38.359 I/WindowManager(  545): WIN DEATH: Window{a39b833 u0 com.tuya.smart/com.thingclips.smart.family.familymember.activity.FamilyMemberActivity}
+12-10 18:32:38.414 I/cr_ChildProcessService( 5017): Destroying ChildProcessService pid=5017
+12-10 18:32:38.536 I/ocessService0:0( 5017): System.exit called, status: 0
+12-10 18:32:38.537 I/AndroidRuntime( 5017): VM exiting with result code 0, cleanup skipped.
+12-10 18:32:38.545 I/libprocessgroup(  545): Successfully killed process cgroup uid 10199 pid 4779 in 117ms
+12-10 18:32:38.547 D/ConnectivityService(  545): releasing NetworkRequest [ REQUEST id=2064, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ] (release request)
+12-10 18:32:38.548 D/ConnectivityService(  545): releasing NetworkRequest [ REQUEST id=2066, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ] (release request)
+12-10 18:32:38.549 D/ConnectivityService(  545): releasing NetworkRequest [ REQUEST id=2076, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ] (release request)
+12-10 18:32:38.557 I/serviceDiscovery(  545): [MdnsDiscoveryManager] Unregistering listener for serviceType:_matter._tcp.local
+12-10 18:32:38.560 I/serviceDiscovery(  545): [MdnsSocketProvider] Stop monitoring sockets.
+12-10 18:32:38.561 I/TetheringManager(  545): unregisterTetheringEventCallback caller:android
+12-10 18:32:38.564 E/NsdService(  545): id 546 for 5 has no client mapping
+12-10 18:32:38.564 E/NsdService(  545): Unhandled { when=-6ms what=23 arg1=546 arg2=5 obj=android.net.connectivity.com.android.server.NsdService$MdnsEvent@9d77c26 target=android.net.connectivity.com.android.internal.util.StateMachine$SmHandler }
+12-10 18:32:38.566 W/system_server(  545): Long monitor contention with owner binder:545_17 (2830) at android.os.BinderProxy android.os.BinderProxy.getInstance(long, long)(BinderProxy.java:452) waiters=0 in android.os.BinderProxy android.os.BinderProxy.getInstance(long, long) for 210ms
+12-10 18:32:38.567 I/dvm_lock_sample(  545): [system_server,0,binder:545_1A,210,BinderProxy.java,448,android.os.BinderProxy android.os.BinderProxy.getInstance(long, long),-,452,android.os.BinderProxy android.os.BinderProxy.getInstance(long, long),42]
+12-10 18:32:38.567 W/InputManager-JNI(  545): Input channel object 'a39b833 com.tuya.smart/com.thingclips.smart.family.familymember.activity.FamilyMemberActivity (client)' was disposed without first being removed with the input manager!
+12-10 18:32:38.569 I/ImeTracker(  545): com.tuya.smart:b48b82f8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-10 18:32:38.570 I/ImeTracker(  545): com.tuya.smart:b48b82f8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 18:32:38.584 E/IPCThreadState(  545): Binder transaction failure: 13248654/29189/-3
+12-10 18:32:38.585 W/WindowManager(  545): Cannot find window which accessibility connection is added to
+12-10 18:32:38.586 I/WindowManager(  545): WIN DEATH: Window{9b059f2 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity}
+12-10 18:32:38.586 W/InputManager-JNI(  545): Input channel object '9b059f2 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity (client)' was disposed without first being removed with the input manager!
+12-10 18:32:38.587 I/binder_alloc(  604): 5017: binder_alloc_buf, no vma
+12-10 18:32:38.587 I/binder  (  604): cannot allocate buffer: vma cleared, target dead or dying
+12-10 18:32:38.587 I/binder  (  604): 545:604 transaction async to 5017:0 failed 13248654/29189/-3, size 84-0 line 3406
+12-10 18:32:38.589 I/Zygote  (  824): Process 5017 exited cleanly (0)
+12-10 18:32:38.595 W/system_server(  545): Long monitor contention with owner binder:545_A (1000) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=3 in void com.android.server.wm.WindowState$DeathRecipient.binderDied() for 230ms
+12-10 18:32:38.595 I/dvm_lock_sample(  545): [system_server,0,binder:545_2,230,WindowState.java,2920,void com.android.server.wm.WindowState$DeathRecipient.binderDied(),ActivityTaskManagerService.java,1133,android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int),46]
+12-10 18:32:38.595 I/WindowManager(  545): WIN DEATH: Window{1aeb4b6 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilyManageActivity}
+12-10 18:32:38.597 W/InputManager-JNI(  545): Input channel object '1aeb4b6 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilyManageActivity (client)' was disposed without first being removed with the input manager!
+12-10 18:32:38.606 W/system_server(  545): Long monitor contention with owner binder:545_16 (2668) at void com.android.server.accessibility.AccessibilityWindowManager$RemoteAccessibilityConnection.binderDied()(AccessibilityWindowManager.java:1046) waiters=0 in void com.android.server.accessibility.AccessibilityWindowManager$RemoteAccessibilityConnection.binderDied() for 220ms
+12-10 18:32:38.607 I/dvm_lock_sample(  545): [system_server,1,binder:545_9,220,AccessibilityWindowManager.java,1044,void com.android.server.accessibility.AccessibilityWindowManager$RemoteAccessibilityConnection.binderDied(),-,1046,void com.android.server.accessibility.AccessibilityWindowManager$RemoteAccessibilityConnection.binderDied(),44]
+12-10 18:32:38.607 W/system_server(  545): Long monitor contention with owner binder:545_A (1000) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=4 in void com.android.server.wm.Session.binderDied() for 234ms
+12-10 18:32:38.608 I/dvm_lock_sample(  545): [system_server,0,binder:545_1,234,Session.java,190,void com.android.server.wm.Session.binderDied(),ActivityTaskManagerService.java,1133,android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int),46]
+12-10 18:32:38.610 W/system_server(  545): Long monitor contention with owner binder:545_A (1000) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=5 in void com.android.server.wm.WindowState$DeathRecipient.binderDied() for 240ms
+12-10 18:32:38.610 E/BpTransactionCompletedListener(  393): Failed to transact (-32)
+12-10 18:32:38.611 I/dvm_lock_sample(  545): [system_server,1,binder:545_14,240,WindowState.java,2920,void com.android.server.wm.WindowState$DeathRecipient.binderDied(),ActivityTaskManagerService.java,1133,android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int),48]
+12-10 18:32:38.611 I/WindowManager(  545): WIN DEATH: Window{2dc7a1d u0 com.tuya.smart/com.thingclips.smart.hometab.activity.FamilyHomeActivity}
+12-10 18:32:38.612 W/InputManager-JNI(  545): Input channel object '2dc7a1d com.tuya.smart/com.thingclips.smart.hometab.activity.FamilyHomeActivity (client)' was disposed without first being removed with the input manager!
+12-10 18:32:38.618 I/input_focus(  545): [Requesting to set focus to null window,reason=UpdateInputWindows]
+12-10 18:32:38.619 W/WindowManager(  545): Cannot find window which accessibility connection is added to
+12-10 18:32:38.620 W/WindowManager(  545): Cannot find window which accessibility connection is added to
+12-10 18:32:38.621 W/WindowManager(  545): Cannot find window which accessibility connection is added to
+12-10 18:32:38.624 I/libprocessgroup(  545): Successfully killed process cgroup uid 99037 pid 5017 in 0ms
+12-10 18:32:38.630 E/system_server(  545): updateValue is called with a value {0, 0, 0, 0, 0, 0, 0, 0}, which is lower than the previous value {548, 455, 481, 296, 716, 1320, 510, 597}
+12-10 18:32:38.633 W/ActivityTaskManager(  545): Force removing ActivityRecord{c3c1784 u0 com.tuya.smart/com.thingclips.smart.family.familymember.activity.FamilyMemberActivity t128}: app died, no saved state
+12-10 18:32:38.633 I/wm_finish_activity(  545): [0,205264772,128,com.tuya.smart/com.thingclips.smart.family.familymember.activity.FamilyMemberActivity,proc died without state saved]
+12-10 18:32:38.635 V/WindowManagerShell(  762): Transition requested: android.os.BinderProxy@77fc0b7 TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+12-10 18:32:38.647 D/EGL_emulation(  762): app_time_stats: avg=11110.74ms min=11110.74ms max=11110.74ms count=1
+12-10 18:32:38.656 D/CompatibilityChangeReporter(  545): Compat change id reported: 205907456; UID 10199; state: ENABLED
+12-10 18:32:38.665 W/system_server(  545): Long monitor contention with owner binder:545_3 (604) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1584) waiters=0 in void com.android.server.am.BroadcastQueueModernImpl.updateRunningList() for 195ms
+12-10 18:32:38.667 I/dvm_lock_sample(  545): [system_server,1,ActivityManager,195,BroadcastQueueModernImpl.java,389,void com.android.server.am.BroadcastQueueModernImpl.updateRunningList(),ActivityManagerService.java,1584,void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(),39]
+12-10 18:32:38.668 I/dvm_lock_sample(  545): [system_server,0,binder:545_1A,81,ActivityManagerService.java,1582,void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(),-,1584,void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(),16]
+12-10 18:32:38.669 I/am_uid_stopped(  545): 99037
+12-10 18:32:38.669 W/ActivityManager(  545): setHasOverlayUi called on unknown pid: 4779
+12-10 18:32:38.671 V/WindowManager(  545): Unknown focus tokens, dropping reportFocusChanged
+12-10 18:32:38.673 D/CompatibilityChangeReporter(  545): Compat change id reported: 135634846; UID 10199; state: DISABLED
+12-10 18:32:38.674 D/CompatibilityChangeReporter(  545): Compat change id reported: 177438394; UID 10199; state: DISABLED
+12-10 18:32:38.674 D/CompatibilityChangeReporter(  545): Compat change id reported: 135772972; UID 10199; state: DISABLED
+12-10 18:32:38.675 I/BpBinder(  393): onLastStrongRef automatically unlinking death recipients: 
+12-10 18:32:38.677 D/DisplayManagerService(  545): Drop pending events for gone uid 99037
+12-10 18:32:38.682 I/Process ( 4890): Sending signal. PID: 4890 SIG: 9
+12-10 18:32:38.689 D/CompatibilityChangeReporter(  545): Compat change id reported: 143937733; UID 10199; state: ENABLED
+12-10 18:32:38.728 D/Zygote  (  356): Forked child process 5890
+12-10 18:32:38.728 W/ActivityManager(  545): Slow operation: 56ms so far, now at startProcess: returned from zygote!
+12-10 18:32:38.728 W/ActivityManager(  545): Slow operation: 56ms so far, now at startProcess: done updating battery stats
+12-10 18:32:38.729 I/am_proc_start(  545): [0,5890,10199,com.tuya.smart,top-activity,{com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity}]
+12-10 18:32:38.729 W/ActivityManager(  545): Slow operation: 56ms so far, now at startProcess: building log message
+12-10 18:32:38.729 I/ActivityManager(  545): Start proc 5890:com.tuya.smart/u0a199 for top-activity {com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity}
+12-10 18:32:38.729 W/ActivityManager(  545): Slow operation: 56ms so far, now at startProcess: starting to update pids map
+12-10 18:32:38.729 W/ActivityManager(  545): Slow operation: 56ms so far, now at startProcess: done updating pids map
+12-10 18:32:38.750 I/AssistantForeground( 1532): (REDACTED) Get launcher package: %s
+12-10 18:32:38.752 D/SplashScreenView(  762): Build android.window.SplashScreenView{f38cd42 V.E...... ......ID 0,0-0,0}
+12-10 18:32:38.752 D/SplashScreenView(  762): Icon: view: null drawable: null size: 0
+12-10 18:32:38.752 D/SplashScreenView(  762): Branding: view: android.view.View{cc5b153 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 18:32:38.758 W/BatteryExternalStatsWorker(  545): error reading Bluetooth stats: 11
+12-10 18:32:38.768 D/RIL     (  459): onRequest: GET_ACTIVITY_INFO, sState: 10
+12-10 18:32:38.772 D/TelephonyManager(  545): requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=180090176 mSleepTimeMs=0 mIdleTimeMs=180089762 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-10 18:32:38.779 I/am_pss  (  545): [3168,10181,com.google.android.providers.media.module:PhotoPicker,30357504,1970176,22004736,114958336,0,19,6]
+12-10 18:32:38.790 I/ActivityManager(  545): Process com.tuya.smart:monitor (pid 4890) has died: fg  SVC 
+12-10 18:32:38.793 I/am_proc_died(  545): [0,4890,com.tuya.smart:monitor,0,10]
+12-10 18:32:38.793 I/Zygote  (  356): Process 4890 exited due to signal 9 (Killed)
+12-10 18:32:38.800 I/libprocessgroup(  545): Successfully killed process cgroup uid 10199 pid 4890 in 0ms
+12-10 18:32:38.800 E/WifiMulticastLockManager(  545): Multicaster binderDied
+12-10 18:32:38.807 W/UsageStatsService(  545): Unexpected activity event reported! (com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity event : 23 instanceId : 18854228)
+12-10 18:32:38.807 W/UsageStatsService(  545): Unexpected activity event reported! (com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilyManageActivity event : 23 instanceId : 52951648)
+12-10 18:32:38.807 W/UsageStatsService(  545): Unexpected activity event reported! (com.tuya.smart/com.thingclips.smart.hometab.activity.FamilyHomeActivity event : 23 instanceId : 233178465)
+12-10 18:32:38.810 D/CompatibilityChangeReporter(  545): Compat change id reported: 265195908; UID 10199; state: ENABLED
+12-10 18:32:38.812 D/IpClient.wlan0(  842): set max DTIM multiplier to 9
+12-10 18:32:38.816 I/libc    ( 5890): SetHeapTaggingLevel: tag level set to 0
+12-10 18:32:38.821 E/WifiStaIfaceAidlImpl(  545): installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-10 18:32:38.831 D/CoreBackPreview(  545): Window{4e410b0 u0 Splash Screen com.tuya.smart}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b6410e5, mPriority=0, mIsAnimationCallback=false}
+12-10 18:32:38.837 E/WifiStaIfaceAidlImpl(  545): setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-10 18:32:38.837 I/com.tuya.smart( 5890): Using CollectorTypeCC GC.
+12-10 18:32:38.841 I/netd    (  355): tetherGetStats() -> {[]} <1.81ms>
+12-10 18:32:38.854 W/CpuPowerCalculator(  545): UID 10199 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.855 W/CpuPowerCalculator(  545): UID 10199 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.857 W/CpuPowerCalculator(  545): UID 10199 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.858 W/CpuPowerCalculator(  545): UID 10199 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10198 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10198 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10198 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10198 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10197 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10197 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10197 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.861 W/CpuPowerCalculator(  545): UID 10197 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.864 W/CpuPowerCalculator(  545): UID 10196 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.864 W/CpuPowerCalculator(  545): UID 10196 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.864 W/CpuPowerCalculator(  545): UID 10196 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.864 W/CpuPowerCalculator(  545): UID 10196 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.864 W/CpuPowerCalculator(  545): UID 10196 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.864 W/CpuPowerCalculator(  545): UID 10196 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10195 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10195 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10195 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10195 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10195 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10194 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.865 W/CpuPowerCalculator(  545): UID 10194 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10194 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10194 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10194 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10194 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10193 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10193 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10193 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10193 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10193 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10192 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10192 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10192 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10192 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10192 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10189 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10189 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10189 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10189 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10186 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10186 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10186 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10186 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10186 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10185 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10182 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10182 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10182 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10182 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10182 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10181 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10181 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10181 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10181 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10180 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10180 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10180 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10180 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10180 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10179 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10179 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10179 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10179 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10179 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10177 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10177 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10177 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10177 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10169 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10169 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10169 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10169 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10169 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10168 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10168 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10168 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10168 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10164 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10164 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10164 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10164 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.867 W/CpuPowerCalculator(  545): UID 10164 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10163 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10163 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10163 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10163 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10162 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10162 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10162 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10162 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10162 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10161 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10161 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10161 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10156 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10156 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10156 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10156 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10156 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10156 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10155 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10155 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10155 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10155 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10155 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10154 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10154 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10154 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10154 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10154 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10153 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10153 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10152 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10152 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10152 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10150 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10150 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10150 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10150 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10150 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10149 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10149 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10149 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10149 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10149 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10147 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10147 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10147 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10147 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10147 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10146 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10146 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10146 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10146 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10146 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10146 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10145 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10145 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10143 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10143 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10143 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10143 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10141 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10141 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10141 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10141 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10141 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10140 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10140 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10140 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10140 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10139 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.868 W/CpuPowerCalculator(  545): UID 10139 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10139 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10139 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10136 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10136 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10136 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10136 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10132 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10132 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10132 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10132 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10132 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10131 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10131 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10131 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10131 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10130 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10130 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10130 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10130 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10130 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10129 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10129 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10129 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10129 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10128 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10128 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10128 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10128 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10128 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10128 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10127 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10127 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10127 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10127 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10127 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10126 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10126 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10126 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10126 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10126 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10125 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10125 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10125 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10125 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10124 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10124 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10124 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10124 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10123 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10123 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10123 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10123 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10122 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10122 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10122 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10122 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10122 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10121 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10121 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10121 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10121 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10121 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10120 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.869 W/CpuPowerCalculator(  545): UID 10120 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10120 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10120 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10118 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10118 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10118 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10118 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10118 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10113 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10113 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10113 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10113 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10106 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10106 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10106 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10106 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10106 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10106 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10104 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10104 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10104 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10104 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10102 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10102 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10102 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10102 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10102 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10099 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10099 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10099 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10098 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10098 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10098 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10098 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10094 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10094 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10094 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10093 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10093 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10093 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10093 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10092 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10092 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10092 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10091 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10091 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10091 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10091 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10090 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10090 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.870 W/CpuPowerCalculator(  545): UID 10090 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10088 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10088 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10088 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10088 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10088 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10088 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10086 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10086 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10086 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10086 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10086 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10084 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10084 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10084 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10084 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 10084 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 9999 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 9999 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 2000 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 2000 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 2000 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 2000 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1092 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1092 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1086 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1086 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1082 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1082 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1080 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1080 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1076 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1076 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1073 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1073 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1073 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1073 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1072 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1072 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1069 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1069 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1068 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1068 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1068 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1068 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 E/com.tuya.smart( 5890): Not starting debugger since process cannot load the jdwp agent.
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1067 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1067 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1066 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1066 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1064 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1064 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1058 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1058 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1053 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1053 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1047 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1047 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1046 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1046 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1041 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1041 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1040 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1040 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1036 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1036 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1027 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1027 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1027 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1021 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1021 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1020 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1020 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1019 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1019 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1017 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1017 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1013 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1013 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1010 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1010 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1002 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1002 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1002 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1002 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1002 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1001 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.871 W/CpuPowerCalculator(  545): UID 1001 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 1001 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 1001 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 1000 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 1000 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 1000 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 1000 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 0 CPU cluster # mismatch: Power Profile # 2 actual # 4
+12-10 18:32:38.872 W/CpuPowerCalculator(  545): UID 0 CPU freq # mismatch: Power Profile # 2 actual # 8
+12-10 18:32:39.549 I/Zygote  (  356): Process 4779 exited due to signal 9 (Killed)
+12-10 18:32:39.558 I/am_proc_bound(  545): [0,5890,com.tuya.smart]
+12-10 18:32:39.564 I/wm_restart_activity(  545): [0,57981095,128,com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity]
+12-10 18:32:39.567 I/wm_set_resumed_activity(  545): [0,com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity,minimalResumeActivityLocked - onActivityStateChanged]
+12-10 18:32:39.573 D/CompatibilityChangeReporter( 5890): Compat change id reported: 171979766; UID 10199; state: ENABLED
+12-10 18:32:39.573 D/CompatibilityChangeReporter( 5890): Compat change id reported: 242716250; UID 10199; state: ENABLED
+12-10 18:32:39.580 D/CompatibilityChangeReporter(  545): Compat change id reported: 170503758; UID 10199; state: ENABLED
+12-10 18:32:39.601 E/OpenGLRenderer(  762): Unable to match the desired swap behavior.
+12-10 18:32:39.606 D/nativeloader( 5890): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/lib/arm64:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/base.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.tuya.smart
+12-10 18:32:39.612 D/ApplicationLoaders( 5890): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-10 18:32:39.612 D/ApplicationLoaders( 5890): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-10 18:32:39.645 V/WindowManager(  545): Sent Transition #941 createdAt=12-10 18:32:38.633 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+12-10 18:32:39.645 V/WindowManager(  545):     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-10 18:32:39.645 V/WindowManager(  545):     info={id=941 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=TO_FRONT f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{374b8a7 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity)/@0xf2fd6ec sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+12-10 18:32:39.648 V/WindowManagerShell(  762): onTransitionReady android.os.BinderProxy@77fc0b7: {id=941 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=TO_FRONT f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{374b8a7 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity)/@0xbdcba54 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+12-10 18:32:39.649 V/WindowManagerShell(  762): Playing animation for (#941)android.os.BinderProxy@77fc0b7@0
+12-10 18:32:39.650 V/WindowManagerShell(  762):  try handler com.android.wm.shell.transition.DefaultMixedHandler@4ca9013
+12-10 18:32:39.651 V/WindowManagerShell(  762):  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@3d75250
+12-10 18:32:39.652 V/WindowManagerShell(  762):  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@7a29c49
+12-10 18:32:39.652 V/WindowManagerShell(  762):  try handler com.android.wm.shell.recents.RecentsTransitionHandler@550f94e
+12-10 18:32:39.652 V/ShellRecents(  762): RecentsTransitionHandler.startAnimation: no controller found
+12-10 18:32:39.652 V/WindowManagerShell(  762):  try handler com.android.wm.shell.pip.PipTransition@fc41a6f
+12-10 18:32:39.653 V/WindowManagerShell(  762):  try handler com.android.wm.shell.splitscreen.StageCoordinator@767437c
+12-10 18:32:39.653 V/WindowManagerShell(  762):  try handler com.android.wm.shell.transition.RemoteTransitionHandler@b6fb405
+12-10 18:32:39.653 V/WindowManagerShell(  762): Transition doesn't have explicit remote, search filters for match for {id=941 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=TO_FRONT f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{374b8a7 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity)/@0xbdcba54 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+12-10 18:32:39.653 W/ziparchive( 5890): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.dm': No such file or directory
+12-10 18:32:39.653 W/ziparchive( 5890): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.dm': No such file or directory
+12-10 18:32:39.654 V/WindowManagerShell(  762):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@c087c5f, appThread = android.app.IApplicationThread$Stub$Proxy@5fc16ac, debugName = LauncherToDream }}
+12-10 18:32:39.655 W/com.tuya.smart( 5890): Entry not found
+12-10 18:32:39.655 V/WindowManagerShell(  762):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@463f75, appThread = android.app.IApplicationThread$Stub$Proxy@ebcdb0a, debugName = QuickstepLaunchHome }}
+12-10 18:32:39.655 V/WindowManagerShell(  762):  Delegate animation for #941 to null
+12-10 18:32:39.656 V/WindowManagerShell(  762):  try handler com.android.wm.shell.transition.DefaultTransitionHandler@ee426
+12-10 18:32:39.656 V/WindowManagerShell(  762): start default transition animation, info = {id=941 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=TO_FRONT f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{374b8a7 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity)/@0xbdcba54 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0}]}
+12-10 18:32:39.657 W/ziparchive( 5890): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.dm': No such file or directory
+12-10 18:32:39.657 W/ziparchive( 5890): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.dm': No such file or directory
+12-10 18:32:39.661 V/WindowManagerShell(  762): loadAnimation: anim=android.view.animation.AnimationSet@7e9cf9 animAttr=0x6 type=CLOSE isEntrance=true
+12-10 18:32:39.664 W/com.tuya.smart( 5890): Entry not found
+12-10 18:32:39.666 D/nativeloader( 5890): Configuring clns-7 for other apk /data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/base.apk:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.apk:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/lib/arm64:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/base.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.tuya.smart
+12-10 18:32:39.670 D/EGL_emulation(  762): app_time_stats: avg=136.47ms min=7.18ms max=843.29ms count=7
+12-10 18:32:39.716 V/WindowManagerShell(  762):  animated by com.android.wm.shell.transition.DefaultTransitionHandler@ee426
+12-10 18:32:39.720 W/Looper  (  762): Slow dispatch took 68ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@59a69bb m=0
+12-10 18:32:39.720 W/Looper  (  762): Slow delivery took 65ms wmshell.main h=android.os.Handler c=com.android.wm.shell.bubbles.BubbleController$BubblesImpl$$ExternalSyntheticLambda5@221f231 m=0
+12-10 18:32:39.733 V/GraphicsEnvironment( 5890): Currently set values for:
+12-10 18:32:39.733 V/GraphicsEnvironment( 5890):   angle_gl_driver_selection_pkgs=[]
+12-10 18:32:39.733 V/GraphicsEnvironment( 5890):   angle_gl_driver_selection_values=[]
+12-10 18:32:39.733 V/GraphicsEnvironment( 5890): ANGLE GameManagerService for com.tuya.smart: false
+12-10 18:32:39.734 V/GraphicsEnvironment( 5890): com.tuya.smart is not listed in per-application setting
+12-10 18:32:39.734 V/GraphicsEnvironment( 5890): Neither updatable production driver nor prerelease driver is supported.
+12-10 18:32:39.749 I/MMKV    ( 5890): <native-bridge.cpp:107::JNI_OnLoad> current API level = 34, libc++_shared=?
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV.cpp:156::initialize> version v1.2.10, page size 4096, arch arm64-v8a
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV.cpp:167::initialize> armv8 AES instructions is supported
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV.cpp:175::initialize> armv8 CRC32 instructions is supported
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [thing_app_lang] with 220 actual size, file size 4096, InterProcess 0, meta info version:3
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [thing_app_lang] with crc 3782186267 sequence 1 version 3
+12-10 18:32:39.750 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_app_lang] with 1 key-values
+12-10 18:32:39.779 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [thing_dynamic_string] with 3450 actual size, file size 4096, InterProcess 0, meta info version:3
+12-10 18:32:39.779 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [thing_dynamic_string] with crc 3525149627 sequence 1 version 3
+12-10 18:32:39.779 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_dynamic_string] with 14 key-values
+12-10 18:32:39.791 D/CompatibilityChangeReporter( 5890): Compat change id reported: 183155436; UID 10199; state: ENABLED
+12-10 18:32:39.852 D/BtGatt.ScanManager(  879): uid 10128 isForeground true scanMode -1
+12-10 18:32:39.876 W/ziparchive( 5890): Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-10 18:32:39.877 W/ziparchive( 5890): Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-10 18:32:40.020 I/FA      ( 5890): App measurement initialized, version: 82001
+12-10 18:32:40.021 I/FA      ( 5890): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-10 18:32:40.021 I/FA      ( 5890): To enable faster debug mode event logging run:
+12-10 18:32:40.021 I/FA      ( 5890):   adb shell setprop debug.firebase.analytics.app com.tuya.smart
+12-10 18:32:40.037 D/CompatibilityChangeReporter( 5890): Compat change id reported: 160794467; UID 10199; state: ENABLED
+12-10 18:32:40.101 W/AccessibilityManagerService(  545):  wait for adding window timeout: 1025
+12-10 18:32:40.138 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.138 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [GLOBAL_SECURITY_KEY] with 1933 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:40.138 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [GLOBAL_SECURITY_KEY] with crc 2611565657 sequence 1 version 3
+12-10 18:32:40.138 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [GLOBAL_SECURITY_KEY] with 33 key-values
+12-10 18:32:40.142 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [MMMANAGER_THING_KV_1] with 848 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:40.142 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [MMMANAGER_THING_KV_1] with crc 331728060 sequence 1 version 3
+12-10 18:32:40.142 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [MMMANAGER_THING_KV_1] with 31 key-values
+12-10 18:32:40.147 W/AccessibilityWindowsPopulator(  545): Windows change within in 2 frames continuously over 500 ms and notify windows changed immediately
+12-10 18:32:40.150 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.155 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [thing_device_identity_v1] with 238 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:40.155 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [thing_device_identity_v1] with crc 374773908 sequence 1 version 3
+12-10 18:32:40.155 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_device_identity_v1] with 7 key-values
+12-10 18:32:40.164 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.166 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [Login_user_main] with 30150 actual size, file size 32768, InterProcess 1, meta info version:3
+12-10 18:32:40.167 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [Login_user_main] with crc 2971762203 sequence 6 version 3
+12-10 18:32:40.167 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [Login_user_main] with 3 key-values
+12-10 18:32:40.168 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.169 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [Login_user_other] with 2692 actual size, file size 16384, InterProcess 1, meta info version:3
+12-10 18:32:40.169 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [Login_user_other] with crc 2761997281 sequence 4 version 3
+12-10 18:32:40.169 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [Login_user_other] with 3 key-values
+12-10 18:32:40.178 V/WindowManagerShell(  762): Transition animation finished (aborted=false), notifying core (#941)android.os.BinderProxy@77fc0b7@0
+12-10 18:32:40.183 V/WindowManager(  545): Finish Transition #941: created at 12-10 18:32:38.633 collect-started=0.113ms request-sent=0.215ms started=27.306ms ready=936.33ms sent=1010.866ms finished=1549.431ms
+12-10 18:32:40.196 V/WindowManagerShell(  762): Track 0 became idle
+12-10 18:32:40.197 V/WindowManagerShell(  762): All active transition animations finished
+12-10 18:32:40.197 W/Looper  (  762): Drained
+12-10 18:32:40.221 D/ActivityManager(  545): sync unfroze 28012 com.google.android.gms for 6
+12-10 18:32:40.225 I/am_unfreeze(  545): [28012,com.google.android.gms,6]
+12-10 18:32:40.259 D/BoundBrokerSvc(28012): onBind: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-10 18:32:40.259 D/BoundBrokerSvc(28012): Loading bound service for intent: Intent { act=com.google.android.gms.measurement.START pkg=com.google.android.gms }
+12-10 18:32:40.328 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.336 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [common_app_data] with 724 actual size, file size 4096, InterProcess 0, meta info version:3
+12-10 18:32:40.336 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [common_app_data] with crc 2439588218 sequence 2 version 3
+12-10 18:32:40.336 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [common_app_data] with 7 key-values
+12-10 18:32:40.342 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.344 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [thing_secure_store_hints_v2] with 2637 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:40.344 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [thing_secure_store_hints_v2] with crc 995307958 sequence 1 version 3
+12-10 18:32:40.344 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_secure_store_hints_v2] with 5 key-values
+12-10 18:32:40.346 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.346 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.350 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [preferences_global_key] with 122271 actual size, file size 131072, InterProcess 1, meta info version:3
+12-10 18:32:40.350 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [preferences_global_key] with crc 1923078547 sequence 6 version 3
+12-10 18:32:40.351 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [preferences_global_key] with 73 key-values
+12-10 18:32:40.353 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.353 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.354 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.355 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.356 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.357 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.358 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.360 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.431 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.432 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.439 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [thing_dynamic_string_debug] with 0 actual size, file size 4096, InterProcess 0, meta info version:1
+12-10 18:32:40.439 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_dynamic_string_debug] with 0 key-values
+12-10 18:32:40.449 W/System.err( 5890): java.io.FileNotFoundException: userRegion.json
+12-10 18:32:40.455 W/System.err( 5890): 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+12-10 18:32:40.456 W/System.err( 5890): 	at android.content.res.AssetManager.open(AssetManager.java:904)
+12-10 18:32:40.456 W/System.err( 5890): 	at android.content.res.AssetManager.open(AssetManager.java:881)
+12-10 18:32:40.456 W/System.err( 5890): 	at ijv.a(ProprietaryCloudApiUrlProvider.java:46)
+12-10 18:32:40.456 W/System.err( 5890): 	at com.smart.app.SmartApplication.onCreate(SmartApplication.java:701)
+12-10 18:32:40.456 W/System.err( 5890): 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1316)
+12-10 18:32:40.456 W/System.err( 5890): 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6998)
+12-10 18:32:40.456 W/System.err( 5890): 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-10 18:32:40.460 W/System.err( 5890): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+12-10 18:32:40.460 W/System.err( 5890): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-10 18:32:40.460 W/System.err( 5890): 	at android.os.Looper.loopOnce(Looper.java:205)
+12-10 18:32:40.460 W/System.err( 5890): 	at android.os.Looper.loop(Looper.java:294)
+12-10 18:32:40.460 W/System.err( 5890): 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-10 18:32:40.460 W/System.err( 5890): 	at java.lang.reflect.Method.invoke(Native Method)
+12-10 18:32:40.460 W/System.err( 5890): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-10 18:32:40.460 W/System.err( 5890): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-10 18:32:40.552 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.557 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.561 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.592 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.602 D/CompatibilityChangeReporter( 5890): Compat change id reported: 247079863; UID 10199; state: ENABLED
+12-10 18:32:40.623 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.624 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [key_network_cache] with 14149 actual size, file size 32768, InterProcess 1, meta info version:3
+12-10 18:32:40.625 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [key_network_cache] with crc 2177591136 sequence 2 version 3
+12-10 18:32:40.627 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [key_network_cache] with 9 key-values
+12-10 18:32:40.688 I/resolv  (  355): GetAddrInfoHandler::run: {127 262271 127 983167 10199 0}
+12-10 18:32:40.692 I/resolv  (  355): res_nmkquery: (QUERY, IN, A)
+12-10 18:32:40.706 D/CompatibilityChangeReporter(  545): Compat change id reported: 135634846; UID 10199; state: DISABLED
+12-10 18:32:40.707 D/CompatibilityChangeReporter(  545): Compat change id reported: 177438394; UID 10199; state: DISABLED
+12-10 18:32:40.707 D/CompatibilityChangeReporter(  545): Compat change id reported: 135772972; UID 10199; state: DISABLED
+12-10 18:32:40.707 D/CompatibilityChangeReporter(  545): Compat change id reported: 143937733; UID 10199; state: ENABLED
+12-10 18:32:40.713 D/ConnectivityService(  545): requestNetwork for uid/pid:10199/5890 activeRequest: null callbackRequest: 2077 [NetworkRequest [ REQUEST id=2078, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-10 18:32:40.715 I/resolv  (  355): res_nsend: used send_dg 79 terrno: 0
+12-10 18:32:40.715 I/resolv  (  355): doQuery: rcode=0, ancount=3, return value=79
+12-10 18:32:40.719 D/WifiNetworkFactory(  545): got request NetworkRequest [ REQUEST id=2078, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ]
+12-10 18:32:40.720 D/UntrustedWifiNetworkFactory(  545): got request NetworkRequest [ REQUEST id=2078, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ]
+12-10 18:32:40.723 D/ConnectivityService(  545): NetReassign [2078 : null → 127] [c 1] [a 2] [i 6]
+12-10 18:32:40.724 D/OemPaidWifiNetworkFactory(  545): got request NetworkRequest [ REQUEST id=2078, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ]
+12-10 18:32:40.725 D/MultiInternetWifiNetworkFactory(  545): got request NetworkRequest [ REQUEST id=2078, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10199 RequestorUid: 10199 RequestorPkg: com.tuya.smart UnderlyingNetworks: Null] ]
+12-10 18:32:40.737 D/Zygote  (  356): Forked child process 5986
+12-10 18:32:40.738 I/am_proc_start(  545): [0,5986,10199,com.tuya.smart:monitor,service,{com.tuya.smart/com.thingclips.smart.android.hardware.service.DevTransferService}]
+12-10 18:32:40.738 I/ActivityManager(  545): Start proc 5986:com.tuya.smart:monitor/u0a199 for service {com.tuya.smart/com.thingclips.smart.android.hardware.service.DevTransferService}
+12-10 18:32:40.743 D/TrafficStats( 5890): tagSocket(123) with statsTag=0xffffffff, statsUid=-1
+12-10 18:32:40.769 I/libc    ( 5986): SetHeapTaggingLevel: tag level set to 0
+12-10 18:32:40.777 I/a.smart:monitor( 5986): Using CollectorTypeCC GC.
+12-10 18:32:40.791 E/a.smart:monitor( 5986): Not starting debugger since process cannot load the jdwp agent.
+12-10 18:32:40.802 D/CompatibilityChangeReporter( 5890): Compat change id reported: 263076149; UID 10199; state: ENABLED
+12-10 18:32:40.833 I/am_proc_bound(  545): [0,5986,com.tuya.smart:monitor]
+12-10 18:32:40.849 D/CompatibilityChangeReporter( 5986): Compat change id reported: 171979766; UID 10199; state: ENABLED
+12-10 18:32:40.849 D/CompatibilityChangeReporter( 5986): Compat change id reported: 242716250; UID 10199; state: ENABLED
+12-10 18:32:40.869 D/nativeloader( 5986): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/lib/arm64:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/base.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.tuya.smart
+12-10 18:32:40.874 D/ApplicationLoaders( 5986): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-10 18:32:40.876 D/ApplicationLoaders( 5986): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-10 18:32:40.896 W/ziparchive( 5986): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.dm': No such file or directory
+12-10 18:32:40.897 W/ziparchive( 5986): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.dm': No such file or directory
+12-10 18:32:40.900 W/a.smart:monitor( 5986): Entry not found
+12-10 18:32:40.903 W/ziparchive( 5986): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.dm': No such file or directory
+12-10 18:32:40.904 W/ziparchive( 5986): Unable to open '/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.dm': No such file or directory
+12-10 18:32:40.905 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.907 W/a.smart:monitor( 5986): Entry not found
+12-10 18:32:40.908 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [preferences_global_keyaz1796938208220Rxxxx] with 230858 actual size, file size 262144, InterProcess 1, meta info version:3
+12-10 18:32:40.908 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [preferences_global_keyaz1796938208220Rxxxx] with crc 284248517 sequence 25 version 3
+12-10 18:32:40.909 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [preferences_global_keyaz1796938208220Rxxxx] with 98 key-values
+12-10 18:32:40.912 D/nativeloader( 5986): Configuring clns-7 for other apk /data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/base.apk:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.apk:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/lib/arm64:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/base.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~zpnWjJOc4Vuc4aLQqD09pA==/com.tuya.smart-DaV8yt7HH4wud9wvjCOD5Q==/split_config.xxhdpi.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.tuya.smart
+12-10 18:32:40.937 E/shadowhook_tag( 5890): shadowhook version 1.1.1: shadowhook init(mode: SHARED, debuggable: false), return: 0, real-init: yes
+12-10 18:32:40.943 D/TrafficStats( 5890): tagSocket(136) with statsTag=0xffffffff, statsUid=-1
+12-10 18:32:40.945 E/bytehook_tag( 5890): bytehook version 1.1.1: bytehook init(mode: AUTOMATIC, debuggable: false), return: 0, real-init: yes
+12-10 18:32:40.967 V/GraphicsEnvironment( 5986): Currently set values for:
+12-10 18:32:40.968 V/GraphicsEnvironment( 5986):   angle_gl_driver_selection_pkgs=[]
+12-10 18:32:40.968 V/GraphicsEnvironment( 5986):   angle_gl_driver_selection_values=[]
+12-10 18:32:40.968 V/GraphicsEnvironment( 5986): ANGLE GameManagerService for com.tuya.smart: false
+12-10 18:32:40.968 V/GraphicsEnvironment( 5986): com.tuya.smart is not listed in per-application setting
+12-10 18:32:40.969 V/GraphicsEnvironment( 5986): Neither updatable production driver nor prerelease driver is supported.
+12-10 18:32:40.985 I/MMKV    ( 5986): <native-bridge.cpp:107::JNI_OnLoad> current API level = 34, libc++_shared=?
+12-10 18:32:40.985 I/MMKV    ( 5986): <MMKV.cpp:156::initialize> version v1.2.10, page size 4096, arch arm64-v8a
+12-10 18:32:40.986 I/MMKV    ( 5986): <MMKV.cpp:167::initialize> armv8 AES instructions is supported
+12-10 18:32:40.986 I/MMKV    ( 5986): <MMKV.cpp:175::initialize> armv8 CRC32 instructions is supported
+12-10 18:32:40.987 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:40.987 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [thing_app_lang] with 244 actual size, file size 4096, InterProcess 0, meta info version:3
+12-10 18:32:40.987 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [thing_app_lang] with crc 698947337 sequence 1 version 3
+12-10 18:32:40.987 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_app_lang] with 1 key-values
+12-10 18:32:41.024 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.024 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [GLOBAL_SECURITY_KEY] with 1933 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:41.025 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [GLOBAL_SECURITY_KEY] with crc 2611565657 sequence 1 version 3
+12-10 18:32:41.025 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [GLOBAL_SECURITY_KEY] with 33 key-values
+12-10 18:32:41.026 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [MMMANAGER_THING_KV_1] with 848 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:41.027 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [MMMANAGER_THING_KV_1] with crc 331728060 sequence 1 version 3
+12-10 18:32:41.028 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [MMMANAGER_THING_KV_1] with 31 key-values
+12-10 18:32:41.032 D/CompatibilityChangeReporter( 5986): Compat change id reported: 183155436; UID 10199; state: ENABLED
+12-10 18:32:41.036 D/TrafficStats( 5890): tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+12-10 18:32:41.056 D/TrafficStats( 5890): tagSocket(141) with statsTag=0xffffffff, statsUid=-1
+12-10 18:32:41.079 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [thing_dynamic_string] with 3450 actual size, file size 4096, InterProcess 0, meta info version:3
+12-10 18:32:41.079 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [thing_dynamic_string] with crc 3525149627 sequence 1 version 3
+12-10 18:32:41.079 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_dynamic_string] with 14 key-values
+12-10 18:32:41.087 I/com.tuya.smart( 5890): Background concurrent copying GC freed 321533(21MB) AllocSpace objects, 101(22MB) LOS objects, 49% free, 7250KB/14MB, paused 162us,3.939ms total 245.248ms
+12-10 18:32:41.136 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.137 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [common_app_data] with 751 actual size, file size 4096, InterProcess 0, meta info version:3
+12-10 18:32:41.137 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [common_app_data] with crc 2040218677 sequence 2 version 3
+12-10 18:32:41.137 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [common_app_data] with 7 key-values
+12-10 18:32:41.139 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.141 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [thing_secure_store_hints_v2] with 2637 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:41.141 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [thing_secure_store_hints_v2] with crc 995307958 sequence 1 version 3
+12-10 18:32:41.141 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [thing_secure_store_hints_v2] with 5 key-values
+12-10 18:32:41.143 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.143 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.144 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [preferences_global_key] with 122271 actual size, file size 131072, InterProcess 1, meta info version:3
+12-10 18:32:41.144 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [preferences_global_key] with crc 1923078547 sequence 6 version 3
+12-10 18:32:41.144 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [preferences_global_key] with 73 key-values
+12-10 18:32:41.145 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.146 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.147 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.147 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.177 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.177 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.181 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.184 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.185 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [miniapp_global_key] with 22135 actual size, file size 32768, InterProcess 1, meta info version:3
+12-10 18:32:41.185 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [miniapp_global_key] with crc 526891537 sequence 3 version 3
+12-10 18:32:41.185 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [miniapp_global_key] with 11 key-values
+12-10 18:32:41.195 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.209 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.211 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.239 W/System.err( 5986): java.io.FileNotFoundException: userRegion.json
+12-10 18:32:41.239 I/ActivityManager(  545): Flag disabled. Ignoring finishAttachApplication from uid: 10199. pid: 5890
+12-10 18:32:41.244 W/System.err( 5986): 	at android.content.res.AssetManager.nativeOpenAsset(Native Method)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.content.res.AssetManager.open(AssetManager.java:904)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.content.res.AssetManager.open(AssetManager.java:881)
+12-10 18:32:41.245 W/System.err( 5986): 	at ijv.a(ProprietaryCloudApiUrlProvider.java:46)
+12-10 18:32:41.245 W/System.err( 5986): 	at com.smart.app.SmartApplication.onCreate(SmartApplication.java:701)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.app.Instrumentation.callApplicationOnCreate(Instrumentation.java:1316)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6998)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-10 18:32:41.245 W/System.err( 5986): 	at android.os.Looper.loopOnce(Looper.java:205)
+12-10 18:32:41.246 W/System.err( 5986): 	at android.os.Looper.loop(Looper.java:294)
+12-10 18:32:41.246 W/System.err( 5986): 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-10 18:32:41.246 W/System.err( 5986): 	at java.lang.reflect.Method.invoke(Native Method)
+12-10 18:32:41.246 W/System.err( 5986): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-10 18:32:41.246 W/System.err( 5986): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-10 18:32:41.300 I/WebViewFactory( 5890): Loading com.google.android.webview version 113.0.5672.136 (code 567263634)
+12-10 18:32:41.343 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.349 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [miniapp_platform_config_mmkv] with 725 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:41.349 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [miniapp_platform_config_mmkv] with crc 1847935620 sequence 1 version 3
+12-10 18:32:41.350 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [miniapp_platform_config_mmkv] with 6 key-values
+12-10 18:32:41.403 D/CompatibilityChangeReporter( 5986): Compat change id reported: 263076149; UID 10199; state: ENABLED
+12-10 18:32:41.415 D/libEGL  ( 5890): loaded /vendor/lib64/egl/libEGL_emulation.so
+12-10 18:32:41.428 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.441 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.445 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.445 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [Login_user_main] with 30150 actual size, file size 32768, InterProcess 1, meta info version:3
+12-10 18:32:41.445 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [Login_user_main] with crc 2971762203 sequence 6 version 3
+12-10 18:32:41.445 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [Login_user_main] with 3 key-values
+12-10 18:32:41.452 I/MMKV    ( 5986): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.452 I/MMKV    ( 5986): <MMKV_IO.cpp:81::loadFromFile> loading [Login_user_other] with 2692 actual size, file size 16384, InterProcess 1, meta info version:3
+12-10 18:32:41.452 I/MMKV    ( 5986): <MMKV_IO.cpp:86::loadFromFile> loading [Login_user_other] with crc 2761997281 sequence 4 version 3
+12-10 18:32:41.452 I/MMKV    ( 5986): <MMKV_IO.cpp:130::loadFromFile> loaded [Login_user_other] with 3 key-values
+12-10 18:32:41.470 I/ActivityManager(  545): Flag disabled. Ignoring finishAttachApplication from uid: 10199. pid: 5986
+12-10 18:32:41.520 D/libEGL  ( 5890): loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-10 18:32:41.521 W/ziparchive( 5890): Unable to open '/data/app/~~YLIv7pl-cp0QDMgdeniSVA==/com.google.android.trichromelibrary_567263634-N64v-Uw7XCsyxJPXRUINXg==/TrichromeLibrary.dm': No such file or directory
+12-10 18:32:41.521 W/ziparchive( 5890): Unable to open '/data/app/~~YLIv7pl-cp0QDMgdeniSVA==/com.google.android.trichromelibrary_567263634-N64v-Uw7XCsyxJPXRUINXg==/TrichromeLibrary.dm': No such file or directory
+12-10 18:32:41.521 W/com.tuya.smart( 5890): Entry not found
+12-10 18:32:41.527 D/nativeloader( 5890): Configuring clns-8 for other apk /data/app/~~YLIv7pl-cp0QDMgdeniSVA==/com.google.android.trichromelibrary_567263634-N64v-Uw7XCsyxJPXRUINXg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~_u-3lSGRkMTLieU_ccoqiQ==/com.google.android.webview-qM95pp0go-fBkcukfLZLYw==/lib/arm64:/data/app/~~_u-3lSGRkMTLieU_ccoqiQ==/com.google.android.webview-qM95pp0go-fBkcukfLZLYw==/WebViewGoogle.apk!/lib/arm64-v8a:/data/app/~~YLIv7pl-cp0QDMgdeniSVA==/com.google.android.trichromelibrary_567263634-N64v-Uw7XCsyxJPXRUINXg==/TrichromeLibrary.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-10 18:32:41.530 D/Thing-Network( 5986): [Run:150]Starting event_base_dispatch with event-driven task processing
+12-10 18:32:41.532 D/Thing-Network( 5986): [Java_com_thingclips_smart_android_device_ThingNetworkApi_createCallback:2086]createCallback invoked.
+12-10 18:32:41.540 D/Thing-Network( 5986): [Java_com_thingclips_smart_android_device_ThingNetworkApi_createCallback:2110]Callback class: 0x2b26
+12-10 18:32:41.540 D/Thing-Network( 5986): [Java_com_thingclips_smart_android_device_ThingNetworkApi_createCallback:2113]Callback handle: 471474539920
+12-10 18:32:41.546 I/ai_stream( 5986): [Java_com_thingclips_smart_android_aistream_ThingStreamManager_nativeSetGlobalCertVerifier:1563] nativeSetGlobalCertVerifier called, jcert_verifier=0x7ff1301f68
+12-10 18:32:41.547 I/ai_stream( 5986): [JNICertVerifier:1239] JNICertVerifier constructor called, verifier=0x7ff1301f68
+12-10 18:32:41.547 D/ai_stream( 5986): [JNICertVerifier:1245] JNICertVerifier: JNIEnv=0xb400006f16119bf0
+12-10 18:32:41.547 D/ai_stream( 5986): [JNICertVerifier:1253] JNICertVerifier: java_cert_verifier_=0x2b46
+12-10 18:32:41.547 D/ai_stream( 5986): [JNICertVerifier:1270] JNICertVerifier: verify_method_=0x6d58356928
+12-10 18:32:41.547 I/ai_stream( 5986): [JNICertVerifier:1273] JNICertVerifier constructor completed, this=0x6e961378e8
+12-10 18:32:41.547 I/ai_stream( 5986): [Java_com_thingclips_smart_android_aistream_ThingStreamManager_nativeSetGlobalCertVerifier:1573] nativeSetGlobalCertVerifier: set global cert verifier=0x6e961378e8
+12-10 18:32:41.553 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:41.578 I/WifiService(  545): acquireMulticastLock uid=10199
+12-10 18:32:41.583 D/IpClient.wlan0(  842): set max DTIM multiplier to 1
+12-10 18:32:41.584 E/WifiStaIfaceAidlImpl(  545): installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-10 18:32:41.587 E/WifiStaIfaceAidlImpl(  545): setDtimMultiplier failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+12-10 18:32:41.598 D/libEGL  ( 5890): loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-10 18:32:41.703 D/nativeloader( 5890): Configuring clns-9 for other apk /data/app/~~_u-3lSGRkMTLieU_ccoqiQ==/com.google.android.webview-qM95pp0go-fBkcukfLZLYw==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~_u-3lSGRkMTLieU_ccoqiQ==/com.google.android.webview-qM95pp0go-fBkcukfLZLYw==/lib/arm64:/data/app/~~_u-3lSGRkMTLieU_ccoqiQ==/com.google.android.webview-qM95pp0go-fBkcukfLZLYw==/WebViewGoogle.apk!/lib/arm64-v8a:/data/app/~~YLIv7pl-cp0QDMgdeniSVA==/com.google.android.trichromelibrary_567263634-N64v-Uw7XCsyxJPXRUINXg==/TrichromeLibrary.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-10 18:32:41.820 I/com.tuya.smart( 5890): Background young concurrent copying GC freed 124373(5975KB) AllocSpace objects, 4(80KB) LOS objects, 4% free, 13MB/14MB, paused 2.795ms,1.453ms total 202.269ms
+12-10 18:32:41.910 I/cr_CommandLine( 5890): COMMAND-LINE FLAGS: [chrome, --ignore-certificate-errors-spki-list=OV4mtVVsubFs9kFsLje+NgDcOgY/ehopLCLW8lKlBWg=] (from /data/local/tmp/webview-command-line)
+12-10 18:32:41.916 I/cr_WVCFactoryProvider( 5890): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-10 18:32:41.989 D/v8_unbound_script( 5890): create 0x6f36153d20
+12-10 18:32:41.992 D/v8_unbound_script( 5890): Start compiling script mini_app_js/gzlJsBridgeService.js ...
+12-10 18:32:42.013 D/v8_unbound_script( 5890): Run success
+12-10 18:32:42.020 D/v8_unbound_script( 5890): destroy 0x6f36153d20
+12-10 18:32:42.022 D/v8_unbound_script( 5890): create 0x6f36153d20
+12-10 18:32:42.022 D/v8_unbound_script( 5890): Start compiling script mini_app_js/gzlStaticConstant.js ...
+12-10 18:32:42.029 D/v8_unbound_script( 5890): Run success
+12-10 18:32:42.033 D/v8_unbound_script( 5890): destroy 0x6f36153d20
+12-10 18:32:42.113 D/Thing-Network( 5890): [Run:150]Starting event_base_dispatch with event-driven task processing
+12-10 18:32:42.119 D/v8_unbound_script( 5890): create 0x6f3614b620
+12-10 18:32:42.119 D/v8_unbound_script( 5890): Start compiling script kit.js ...
+12-10 18:32:42.136 I/com.tuya.smart( 5890): Background concurrent copying GC freed 65447(4278KB) AllocSpace objects, 157(12MB) LOS objects, 49% free, 24MB/48MB, paused 852us,335us total 257.306ms
+12-10 18:32:42.142 I/cr_VariationsUtils( 5890): Failed reading seed file "/data/user/0/com.tuya.smart/app_webview/variations_seed_new"
+12-10 18:32:42.143 I/cr_VariationsUtils( 5890): Failed reading seed file "/data/user/0/com.tuya.smart/app_webview/variations_seed"
+12-10 18:32:42.163 I/wm_set_requested_orientation(  545): [1,com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity]
+12-10 18:32:42.223 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.235 D/CompatibilityChangeReporter( 5890): Compat change id reported: 210923482; UID 10199; state: ENABLED
+12-10 18:32:42.256 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.260 D/CompatibilityChangeReporter( 5890): Compat change id reported: 171228096; UID 10199; state: ENABLED
+12-10 18:32:42.262 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.271 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.273 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.277 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.307 I/wm_on_create_called( 5890): [57981095,com.thingclips.smart.family.main.view.activity.FamilySettingActivity,performCreate,801]
+12-10 18:32:42.313 I/wm_on_start_called( 5890): [57981095,com.thingclips.smart.family.main.view.activity.FamilySettingActivity,handleStartActivity,5]
+12-10 18:32:42.322 I/wm_on_activity_result_called( 5890): [57981095,com.thingclips.smart.family.main.view.activity.FamilySettingActivity,RESUME_ACTIVITY]
+12-10 18:32:42.329 I/FA      ( 5890): Tag Manager is not found and thus will not be used
+12-10 18:32:42.335 I/MMKV    ( 5890): <MMKV.cpp:198::initializeMMKV> root dir: /data/user/0/com.tuya.smart/files/thingmmkv
+12-10 18:32:42.339 I/MMKV    ( 5890): <MMKV_IO.cpp:81::loadFromFile> loading [finger_preferences_global_key] with 1304 actual size, file size 4096, InterProcess 1, meta info version:3
+12-10 18:32:42.339 I/MMKV    ( 5890): <MMKV_IO.cpp:86::loadFromFile> loading [finger_preferences_global_key] with crc 4135373636 sequence 1 version 3
+12-10 18:32:42.339 I/MMKV    ( 5890): <MMKV_IO.cpp:130::loadFromFile> loaded [finger_preferences_global_key] with 4 key-values
+12-10 18:32:42.343 I/wm_on_resume_called( 5890): [57981095,com.thingclips.smart.family.main.view.activity.FamilySettingActivity,RESUME_ACTIVITY,22]
+12-10 18:32:42.351 D/CompatibilityChangeReporter( 5890): Compat change id reported: 237531167; UID 10199; state: DISABLED
+12-10 18:32:42.354 W/OpenGLRenderer( 5890): Unknown dataspace 0
+12-10 18:32:42.365 I/wm_on_top_resumed_gained_called( 5890): [57981095,com.thingclips.smart.family.main.view.activity.FamilySettingActivity,topStateChangedWhenResumed]
+12-10 18:32:42.366 I/Choreographer( 5890): Skipped 142 frames!  The application may be doing too much work on its main thread.
+12-10 18:32:42.370 D/CoreBackPreview(  545): Window{6f18715 u0 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ef07f91, mPriority=0, mIsAnimationCallback=false}
+12-10 18:32:42.385 I/input_focus(  545): [Focus request 6f18715 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity,reason=UpdateInputWindows]
+12-10 18:32:42.402 D/v8_unbound_script( 5890): Run success
+12-10 18:32:42.437 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.450 W/OpenGLRenderer( 5890): Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 18:32:42.452 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.453 W/OpenGLRenderer( 5890): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 18:32:42.457 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.466 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.470 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.473 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.477 W/com.tuya.smart( 5890): Accessing hidden field Landroid/view/LayoutInflater;->mConstructorArgs:[Ljava/lang/Object; (max-target-p, reflection, denied)
+12-10 18:32:42.491 I/servicemanager(  158): Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-10 18:32:42.491 I/hwservicemanager(  159): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-10 18:32:42.494 I/Gralloc4( 5890): mapper 4.x is not supported
+12-10 18:32:42.512 E/OpenGLRenderer( 5890): Unable to match the desired swap behavior.
+12-10 18:32:42.533 D/v8_unbound_script( 5890): destroy 0x6f3614b620
+12-10 18:32:42.534 D/v8_unbound_script( 5890): create 0x6f3614b620
+12-10 18:32:42.534 D/v8_unbound_script( 5890): Start compiling script lynx_ext.js ...
+12-10 18:32:42.538 D/v8_unbound_script( 5890): Run success
+12-10 18:32:42.539 D/v8_unbound_script( 5890): destroy 0x6f3614b620
+12-10 18:32:42.544 D/v8_unbound_script( 5890): create 0x6f3614b620
+12-10 18:32:42.544 D/v8_unbound_script( 5890): Start compiling script framework/service.js ...
+12-10 18:32:42.673 I/jank_cuj_events_begin_request(  762): [39,1796949162672117000,180094077534456,180094077535290,]
+12-10 18:32:42.693 I/input_focus(  545): [Focus entering 6f18715 com.tuya.smart/com.thingclips.smart.family.main.view.activity.FamilySettingActivity (server),reason=Window became focusable. Previous reason: NOT_VISIBLE]
+12-10 18:32:42.699 I/OpenGLRenderer( 5890): Davey! duration=2672ms; Flags=1, FrameTimelineVsyncId=26010880, IntendedVsync=180091396198342, Vsync=180093762864914, InputEventId=0, HandleInputStart=180093772585123, AnimationStart=180093772586331, PerformTraversalsStart=180093772759998, DrawStart=180093927466373, FrameDeadline=180091412865008, FrameInterval=180093771577706, FrameStartTime=16666666, SyncQueued=180093930505206, SyncStart=180093930986706, IssueDrawCommandsStart=180093938194706, SwapBuffers=180094017306331, FrameCompleted=180094069416206, DequeueBufferDuration=16792, QueueBufferDuration=2570042, GpuCompleted=180094066992040, SwapBuffersCompleted=180094069416206, DisplayPresentTime=288234774265332736, CommandSubmissionCompleted=180094017306331, 
+12-10 18:32:42.719 W/com.tuya.smart( 5890): Accessing hidden method Ldalvik/system/VMRuntime;->setHiddenApiExemptions([Ljava/lang/String;)V (blocked,core-platform-api, reflection, denied)
+12-10 18:32:42.728 D/BluetoothHidHost( 5890): Binding service...
+12-10 18:32:42.732 D/BluetoothA2dp( 5890): Binding service...
+12-10 18:32:42.765 I/cr_LibraryLoader( 5890): Successfully loaded native library
+12-10 18:32:42.767 I/cr_CachingUmaRecorder( 5890): Flushed 8 samples from 8 histograms.
+12-10 18:32:42.795 I/am_uid_running(  545): 99038
+12-10 18:32:42.797 D/CompatibilityChangeReporter(  545): Compat change id reported: 135634846; UID 99038; state: DISABLED
+12-10 18:32:42.798 D/CompatibilityChangeReporter(  545): Compat change id reported: 177438394; UID 99038; state: DISABLED
+12-10 18:32:42.798 D/CompatibilityChangeReporter(  545): Compat change id reported: 135772972; UID 99038; state: DISABLED
+12-10 18:32:42.799 D/CompatibilityChangeReporter(  545): Compat change id reported: 135754954; UID 99038; state: ENABLED
+12-10 18:32:42.800 D/CompatibilityChangeReporter(  545): Compat change id reported: 143937733; UID 10199; state: ENABLED
+12-10 18:32:42.822 D/Zygote  (  824): Forked child process 6155
+12-10 18:32:42.832 E/libc    ( 6155): SetHeapTaggingLevel: re-enabling tagging after it was disabled is not supported
+12-10 18:32:42.838 D/BluetoothHidHost( 5890): Proxy object connected
+12-10 18:32:42.841 I/ocessService0:0( 6155): Using CollectorTypeCC GC.
+12-10 18:32:42.844 D/BluetoothA2dp( 5890): Proxy object connected
+12-10 18:32:42.847 W/ActivityManager(  545): Slow operation: 51ms so far, now at startProcess: returned from zygote!
+12-10 18:32:42.848 W/ActivityManager(  545): Slow operation: 52ms so far, now at startProcess: done updating battery stats
+12-10 18:32:42.848 W/ActivityManager(  545): Slow operation: 52ms so far, now at startProcess: building log message
+12-10 18:32:42.848 W/ActivityManager(  545): Slow operation: 52ms so far, now at startProcess: starting to update pids map
+12-10 18:32:42.848 W/ActivityManager(  545): Slow operation: 52ms so far, now at startProcess: done updating pids map
+12-10 18:32:42.854 E/ocessService0:0( 6155): Not starting debugger since process cannot load the jdwp agent.
+12-10 18:32:42.884 I/am_uid_active(  545): 99038

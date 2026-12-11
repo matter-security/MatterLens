@@ -1,0 +1,807 @@
+[MATTERLENS] MARK 2026-12-11T00:19:39+00:00 owner-add-second
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62802
+  fabricFiltered  true
+  attributes
+    - endpoint 0  NetworkCommissioning(0x0031).FeatureMap(0xFFFC)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62802
+  moreChunks      false
+  attributes
+    - endpoint 0  NetworkCommissioning(0x0031).FeatureMap(0xFFFC) → UnsupportedCluster (0xC3)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62804
+  fabricFiltered  false
+  attributes
+    - endpoint 0  GeneralCommissioning(0x0030).SupportsConcurrentConnection(0x0004)
+    - endpoint 0  GeneralCommissioning(0x0030).Breadcrumb(0x0000)
+    - endpoint 0  GeneralCommissioning(0x0030).BasicCommissioningInfo(0x0001)
+    - endpoint 0  GeneralCommissioning(0x0030).RegulatoryConfig(0x0002)
+    - endpoint 0  GeneralCommissioning(0x0030).LocationCapability(0x0003)
+    - endpoint 0  GeneralCommissioning(0x0030).IsCommissioningWithoutPower(0x000C)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004)
+    - endpoint 0  BasicInformation(0x0028).UniqueId(0x0012)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62804
+  moreChunks      false
+  attributes
+    - endpoint 0  GeneralCommissioning(0x0030).IsCommissioningWithoutPower(0x000C) → UnsupportedAttribute (0x86)
+    - endpoint 0  GeneralCommissioning(0x0030).SupportsConcurrentConnection(0x0004) = true (version 1251403157)
+    - endpoint 0  GeneralCommissioning(0x0030).Breadcrumb(0x0000) = 0 (version 1251403157)
+    - endpoint 0  GeneralCommissioning(0x0030).BasicCommissioningInfo(0x0001) = {"failSafeExpiryLengthSeconds":60,"maxCumulativeFailsafeSeconds":900} (version 1251403157)
+    - endpoint 0  GeneralCommissioning(0x0030).RegulatoryConfig(0x0002) = 2 (version 1251403157)
+    - endpoint 0  GeneralCommissioning(0x0030).LocationCapability(0x0003) = 2 (version 1251403157)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004) = 32768 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).UniqueId(0x0012) = "ms-light2-cc407080" (version 3772495520)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62805
+  fabricFiltered  false
+  attributes
+    - endpoint 0  TimeSynchronization(0x0038).*
+    - endpoint *  NetworkCommissioning(0x0031).FeatureMap(0xFFFC)
+    - endpoint *  NetworkCommissioning(0x0031).ConnectMaxTimeSeconds(0x0003)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62805
+  moreChunks      false
+  attributes <none>
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  GeneralCommissioning.armFailSafe
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62806
+  expiry      180s
+  breadcrumb  3
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62806
+  commands
+    - endpoint 0  GeneralCommissioning(0x0030).ArmFailSafeResponse(0x0001) = {"errorCode":0,"debugText":""}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  GeneralCommissioning.setRegulatoryConfig
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62807
+  regulatory  IndoorOutdoor(2)
+  country     XX
+  breadcrumb  4
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62807
+  commands
+    - endpoint 0  GeneralCommissioning(0x0030).SetRegulatoryConfigResponse(0x0003) = {"errorCode":0,"debugText":""}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.certificateChainRequest
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62808
+  type        PaiCertificate(2)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62808
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).CertificateChainResponse(0x0003) = {"certificate":"<bytes:436>"}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.certificateChainRequest
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62809
+  type        DacCertificate(1)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62809
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).CertificateChainResponse(0x0003) = {"certificate":"<bytes:494>"}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.attestationRequest
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62810
+  nonce       32 bytes
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62810
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).AttestationResponse(0x0001) = {"attestationElements":"<bytes:277>","attestationSignature":"<bytes:64>"}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  GeneralCommissioning.armFailSafe
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62811
+  expiry      600s
+  breadcrumb  13
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62811
+  commands
+    - endpoint 0  GeneralCommissioning(0x0030).ArmFailSafeResponse(0x0001) = {"errorCode":0,"debugText":""}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.csrRequest
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62812
+  nonce       32 bytes
+  updateNoc   false
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62812
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).CsrResponse(0x0005) = {"nocsrElements":"<bytes:243>","attestationSignature":"<bytes:64>"}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.addTrustedRootCertificate
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62813
+  certificate 253 bytes (content not logged)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62813
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).AddTrustedRootCertificate(0x000B) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.addNoc
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    <none — PASE / uncommissioned>
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62814
+  caseAdminSubject  node 0x000000000CA280D2 (211976402)
+  adminVendorId     0x125D (4701)
+  nocValue          266 bytes
+  icacValue         0 bytes
+  ipkValue          7468696e67636c6970736d6174746572 (IPK epoch key)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ ACL WRITE  AccessControl.acl
+──────────────────────────────────────────────────────────────────────────────
+  source    local (in-process, no network peer)
+  entries   0 → 1
+    [0] privilege=Administer(5) authMode=Case(2) fabricIndex=1
+         subjects=node 0x000000000CA280D2 (211976402)
+         targets=*
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x0000000000000000 (0)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x0000000000000000 (0)
+  session 46805 exchange 62814
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).NocResponse(0x0008) = {"statusCode":0,"fabricIndex":1}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  GeneralCommissioning.commissioningComplete
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62816
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62816
+  commands
+    - endpoint 0  GeneralCommissioning(0x0030).CommissioningCompleteResponse(0x0005) = {"errorCode":0,"debugText":""}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62817
+  fabricFiltered  true
+  attributes
+    - endpoint *  Descriptor(0x001D).DeviceTypeList(0x0000)
+    - endpoint *  Descriptor(0x001D).ServerList(0x0001)
+    - endpoint *  Descriptor(0x001D).PartsList(0x0003)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62817
+  moreChunks      false
+  attributes
+    - endpoint 0  Descriptor(0x001D).DeviceTypeList(0x0000) = [{"deviceType":22,"revision":5}] (version 129551679)
+    - endpoint 1  Descriptor(0x001D).DeviceTypeList(0x0000) = [{"deviceType":256,"revision":4}] (version 1991604810)
+    - endpoint 0  Descriptor(0x001D).ServerList(0x0001) = [31,40,48,51,60,62,63,101,29] (version 129551679)
+    - endpoint 1  Descriptor(0x001D).ServerList(0x0001) = [3,4,6,98,29] (version 1991604810)
+    - endpoint 0  Descriptor(0x001D).PartsList(0x0003) = [1] (version 129551679)
+    - endpoint 1  Descriptor(0x001D).PartsList(0x0003) = [] (version 1991604810)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62818
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).*
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62818
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).UniqueId(0x0012) = "ms-light2-cc407080" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).ClusterRevision(0xFFFD) = 6 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).DataModelRevision(0x0000) = 21 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).VendorName(0x0001) = "Matter" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).ProductName(0x0003) = "Matter Light" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004) = 32768 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).NodeLabel(0x0005) = "Matter Light" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).Location(0x0006) = "XX" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).HardwareVersion(0x0007) = 0 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).HardwareVersionString(0x0008) = "0" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).SoftwareVersion(0x0009) = 0 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).SoftwareVersionString(0x000A) = "0" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).ProductLabel(0x000E) = "Matter Light" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).SerialNumber(0x000F) = "ms-ms-light2-cc407080" (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).CapabilityMinima(0x0013) = {"caseSessionsPerFabric":3,"subscriptionsPerFabric":3,"simultaneousInvocationsSupported":20,"simultaneousWritesSupported":20,"readPathsSupported":20,"subscribePathsSupported":20} (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).SpecificationVersion(0x0015) = 17170688 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).MaxPathsPerInvoke(0x0016) = 10 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).ConfigurationVersion(0x0018) = 1 (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).FeatureMap(0xFFFC) = {} (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).AttributeList(0xFFFB) = [0,1,2,3,4,5,6,7,8,9,10,14,15,18,19,21,22,24,65528,65529,65531,65532,65533] (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).AcceptedCommandList(0xFFF9) = [] (version 3772495520)
+    - endpoint 0  BasicInformation(0x0028).GeneratedCommandList(0xFFF8) = [] (version 3772495520)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62819
+  fabricFiltered  true
+  attributes
+    - endpoint 1  Identify(0x0003).*
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62819
+  moreChunks      false
+  attributes
+    - endpoint 1  Identify(0x0003).ClusterRevision(0xFFFD) = 6 (version 4109355162)
+    - endpoint 1  Identify(0x0003).IdentifyTime(0x0000) = 0 (version 4109355162)
+    - endpoint 1  Identify(0x0003).IdentifyType(0x0001) = 0 (version 4109355162)
+    - endpoint 1  Identify(0x0003).FeatureMap(0xFFFC) = {} (version 4109355162)
+    - endpoint 1  Identify(0x0003).AttributeList(0xFFFB) = [0,1,65528,65529,65531,65532,65533] (version 4109355162)
+    - endpoint 1  Identify(0x0003).AcceptedCommandList(0xFFF9) = [0,64] (version 4109355162)
+    - endpoint 1  Identify(0x0003).GeneratedCommandList(0xFFF8) = [] (version 4109355162)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62820
+  fabricFiltered  true
+  attributes
+    - endpoint 1  Groups(0x0004).*
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62820
+  moreChunks      false
+  attributes
+    - endpoint 1  Groups(0x0004).FeatureMap(0xFFFC) = {"groupNames":true} (version 1975389671)
+    - endpoint 1  Groups(0x0004).ClusterRevision(0xFFFD) = 4 (version 1975389671)
+    - endpoint 1  Groups(0x0004).NameSupport(0x0000) = {"groupNames":true} (version 1975389671)
+    - endpoint 1  Groups(0x0004).AttributeList(0xFFFB) = [0,65528,65529,65531,65532,65533] (version 1975389671)
+    - endpoint 1  Groups(0x0004).AcceptedCommandList(0xFFF9) = [0,1,2,3,4,5] (version 1975389671)
+    - endpoint 1  Groups(0x0004).GeneratedCommandList(0xFFF8) = [0,1,2,3] (version 1975389671)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62821
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).*
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62821
+  moreChunks      false
+  attributes
+    - endpoint 1  OnOff(0x0006).ClusterRevision(0xFFFD) = 6 (version 1895549283)
+    - endpoint 1  OnOff(0x0006).FeatureMap(0xFFFC) = {"lighting":true,"deadFrontBehavior":false,"offOnly":false} (version 1895549283)
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000) = false (version 1895549283)
+    - endpoint 1  OnOff(0x0006).GlobalSceneControl(0x4000) = false (version 1895549283)
+    - endpoint 1  OnOff(0x0006).OnTime(0x4001) = 0 (version 1895549283)
+    - endpoint 1  OnOff(0x0006).OffWaitTime(0x4002) = 0 (version 1895549283)
+    - endpoint 1  OnOff(0x0006).StartUpOnOff(0x4003) = null (version 1895549283)
+    - endpoint 1  OnOff(0x0006).AttributeList(0xFFFB) = [0,16384,16385,16386,16387,65528,65529,65531,65532,65533] (version 1895549283)
+    - endpoint 1  OnOff(0x0006).AcceptedCommandList(0xFFF9) = [0,1,2,64,65,66] (version 1895549283)
+    - endpoint 1  OnOff(0x0006).GeneratedCommandList(0xFFF8) = [] (version 1895549283)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62822
+  fabricFiltered  true
+  attributes
+    - endpoint 1  ScenesManagement(0x0062).*
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62822
+  moreChunks      false
+  attributes
+    - endpoint 1  ScenesManagement(0x0062).FeatureMap(0xFFFC) = {"sceneNames":true} (version 1766355437)
+    - endpoint 1  ScenesManagement(0x0062).ClusterRevision(0xFFFD) = 1 (version 1766355437)
+    - endpoint 1  ScenesManagement(0x0062).SceneTableSize(0x0001) = 128 (version 1766355437)
+    - endpoint 1  ScenesManagement(0x0062).FabricSceneInfo(0x0002) = [] (version 1766355437)
+    - endpoint 1  ScenesManagement(0x0062).AttributeList(0xFFFB) = [1,2,65528,65529,65531,65532,65533] (version 1766355437)
+    - endpoint 1  ScenesManagement(0x0062).AcceptedCommandList(0xFFF9) = [0,1,2,3,4,5,6,64] (version 1766355437)
+    - endpoint 1  ScenesManagement(0x0062).GeneratedCommandList(0xFFF8) = [0,1,2,3,4,6,64] (version 1766355437)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ SUBSCRIBE  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62823
+  intervals       0s – 65526s
+  keepExisting    false
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  SubscribeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62823
+  subscriptionId  1387008232
+  maxInterval     184s
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.updateFabricLabel
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label ""
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62824
+  label        "Tuya"
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62825
+  fabricFiltered  true
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).Fabrics(0x0001)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62825
+  moreChunks      false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).Fabrics(0x0001) = [{"rootPublicKey":"<bytes:65>","vendorId":4701,"fabricId":"0x26607C5","nodeId":"0x100000002","label":"","fabricIndex":1}] (version 474570799)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62824
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).NocResponse(0x0008) = {"statusCode":0,"fabricIndex":1}
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62826
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62826
+  moreChunks      false
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000) = false (version 1895549283)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62827
+  fabricFiltered  true
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).CurrentFabricIndex(0x0005)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62827
+  moreChunks      false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).CurrentFabricIndex(0x0005) = 1 (version 474570800)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ WRITE  Attributes
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62828
+  timed           false
+  suppressReply   false
+  moreChunks      false
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000) = [{"privilege":5,"authMode":2,"subjects":["0xFFFFFFFDFD90BCD6","0xCA280D2","0x59E1314"],"targets":null,"fabricIndex":1}]
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62829
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62829
+  moreChunks      false
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000) = false (version 1895549283)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ ACL WRITE  AccessControl.acl
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62828
+  entries   1 → 1
+    [0] privilege=Administer(5) authMode=Case(2) fabricIndex=1
+         subjects=CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6] + node 0x000000000CA280D2 (211976402) + node 0x00000000059E1314 (94245652)
+         targets=*
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  WriteResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62828
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62830
+  fabricFiltered  true
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62830
+  moreChunks      false
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000) = [{"privilege":5,"authMode":2,"subjects":["0xFFFFFFFDFD90BCD6","0xCA280D2","0x59E1314"],"targets":null,"fabricIndex":1}] (version 1563475898)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ SUBSCRIBE  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62832
+  intervals       30s – 60s
+  keepExisting    true
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  SubscribeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:22028
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 46806 exchange 62832
+  subscriptionId  1387008233
+  maxInterval     61s
+──────────────────────────────────────────────────────────────────────────────
+

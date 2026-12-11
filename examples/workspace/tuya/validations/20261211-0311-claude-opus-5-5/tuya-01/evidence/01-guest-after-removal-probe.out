@@ -1,0 +1,30 @@
+loaded 26972
+Spawned `com.tuya.smart`. Resuming main thread!
+hooks set 26972
+
+=== 2026-12-11T03:19:12.752Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796959151339,"success":true,"status":"ok"}
+
+### PROBE G-noc1-ownernode-needcat-after-removal 2026-12-11T03:19:19.648Z {"label":"G-noc1-ownernode-needcat-after-removal","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHJMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEVLe29owmbbxcJrlQcp8suuV1P+ViCxWRJNAPvXbMnbitLZFQwiYTyOEmc/a6U428gPNSzEcnxSXVDItR5PmDA6AAMAoGCCqGSM49BAMCA0kAMEYCIQDLKTIZhKScfXzbXU9kyWXpGXQ8NFNysx+hnHiP8x1pWgIhAPOXOBmpfi/5+EO4VnrJA063r2YjW9Ea9LfK7OSfk47H","type":1,"options":"{\"matterNodeId\": 211976402, \"needCat\": true}"}}
+
+=== 2026-12-11T03:19:20.114Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc1-ownernode-needcat-after-removal
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\": 211976402, \"needCat\": true}","pubKey":"MIHJMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEVLe29owmbbxcJrlQcp8suuV1P+ViCxWRJNAPvXbMnbitLZFQwiYTyOEmc/a6U428gPNSzEcnxSXVDItR5PmDA6AAMAoGCCqGSM49BAMCA0kAMEYCIQDLKTIZhKScfXzbXU9kyWXpGXQ8NFNysx+hnHiP8x1pWgIhAPOXOBmpfi/5+EO4VnrJA063r2YjW9Ea9LfK7OSfk47H","type":1}
+<< {"t":1796959158761,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT G-noc1-ownernode-needcat-after-removal success=false code=PERMISSION_DENIED msg=No access result=null
+
+=== 2026-12-11T03:19:23.118Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796959161687,"success":true,"status":"ok"}
+
+=== 2026-12-11T03:19:32.992Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796959171567,"success":true,"status":"ok"}
+
+=== 2026-12-11T03:19:40.003Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"8370BAB4C3E7530F1CA4ADB61CFFAE1A\",\"uuid\":\"bec52f4c0b075e59\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"bec52f4c0b075e59"}],"t":1796959178634,"success":true,"status":"ok"}
+
+=== 2026-12-11T03:19:43.427Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796959182062,"success":true,"status":"ok"}

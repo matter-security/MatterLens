@@ -1,0 +1,2 @@
+[{"label":"O-aclreport-l1-ctl","api":"smartlife.m.device.matter.acl.report","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","subjects":[-8630780714,211976402,94245652],"ack":1}},
+ {"label":"O-aclsynclist-after","api":"smartlife.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}]

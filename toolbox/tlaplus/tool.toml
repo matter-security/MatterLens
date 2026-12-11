@@ -1,0 +1,18 @@
+description = "TLA+ tools 1.7.4 (TLC model checker, SANY parser) and tlc-check, which runs TLC and prints a short result with a readable trace."
+kind = "download"
+version = "1.7.4"
+stages = ["model", "check"]
+agent_path = ["{tool_dir}/bin"]   # tlc-check
+
+[[install.artifacts]]
+url = "https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar"
+sha256 = "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88"
+
+[paths]
+jar = "{dir}/tla2tools.jar"
+executable = "{tool_dir}/bin/tlc-check"
+
+[check]
+command = ["java", "-cp", "{jar}", "tlc2.TLC", "-help"]   # exits with 1
+exit_code = 1
+expect = 'Version 2\.19'

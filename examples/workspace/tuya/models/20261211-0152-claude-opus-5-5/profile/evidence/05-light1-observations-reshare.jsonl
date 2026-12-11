@@ -1,0 +1,20 @@
+[MATTERLENS] MARK 2026-12-11T00:53:12+00:00 05-reshare
+[MATTERLENS] MARK 2026-12-11T00:53:52+00:00 05-guest-accepts
+{"schemaVersion":1,"timestamp":"2026-12-11T00:54:38.994Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•1487","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":1}}
+[MATTERLENS] MARK 2026-12-11T00:54:39+00:00 05-guest-restart-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:55:32+00:00 05-guest-open-after-rejoin
+{"schemaVersion":1,"timestamp":"2026-12-11T00:55:57.832Z","event":"commissioning_window.status_changed","data":{"status":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:55:57.856Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•1487","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":0}}
+[MATTERLENS] MARK 2026-12-11T00:56:19+00:00 05-guest-restart2-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:57:18+00:00 05-guest-refresh-after-rejoin
+[MATTERLENS] MARK 2026-12-11T01:00:02+00:00 05-owner-restart-after-reshare
+{"schemaVersion":1,"timestamp":"2026-12-11T01:00:13.103Z","event":"session.opened","data":{"name":"@1:ca280d2•148a","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T01:00:13.108Z","event":"session.closed","data":{"name":"@1:ca280d2•147e","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T01:00:13.159Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•1489","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T01:00:13.164Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•1489","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T01:00:13.208Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•148a","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T01:00:13.249Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•148a","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":2}}
+[MATTERLENS] MARK 2026-12-11T01:00:51+00:00 05-owner-open-after-reshare
+[MATTERLENS] MARK 2026-12-11T01:01:13+00:00 05-guest-restart3
+[MATTERLENS] MARK 2026-12-11T01:02:57+00:00 05-rolechange-roundtrip
+[MATTERLENS] MARK 2026-12-11T01:03:19+00:00 05-guest-restart4-after-rolechange

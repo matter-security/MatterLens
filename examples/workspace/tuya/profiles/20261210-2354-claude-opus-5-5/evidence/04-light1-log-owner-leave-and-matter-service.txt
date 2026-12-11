@@ -1,0 +1,61 @@
+[MATTERLENS] MARK 2026-12-11T00:35:40+00:00 owner-leave-share-page
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:21822
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5249 exchange 7717
+  fabricFiltered  false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).Fabrics(0x0001)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:21822
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5249 exchange 7717
+  moreChunks      false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).Fabrics(0x0001) = [{"rootPublicKey":"<bytes:65>","vendorId":4701,"fabricId":"0x26607C5","nodeId":"0x100000001","label":"Tuya","fabricIndex":1},{"rootPublicKey":"<bytes:65>","vendorId":65521,"fabricId":"0x1","nodeId":"0x3E9","label":"","fabricIndex":2}] (version 3044972876)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 1019855963)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004) = 32768 (version 1019855963)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::e4c8:f5ff:feb0:8cdb%en0:21442
+  nodeId    0x00000000059E1314 (94245652)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x00000000059E1314 (94245652) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5248 exchange 36101
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::e4c8:f5ff:feb0:8cdb%en0:21442
+  nodeId    0x00000000059E1314 (94245652)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x00000000059E1314 (94245652) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5248 exchange 36101
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 1019855963)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+

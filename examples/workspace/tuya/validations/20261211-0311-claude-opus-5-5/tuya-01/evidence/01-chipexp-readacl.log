@@ -1,0 +1,193 @@
+[1796959216.701] [13976:7018142:main] [DL] KVS will be written to: file:///home/user/MatterLens/workspace/tuya/validations/20261211-0311-claude-opus-5-5/work/chip-exp-t01-guest-ownernode/chip_tool_kvs
+[1796959216.706] [13976:7018142:main] [TOO] No ICAC provided; using a two-tier (RCAC->NOC) certificate chain
+[1796959216.706] [13976:7018142:main] [TOO] Loaded chip-exp credential manifest in noc mode
+[1796959216.707] [13976:7018142:main] [DL] Initializing BLE Manager
+[1796959216.707] [13976:7018142:main] [IN] UDP::Init bind&listen port=0
+[1796959216.707] [13976:7018142:main] [IN] UDP::Init bound to port=53131
+[1796959216.707] [13976:7018142:main] [IN] UDP::Init bind&listen port=0
+[1796959216.707] [13976:7018142:main] [IN] UDP::Init bound to port=60644
+[1796959216.707] [13976:7018142:main] [IN] BLEBase::Init - setting/overriding transport
+[1796959216.707] [13976:7018142:main] [IN] TransportMgr initialized
+[1796959216.707] [13976:7018142:main] [FP] Initializing FabricTable from persistent storage
+[1796959216.707] [13976:7018142:main] [TS] Last Known Good Time: 2026-12-11T03:16:43
+[1796959216.708] [13976:7018142:main] [FP] Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x000000000CA280D2, VendorId 0xFFF1
+[1796959216.708] [13976:7018142:main] [DMG] Ember attribute persistence requires setting up
+[1796959216.708] [13976:7018142:main] [ZCL] Using ZAP configuration...
+[1796959216.708] [13976:7018142:main] [CTL] System State Initialized...
+[1796959216.708] [13976:7018142:main] [CTL] Setting attestation nonce to random value
+[1796959216.708] [13976:7018142:main] [CTL] Setting CSR nonce to random value
+[1796959216.708] [13976:7018142:main] [IN] UDP::Init bind&listen port=5550
+[1796959216.708] [13976:7018142:main] [IN] UDP::Init bound to port=5550
+[1796959216.708] [13976:7018142:main] [IN] UDP::Init bind&listen port=5550
+[1796959216.708] [13976:7018142:main] [IN] UDP::Init bound to port=5550
+[1796959216.708] [13976:7018142:main] [IN] TransportMgr initialized
+[1796959216.708] [13976:7018143:chip] [DL] _OnPlatformEvent
+[1796959216.709] [13976:7018143:chip] [CTL] Setting attestation nonce to random value
+[1796959216.709] [13976:7018143:chip] [CTL] Setting CSR nonce to random value
+[1796959216.709] [13976:7018143:chip] [TOO] Initializing commissioner from imported controller credentials
+[1796959216.709] [13976:7018143:chip] [CTL] Intermediate CA is not needed
+[1796959216.709] [13976:7018143:chip] [FP] Validating NOC chain
+[1796959216.712] [13976:7018143:chip] [FP] NOC chain validation successful
+[1796959216.712] [13976:7018143:chip] [FP] Updated fabric at index: 0x1, Node ID: 0x000000000CA280D2
+[1796959216.712] [13976:7018143:chip] [TS] Last Known Good Time: 2026-12-11T03:16:43
+[1796959216.712] [13976:7018143:chip] [TS] New proposed Last Known Good Time: 2026-12-11T03:16:43
+[1796959216.712] [13976:7018143:chip] [TS] Retaining current Last Known Good Time
+[1796959216.713] [13976:7018143:chip] [FP] Metadata for Fabric 0x1 persisted to storage.
+[1796959216.713] [13976:7018143:chip] [TS] Committing Last Known Good Time to storage: 2026-12-11T03:16:43
+[1796959216.714] [13976:7018143:chip] [CTL] Joined the fabric at index 1. Fabric ID is 0x00000000026607C5 (Compressed Fabric ID: 0D35F503BCCEADEC)
+[1796959216.714] [13976:7018143:chip] [IN] UDP::Init bind&listen port=5551
+[1796959216.714] [13976:7018143:chip] [IN] UDP::Init bound to port=5551
+[1796959216.714] [13976:7018143:chip] [IN] UDP::Init bind&listen port=5551
+[1796959216.714] [13976:7018143:chip] [IN] UDP::Init bound to port=5551
+[1796959216.714] [13976:7018143:chip] [IN] TransportMgr initialized
+[1796959216.717] [13976:7018143:chip] [TOO] Sending command to node 0x100000009
+[1796959216.717] [13976:7018143:chip] [CSM] FindOrEstablishSession: PeerId = [1:0000000100000009]
+[1796959216.717] [13976:7018143:chip] [CSM] FindOrEstablishSession: No existing OperationalSessionSetup instance found
+[1796959216.717] [13976:7018143:chip] [DIS] OperationalSessionSetup[1:0000000100000009]: State change 1 --> 2
+[1796959216.717] [13976:7018143:chip] [DIS] Resolving 0D35F503BCCEADEC:0000000100000009 ...
+[1796959216.717] [13976:7018143:chip] [DIS] Resolve type=_matter._tcp name=0D35F503BCCEADEC-0000000100000009 domain=(null) interface=0
+[1796959216.720] [13976:7018143:chip] [DIS] Lookup started for 0D35F503BCCEADEC-0000000100000009
+[1796959216.720] [13976:7018143:chip] [DIS] Mdns: OnResolve flags: 0, interface: 14, fullname: 0D35F503BCCEADEC-0000000100000009._matter._tcp.local., hostname: 629BADF8BFC60000.local., port: 5540, err: 0 (kDNSServiceErr_NoError)
+[1796959216.720] [13976:7018143:chip] [DIS] Mdns : OnNewInterface hostname:629BADF8BFC60000.local. fullname:0D35F503BCCEADEC-0000000100000009._matter._tcp.local. interface: 14 port: 5540 TXT:""
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: OnGetAddrInfo flags: 1073741827, interface: 14, hostname: 629BADF8BFC60000.local., err: 0 (kDNSServiceErr_NoError)
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: OnNewAddress instance: 0D35F503BCCEADEC-0000000100000009 interface: 14 ip: fe80::10da:d9a2:475c:a847
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: OnGetAddrInfo flags: 1073741827, interface: 14, hostname: 629BADF8BFC60000.local., err: 0 (kDNSServiceErr_NoError)
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: OnNewAddress instance: 0D35F503BCCEADEC-0000000100000009 interface: 14 ip: fd84:c910:b4e9:e435:1875:26fa:ef92:5752
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: OnGetAddrInfo flags: 1073741826, interface: 14, hostname: 629BADF8BFC60000.local., err: 0 (kDNSServiceErr_NoError)
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: OnNewAddress instance: 0D35F503BCCEADEC-0000000100000009 interface: 14 ip: 192.168.3.82
+[1796959216.722] [13976:7018143:chip] [DIS] Mdns: Resolve success on interface 14
+[1796959216.722] [13976:7018143:chip] [DIS] Node ID resolved for 0D35F503BCCEADEC-0000000100000009
+[1796959216.722] [13976:7018143:chip] [DIS] 	Hostname: 629BADF8BFC60000
+[1796959216.722] [13976:7018143:chip] [DIS] 	IP Address #1: fe80::10da:d9a2:475c:a847
+[1796959216.722] [13976:7018143:chip] [DIS] 	IP Address #2: fd84:c910:b4e9:e435:1875:26fa:ef92:5752
+[1796959216.722] [13976:7018143:chip] [DIS] 	IP Address #3: 192.168.3.82
+[1796959216.722] [13976:7018143:chip] [DIS] 	Port: 5540
+[1796959216.722] [13976:7018143:chip] [DIS] 	Mrp Interval idle: not present
+[1796959216.722] [13976:7018143:chip] [DIS] 	Mrp Interval active: not present
+[1796959216.722] [13976:7018143:chip] [DIS] 	Mrp Active Threshold: not present
+[1796959216.722] [13976:7018143:chip] [DIS] 	TCP Client Supported: 0
+[1796959216.722] [13976:7018143:chip] [DIS] 	TCP Server Supported: 0
+[1796959216.722] [13976:7018143:chip] [DIS] 	ICD: not present
+[1796959216.722] [13976:7018143:chip] [DIS] UDP:[fe80::10da:d9a2:475c:a847%en0]:5540: new best score: 7 (for 0D35F503BCCEADEC-0000000100000009)
+[1796959216.722] [13976:7018143:chip] [DIS] Lookup clearing interface for non LL address
+[1796959216.722] [13976:7018143:chip] [DIS] UDP:[fd84:c910:b4e9:e435:1875:26fa:ef92:5752%en0]:5540: new best score: 5 (for 0D35F503BCCEADEC-0000000100000009)
+[1796959216.722] [13976:7018143:chip] [DIS] Lookup clearing interface for non LL address
+[1796959216.722] [13976:7018143:chip] [DIS] UDP:192.168.3.82%en0:5540: new best score: 2 (for 0D35F503BCCEADEC-0000000100000009)
+[1796959216.722] [13976:7018143:chip] [DIS] Checking node lookup status for 0D35F503BCCEADEC-0000000100000009 after 4 ms
+[1796959216.722] [13976:7018143:chip] [DIS] Keeping DNSSD lookup active
+[1796959216.920] [13976:7018143:chip] [DIS] Checking node lookup status for 0D35F503BCCEADEC-0000000100000009 after 202 ms
+[1796959216.920] [13976:7018143:chip] [DIS] No longer need resolve for 0D35F503BCCEADEC-0000000100000009
+[1796959216.920] [13976:7018143:chip] [DIS] OperationalSessionSetup[1:0000000100000009]: Updating device address to UDP:[fe80::10da:d9a2:475c:a847%en0]:5540 while in state 2
+[1796959216.920] [13976:7018143:chip] [DIS] OperationalSessionSetup[1:0000000100000009]: State change 2 --> 3
+[1796959216.920] [13976:7018143:chip] [IN] SecureSession[0x103f24ed0]: Allocated Type:2 LSID:40666
+[1796959216.921] [13976:7018143:chip] [SC] Initiating session on local FabricIndex 1 from 0x000000000CA280D2 -> 0x0000000100000009
+[1796959216.924] [13976:7018143:chip] [EM] <<< [E:16405i S:0 M:247248159] (U) Msg TX from 04C59FFF6A8CC94F to 0:0000000000000000 [0000] [UDP:[fe80::10da:d9a2:475c:a847%en0]:5540] --- Type 0000:30 (SecureChannel:CASE_Sigma1) (B:196)
+[1796959216.924] [13976:7018143:chip] [EM] ??1 [E:16405i S:0 M:247248159] (U) Msg Retransmission to 0:0000000000000000 scheduled for 590ms from now [State:Idle II:500 AI:300 AT:4000]
+[1796959216.924] [13976:7018143:chip] [SC] Sent Sigma1 msg to <0000000100000009, 1> [II:500ms AI:300ms AT:4000ms]
+[1796959216.924] [13976:7018143:chip] [DIS] OperationalSessionSetup[1:0000000100000009]: State change 3 --> 4
+[1796959217.013] [13976:7018143:chip] [EM] >>> [E:16405i S:0 M:210740477 (Ack:247248159)] (U) Msg RX from 0:0000000000000000 [0000] to 04C59FFF6A8CC94F --- Type 0000:31 (SecureChannel:CASE_Sigma2) (B:546)
+[1796959217.013] [13976:7018143:chip] [EM] Found matching exchange: 16405i, Delegate: 0x103f24bd8
+[1796959217.013] [13976:7018143:chip] [EM] Rxd Ack; Removing MessageCounter:247248159 from Retrans Table on exchange 16405i
+[1796959217.013] [13976:7018143:chip] [SC] Received Sigma2 msg
+[1796959217.014] [13976:7018143:chip] [SC] Found MRP parameters in the message
+[1796959217.032] [13976:7018143:chip] [SC] Peer <0000000100000009, 1> assigned session ID 17439
+[1796959217.032] [13976:7018143:chip] [SC] Sending Sigma3
+[1796959217.035] [13976:7018143:chip] [EM] <<< [E:16405i S:0 M:247248160 (Ack:210740477)] (U) Msg TX from 04C59FFF6A8CC94F to 0:0000000000000000 [0000] [UDP:[fe80::10da:d9a2:475c:a847%en0]:5540] --- Type 0000:32 (SecureChannel:CASE_Sigma3) (B:389)
+[1796959217.035] [13976:7018143:chip] [EM] ??1 [E:16405i S:0 M:247248160] (U) Msg Retransmission to 0:0000000000000000 scheduled for 366ms from now [State:Active II:500 AI:300 AT:4000]
+[1796959217.035] [13976:7018143:chip] [SC] Sent Sigma3 msg
+[1796959217.038] [13976:7018143:chip] [EM] >>> [E:16405i S:0 M:210740478 (Ack:247248160)] (U) Msg RX from 0:0000000000000000 [0000] to 04C59FFF6A8CC94F --- Type 0000:40 (SecureChannel:StatusReport) (B:34)
+[1796959217.038] [13976:7018143:chip] [EM] Found matching exchange: 16405i, Delegate: 0x103f24bd8
+[1796959217.038] [13976:7018143:chip] [EM] Rxd Ack; Removing MessageCounter:247248160 from Retrans Table on exchange 16405i
+[1796959217.038] [13976:7018143:chip] [SC] Success status report received. Session was established
+[1796959217.040] [13976:7018143:chip] [SC] SecureSession[0x103f24ed0, LSID:40666]: State change 'kEstablishing' --> 'kActive'
+[1796959217.040] [13976:7018143:chip] [IN] SecureSession[0x103f24ed0]: Activated - Type:2 LSID:40666
+[1796959217.040] [13976:7018143:chip] [IN] New secure session activated for device <0000000100000009, 1>, LSID:40666 PSID:17439!
+[1796959217.040] [13976:7018143:chip] [DIS] OperationalSessionSetup[1:0000000100000009]: State change 4 --> 5
+[1796959217.040] [13976:7018143:chip] [TOO] Sending ReadAttribute to:
+[1796959217.040] [13976:7018143:chip] [TOO] 	cluster 0x0000_001F, attribute: 0x0000_0000, endpoint 0
+[1796959217.040] [13976:7018143:chip] [DMG] SendReadRequest ReadClient[0x78dd98000]: Sending Read Request
+[1796959217.040] [13976:7018143:chip] [DMG] 0 data version filters provided, 0 not relevant, 0 encoded, 0 skipped due to lack of space
+[1796959217.040] [13976:7018143:chip] [EM] <<< [E:16406i S:40666 M:79294383] (S) Msg TX from 000000000CA280D2 to 1:0000000100000009 [ADEC] [UDP:[fe80::10da:d9a2:475c:a847%en0]:5540] --- Type 0001:02 (IM:ReadRequest) (B:51)
+[1796959217.040] [13976:7018143:chip] [EM] ??1 [E:16406i S:40666 M:79294383] (S) Msg Retransmission to 1:0000000100000009 scheduled for 395ms from now [State:Active II:500 AI:300 AT:4000]
+[1796959217.040] [13976:7018143:chip] [DMG] MoveToState ReadClient[0x78dd98000]: Moving to [AwaitingIn]
+[1796959217.040] [13976:7018143:chip] [EM] <<< [E:16405i S:0 M:247248161 (Ack:210740478)] (U) Msg TX from 04C59FFF6A8CC94F to 0:0000000000000000 [0000] [UDP:[fe80::10da:d9a2:475c:a847%en0]:5540] --- Type 0000:10 (SecureChannel:StandaloneAck) (B:26)
+[1796959217.040] [13976:7018143:chip] [EM] Flushed pending ack for MessageCounter:210740478 on exchange 16405i
+[1796959217.040] [13976:7018143:chip] [DL] _OnPlatformEvent
+[1796959217.042] [13976:7018143:chip] [EM] >>> [E:16406i S:40666 M:103112304 (Ack:79294383)] (S) Msg RX from 1:0000000100000009 [ADEC] to 000000000CA280D2 --- Type 0001:05 (IM:ReportData) (B:105)
+[1796959217.042] [13976:7018143:chip] [EM] Found matching exchange: 16406i, Delegate: 0x78dd98010
+[1796959217.042] [13976:7018143:chip] [EM] Rxd Ack; Removing MessageCounter:79294383 from Retrans Table on exchange 16406i
+[1796959217.042] [13976:7018143:chip] [DMG] ReportDataMessage =
+[1796959217.042] [13976:7018143:chip] [DMG] {
+[1796959217.042] [13976:7018143:chip] [DMG] 	AttributeReportIBs =
+[1796959217.042] [13976:7018143:chip] [DMG] 	[
+[1796959217.042] [13976:7018143:chip] [DMG] 		AttributeReportIB =
+[1796959217.042] [13976:7018143:chip] [DMG] 		{
+[1796959217.042] [13976:7018143:chip] [DMG] 			AttributeDataIB =
+[1796959217.042] [13976:7018143:chip] [DMG] 			{
+[1796959217.042] [13976:7018143:chip] [DMG] 				DataVersion = 0xe7263c2b,
+[1796959217.042] [13976:7018143:chip] [DMG] 				AttributePathIB =
+[1796959217.042] [13976:7018143:chip] [DMG] 				{
+[1796959217.042] [13976:7018143:chip] [DMG] 					Endpoint = 0x0,
+[1796959217.042] [13976:7018143:chip] [DMG] 					Cluster = 0x1f,
+[1796959217.042] [13976:7018143:chip] [DMG] 					Attribute = 0x0000_0000,
+[1796959217.042] [13976:7018143:chip] [DMG] 				}
+[1796959217.042] [13976:7018143:chip] [DMG] 					
+[1796959217.042] [13976:7018143:chip] [DMG] 				Data = [
+[1796959217.042] [13976:7018143:chip] [DMG] 						
+[1796959217.042] [13976:7018143:chip] [DMG] 					{
+[1796959217.042] [13976:7018143:chip] [DMG] 						0x1 = 5 (unsigned), 
+[1796959217.042] [13976:7018143:chip] [DMG] 						0x2 = 2 (unsigned), 
+[1796959217.042] [13976:7018143:chip] [DMG] 						0x3 = [
+[1796959217.042] [13976:7018143:chip] [DMG] 								18446744065078770902 (unsigned), 211976402 (unsigned), 94245652 (unsigned), 
+[1796959217.042] [13976:7018143:chip] [DMG] 						],
+[1796959217.042] [13976:7018143:chip] [DMG] 						0x4 = NULL
+[1796959217.042] [13976:7018143:chip] [DMG] 						0xfe = 1 (unsigned), 
+[1796959217.042] [13976:7018143:chip] [DMG] 					},
+[1796959217.042] [13976:7018143:chip] [DMG] 				],
+[1796959217.042] [13976:7018143:chip] [DMG] 			},
+[1796959217.042] [13976:7018143:chip] [DMG] 			
+[1796959217.042] [13976:7018143:chip] [DMG] 		},
+[1796959217.042] [13976:7018143:chip] [DMG] 		
+[1796959217.042] [13976:7018143:chip] [DMG] 	],
+[1796959217.042] [13976:7018143:chip] [DMG] 	
+[1796959217.042] [13976:7018143:chip] [DMG] 	SuppressResponse = true, 
+[1796959217.042] [13976:7018143:chip] [DMG] 	InteractionModelRevision = 12
+[1796959217.042] [13976:7018143:chip] [DMG] }
+[1796959217.042] [13976:7018143:chip] [TOO] Endpoint: 0 Cluster: 0x0000_001F Attribute 0x0000_0000 DataVersion: 3878042667
+[1796959217.042] [13976:7018143:chip] [TOO]   ACL: 1 entries
+[1796959217.043] [13976:7018143:chip] [TOO]     [1]: {
+[1796959217.043] [13976:7018143:chip] [TOO]       Privilege: 5
+[1796959217.043] [13976:7018143:chip] [TOO]       AuthMode: 2
+[1796959217.043] [13976:7018143:chip] [TOO]       Subjects: 3 entries
+[1796959217.043] [13976:7018143:chip] [TOO]         [1]: 18446744065078770902
+[1796959217.043] [13976:7018143:chip] [TOO]         [2]: 211976402
+[1796959217.043] [13976:7018143:chip] [TOO]         [3]: 94245652
+[1796959217.043] [13976:7018143:chip] [TOO]       Targets: null
+[1796959217.043] [13976:7018143:chip] [TOO]       FabricIndex: 1
+[1796959217.043] [13976:7018143:chip] [TOO]      }
+[1796959217.043] [13976:7018143:chip] [EM] <<< [E:16406i S:40666 M:79294384 (Ack:103112304)] (S) Msg TX from 000000000CA280D2 to 1:0000000100000009 [ADEC] [UDP:[fe80::10da:d9a2:475c:a847%en0]:5540] --- Type 0000:10 (SecureChannel:StandaloneAck) (B:34)
+[1796959217.044] [13976:7018143:chip] [EM] Flushed pending ack for MessageCounter:103112304 on exchange 16406i
+[1796959217.044] [13976:7018142:main] [CTL] Shutting down the commissioner
+[1796959217.044] [13976:7018142:main] [CTL] Shutting down the controller
+[1796959217.044] [13976:7018142:main] [IN] Expiring all sessions for fabric 0x1!!
+[1796959217.044] [13976:7018142:main] [IN] SecureSession[0x103f24ed0]: MarkForEviction Type:2 LSID:40666
+[1796959217.044] [13976:7018142:main] [SC] SecureSession[0x103f24ed0, LSID:40666]: State change 'kActive' --> 'kPendingEviction'
+[1796959217.044] [13976:7018142:main] [IN] SecureSession[0x103f24ed0]: Released - Type:2 LSID:40666
+[1796959217.044] [13976:7018142:main] [FP] Forgetting fabric 0x1
+[1796959217.044] [13976:7018142:main] [TS] Pending Last Known Good Time: 2026-12-11T03:16:43
+[1796959217.044] [13976:7018142:main] [TS] Previous Last Known Good Time: 2026-12-11T03:16:43
+[1796959217.044] [13976:7018142:main] [TS] Reverted Last Known Good Time to previous value
+[1796959217.044] [13976:7018142:main] [CTL] Shutting down the commissioner
+[1796959217.044] [13976:7018142:main] [CTL] Shutting down the controller
+[1796959217.044] [13976:7018142:main] [CTL] Shutting down the System State, this will teardown the CHIP Stack
+[1796959217.044] [13976:7018142:main] [DMG] All ReadHandler-s are clean, clear GlobalDirtySet
+[1796959217.044] [13976:7018142:main] [IM] Shutting down data model provider 0x1015819d8
+[1796959217.044] [13976:7018142:main] [DMG] CodegenDataModelProvider::Shutdown() complete
+[1796959217.044] [13976:7018142:main] [BLE] ConnectionDelegate CancelConnection
+[1796959217.044] [13976:7018142:main] [FP] Shutting down FabricTable
+[1796959217.044] [13976:7018142:main] [TS] Pending Last Known Good Time: 2026-12-11T03:16:43
+[1796959217.044] [13976:7018142:main] [TS] Previous Last Known Good Time: 2026-12-11T03:16:43
+[1796959217.044] [13976:7018142:main] [TS] Reverted Last Known Good Time to previous value
+[1796959217.044] [13976:7018142:main] [DL] Inet Layer shutdown
+[1796959217.044] [13976:7018142:main] [DL] BLE Layer shutdown
+[1796959217.044] [13976:7018142:main] [DL] System Layer shutdown

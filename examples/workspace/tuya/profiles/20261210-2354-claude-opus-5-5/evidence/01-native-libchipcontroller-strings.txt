@@ -1,0 +1,28 @@
+$ unzip -l merged.apk lib/* | grep -iE "chip|matter|security|thing_"
+ 13412144  01-01-1981 01:01   lib/arm64-v8a/libCHIPController.so
+    11224  01-01-1981 01:01   lib/arm64-v8a/libthing_denoise_pixels.so
+  1174880  01-01-1981 01:01   lib/arm64-v8a/libthing_j2v8.so
+   210040  01-01-1981 01:01   lib/arm64-v8a/libthing_security.so
+    79168  01-01-1981 01:01   lib/arm64-v8a/libthing_security_algorithm.so
+     5944  01-01-1981 01:01   lib/arm64-v8a/libthing_session_generation.so
+
+$ strings -a -n 6 libCHIPController.so | grep -E "ThingMatterCredentials|ThingMatterController_(writeActiveToken|getScopedNodeId)"
+Java_com_thingclips_sdk_matter_control_ThingMatterController_writeActiveToken
+Java_com_thingclips_sdk_matter_control_ThingMatterController_getScopedNodeId
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_generateRCAC
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_generateICAC
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_generateNOCWithCAT
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_generateNOC
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_generateNodeOperationalCertificateWithCAT
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_generateNodeOperationalCertificate
+Java_com_thingclips_sdk_matter_presenter_ThingMatterCredentials_sessionExpired
+
+$ strings ... | grep -c thingclipsmatter
+0
+
+# Matter 1.5-era clusters present in chip/devicecontroller/ChipClusters.java:
+ClosureControl: 1
+SoilMeasurement: 1
+CommodityTariff: 1
+CameraAvStreamManagement: 1
+AmbientContextSensing: 1

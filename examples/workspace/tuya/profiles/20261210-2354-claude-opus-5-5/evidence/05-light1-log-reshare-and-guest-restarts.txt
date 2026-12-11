@@ -1,0 +1,149 @@
+[MATTERLENS] MARK 2026-12-11T00:53:12+00:00 05-reshare
+[MATTERLENS] MARK 2026-12-11T00:53:52+00:00 05-guest-accepts
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5257 exchange 60881
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5257 exchange 60881
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 1019855963)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] MARK 2026-12-11T00:54:39+00:00 05-guest-restart-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:55:32+00:00 05-guest-open-after-rejoin
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5257 exchange 60883
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5257 exchange 60883
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 1019855963)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] MARK 2026-12-11T00:56:19+00:00 05-guest-restart2-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:57:18+00:00 05-guest-refresh-after-rejoin
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5257 exchange 60885
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:21274
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5257 exchange 60885
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 1019855963)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] MARK 2026-12-11T01:00:02+00:00 05-owner-restart-after-reshare
+[MATTERLENS] ▶ SUBSCRIBE  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:29091
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5258 exchange 38923
+  intervals       0s – 65526s
+  keepExisting    false
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  SubscribeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:29091
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5258 exchange 38923
+  subscriptionId  471020600
+  maxInterval     181s
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ SUBSCRIBE  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:29091
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5258 exchange 38924
+  intervals       30s – 60s
+  keepExisting    true
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  SubscribeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:29091
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 5258 exchange 38924
+  subscriptionId  471020601
+  maxInterval     61s
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] MARK 2026-12-11T01:00:51+00:00 05-owner-open-after-reshare
+[MATTERLENS] MARK 2026-12-11T01:01:13+00:00 05-guest-restart3

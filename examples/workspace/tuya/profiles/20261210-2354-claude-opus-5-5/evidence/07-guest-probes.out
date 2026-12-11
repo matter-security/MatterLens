@@ -1,0 +1,1073 @@
+loaded 27524
+hooks set 27524
+
+=== 2026-12-11T01:22:40.322Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952159109,"success":true,"status":"ok"}
+
+### PROBE G-node.batch 2026-12-11T01:22:47.414Z {"label":"G-node.batch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:22:47.831Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business] PROBE=G-node.batch
+>> {"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}],"t":1796952166638,"success":true,"status":"ok"}
+### RESULT G-node.batch success=true code=null msg=null result=[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}]
+
+### PROBE G-acl.sync.list 2026-12-11T01:22:47.841Z {"label":"G-acl.sync.list","api":"thing.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:22:48.107Z smartlife.m.matter.device.acl.sync.list v1.0 gid=0 [Business] PROBE=G-acl.sync.list
+>> {"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}],"t":1796952166945,"success":true,"status":"ok"}
+### RESULT G-acl.sync.list success=true code=null msg=null result=[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}]
+
+=== 2026-12-11T01:22:50.306Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952169132,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:23:00.934Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952179544,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:23:11.644Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952190410,"success":true,"status":"ok"}
+loaded 27524
+loaded 27524
+loaded 28604
+hooks set 28604
+
+=== 2026-12-11T01:24:02.772Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952241513,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:24:13.107Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952251572,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:24:23.631Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952262370,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:24:34.157Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952272766,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:24:44.582Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952283378,"success":true,"status":"ok"}
+
+### EVAL G-pubkey
+### EVALRES G-pubkey BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=
+
+### PROBE G-noc2-ctl 2026-12-11T01:24:51.597Z {"label":"G-noc2-ctl","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:24:52.121Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc2-ctl
+>> {"gid":"32987xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"result":{"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAex5W4v4dHFLMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjQ1MFoXDTI2MTIxMTAzMjQ1MFowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAO1TmeUuoveD96j7pb4Ngkj0iJ8hVSgfieu0IUMz+KhpAiBFV0Du9IMJqxCSDlbThqOtiLlLgwiJZbXW8wYy8HRpNg==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952290830,"success":true,"status":"ok"}
+### RESULT G-noc2-ctl success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAex5W4v4dHFLMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjQ1MFoXDTI2MTIxMTAzMjQ1MFowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAO1TmeUuoveD96j7pb4Ngkj0iJ8hVSgfieu0IUMz+KhpAiBFV0Du9IMJqxCSDlbThqOtiLlLgwiJZbXW8wYy8HRpNg==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+=== 2026-12-11T01:24:55.046Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952293666,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:25:04.952Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952303709,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:25:15.199Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952313966,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:25:27.760Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952326593,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:25:37.633Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"8370BAB4C3E7530F1CA4ADB61CFFAE1A\",\"uuid\":\"bec52f4c0b075e59\"},{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"bec52f4c0b075e59"},{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952336347,"succe
+
+### PROBE G-homes-v1 2026-12-11T01:25:51.673Z {"label":"G-homes-v1","api":"m.life.group.location.list","v":"1.0","post":{}}
+### RESULT G-homes-v1 success=false code=API_OR_API_VERSION_WRONG msg=API or API version error result=null
+
+### PROBE G-homes-v2 2026-12-11T01:25:51.932Z {"label":"G-homes-v2","api":"m.life.group.location.list","v":"2.0","post":{}}
+### RESULT G-homes-v2 success=false code=API_OR_API_VERSION_WRONG msg=API or API version error result=null
+
+=== 2026-12-11T01:26:03.324Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"},{"admin":true,"background":"","dealStatus":2,"displayOrder":9,"geoName":"","gid":32987xxxx,"gmtCreate":1796938214,"gmtModified":1796946098,"groupId":32987xxxx,"groupUserId":318294433,"homeMode":0,"id":296841670,"lat":0,"lon":0,"managementStatus":true,"name":"TestHome","ownerId":"32987xxxx","role":1,"status":true,"uid":"az1796938208220Rxxxx"}],"t":1796952362158,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:26:03.488Z m.life.project.entrance v1.0 gid=0 [Business]
+>> 
+<< {"result":{"hasProject":false,"projects":[]},"t":1796952362253,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:26:04.128Z m.si.project.entrance.compose.recover v1.0 gid=0 [Business]
+>> 
+<< {"result":{"available":false},"t":1796952362906,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:26:11.990Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb4f75b5bb20799b5f0m"}
+<< {"result":{},"t":1796952370819,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:26:12.090Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb4f75b5bb20799b5f0m"}
+<< {"result":{},"t":1796952370919,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:26:12.294Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":32987xxxx}
+<< {"result":{},"t":1796952371110,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:26:12.300Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"zGFBhX53IV4ydrASXpThycvQ/5cTUoGxOqTuMxaPQrpjQbIjg3f1uDDfjYO6bQk=","requestId":"85409ba6-436b-409b-bfdc-018d48e08672","sign":"REDACTED"result":[{"result":[{"bizId":"ebbda3ylahjj5zbo","bizType":6,"displayOrder":2,"homeDisplayOrder":0,"roomId":"182666285"},{"bizId":"eb91ea9pwfqcb2b9","bizType":6,"displayOrder":3,"homeDisplayOrder":1,
+
+=== 2026-12-11T01:26:12.534Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"MwXzOOjBCJho7H0NAmZOdGiQVZaNhdQ/MmLN3/R29qnhPbsbDSedlxgirnaO","requestId":"7dcd1f85-bfc4-4e8b-a407-fe74ca6c8903","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:26:15.057Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":32987xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh","oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance
+
+### PROBE G-noc2-hostkey 2026-12-11T01:26:41.743Z {"label":"G-noc2-hostkey","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BKcQKn4BAfIOLU1X2dmgtmYUWuz2CnITBMQokKZltbEQ422RPOeG6dpHIdJuXnWNmS6VWbEaZCeCQlo9lz8OY2Y=","type":2,"options":""}}
+
+=== 2026-12-11T01:26:42.106Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc2-hostkey
+>> {"gid":"32987xxxx","options":"","pubKey":"BKcQKn4BAfIOLU1X2dmgtmYUWuz2CnITBMQokKZltbEQ422RPOeG6dpHIdJuXnWNmS6VWbEaZCeCQlo9lz8OY2Y=","type":2}
+<< {"result":{"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAZ21m+YipTcmMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjY0MFoXDTI2MTIxMTAzMjY0MFowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASnECp+AQHyDi1NV9nZoLZmFFrs9gpyEwTEKJCmZbWxEONtkTznhunaRyHSbl51jZkulVmxGmQngkJaPZc/DmNmo4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUU8tMACA6Zyj2CYVvViqEpALWC0kwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIgZsfbMwfCcHb6/x1XVHWSX8/xvXG5OpK9Xf3296seOnICIQD3UCvTlo7gBaG+y6IaZeHmIgewwr2rpKmVf0sli7QCZw==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952400899,"success":true,"status":"ok"}
+### RESULT G-noc2-hostkey success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAZ21m+YipTcmMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjY0MFoXDTI2MTIxMTAzMjY0MFowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASnECp+AQHyDi1NV9nZoLZmFFrs9gpyEwTEKJCmZbWxEONtkTznhunaRyHSbl51jZkulVmxGmQngkJaPZc/DmNmo4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUU8tMACA6Zyj2CYVvViqEpALWC0kwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIgZsfbMwfCcHb6/x1XVHWSX8/xvXG5OpK9Xf3296seOnICIQD3UCvTlo7gBaG+y6IaZeHmIgewwr2rpKmVf0sli7QCZw==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE G-noc2-ownhome 2026-12-11T01:26:42.110Z {"label":"G-noc2-ownhome","api":"m.thing.matter.noc.issue","v":"1.0","gid":28856xxxx,"post":{"gid":"28856xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:26:42.412Z m.thing.matter.noc.issue v1.0 gid=28856xxxx [Business] PROBE=G-noc2-ownhome
+>> {"gid":"28856xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"result":{"fabricId":31569075,"noc":"MIIB/DCCAaGgAwIBAgIJARiCGSLiZKF4MAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjY0MVoXDTI2MTIxMTAzMjY0MVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDAwMTAwMDAxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAxRTFCNEIzMRgwFgYKKwYBBAGConwBBgwIMjU0RUMyQzAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAUdEU0/WxJ0Ifmv1xxWBfi9L9spz0wCgYIKoZIzj0EAwIDSQAwRgIhAJDmwbscC+43FJs3baJrcMetE5jwpkSpoB3RDxymZRFgAiEAzxrO6b9SpyGfV64MYErWrSgAoB0sxg6D6ZDfD/lHLvg=","nodeId":65536,"rcac":"MIIBnjCCAUSgAwIBAgIJAXBCaY+ab41wMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTg0OFoXDTQzMDIxNjA4MTg0OFowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARSm6UOaQM1+9Xtq0kBUUC+tIzUT7w46A1Ntkxvs7rKW0oMrIvetwF7Uthlyk/3fbN1GjMXGJBlsEvNMU60D5zko2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQUdEU0/WxJ0Ifmv1xxWBfi9L9spz0wHwYDVR0jBBgwFoAUdEU0/WxJ0Ifmv1xxWBfi9L9spz0wCgYIKoZIzj0EAwIDSAAwRQIhAKTPN1FlYvuy+7QNQmjCjIJ9vMgfFtQ6LD06EH4kbaXgAiAng7hjhwZmIt+Fy/rRpCT3+O0WSiJlTO7NLiIJ0R/ixQ=="},"t":1796952401198,"success":true,"status":"ok"}
+### RESULT G-noc2-ownhome success=true code=null msg=null result={"fabricId":31569075,"noc":"MIIB/DCCAaGgAwIBAgIJARiCGSLiZKF4MAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjY0MVoXDTI2MTIxMTAzMjY0MVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDAwMTAwMDAxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAxRTFCNEIzMRgwFgYKKwYBBAGConwBBgwIMjU0RUMyQzAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAUdEU0/WxJ0Ifmv1xxWBfi9L9spz0wCgYIKoZIzj0EAwIDSQAwRgIhAJDmwbscC+43FJs3baJrcMetE5jwpkSpoB3RDxymZRFgAiEAzxrO6b9SpyGfV64MYErWrSgAoB0sxg6D6ZDfD/lHLvg=","nodeId":65536,"rcac":"MIIBnjCCAUSgAwIBAgIJAXBCaY+ab41wMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTg0OFoXDTQzMDIxNjA4MTg0OFowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARSm6UOaQM1+9Xtq0kBUUC+tIzUT7w46A1Ntkxvs7rKW0oMrIvetwF7Uthlyk/3fbN1GjMXGJBlsEvNMU60D5zko2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQUdEU0/WxJ0Ifmv1xxWBfi9L9spz0wHwYDVR0jBBgwFoAUdEU0/WxJ0Ifmv1xxWBfi9L9spz0wCgYIKoZIzj0EAwIDSAAwRQIhAKTPN1FlYvuy+7QNQmjCjIJ9vMgfFtQ6LD06EH4kbaXgAiAng7hjhwZmIt+Fy/rRpCT3+O0WSiJlTO7NLiIJ0R/ixQ=="}
+
+### PROBE G-noc2-repeat 2026-12-11T01:26:42.413Z {"label":"G-noc2-repeat","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:26:42.708Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc2-repeat
+>> {"gid":"32987xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"result":{"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAehtophF2MtYMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjY0MVoXDTI2MTIxMTAzMjY0MVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIgCqtKl5jvDr/QBGyqdHwe3qCcUx2f9deXjjVEDYFzwAQCIQD3SyWRIxygn2/nm1yfwb47EfhyneimP+DfUbv8vE53bw==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952401503,"success":true,"status":"ok"}
+### RESULT G-noc2-repeat success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAehtophF2MtYMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjY0MVoXDTI2MTIxMTAzMjY0MVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIgCqtKl5jvDr/QBGyqdHwe3qCcUx2f9deXjjVEDYFzwAQCIQD3SyWRIxygn2/nm1yfwb47EfhyneimP+DfUbv8vE53bw==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE G-noc1-ctl 2026-12-11T01:27:43.827Z {"label":"G-noc1-ctl","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":4294967303, \"needCat\":false}"}}
+
+=== 2026-12-11T01:27:44.159Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc1-ctl
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\":4294967303, \"needCat\":false}","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1}
+<< {"result":{"fabricId":40241093,"noc":"MIIB4jCCAYegAwIBAgIJAXWJDHCi6tPFMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjc0MloXDTQ2MTIwNjAxMjc0MlowRDEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAxMDAwMDAwMDcxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqOBgzCBgDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUBAf8EFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFFPLTAAgOmco9gmFb1YqhKQC1gtJMB8GA1UdIwQYMBaAFCzlbH2Qh5l1onJeyR/+Rljun+kYMAoGCCqGSM49BAMCA0kAMEYCIQCNbDHplBV7w3zP5pa/27tKbqbfTWBYK2xvC8nDglqqhgIhAJREY8i/E8YlT/HYlmaN5QtmcMVi8EN/ByMHyp/dqYzm","nodeId":4294967303,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952462977,"success":true,"status":"ok"}
+### RESULT G-noc1-ctl success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB4jCCAYegAwIBAgIJAXWJDHCi6tPFMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjc0MloXDTQ2MTIwNjAxMjc0MlowRDEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAxMDAwMDAwMDcxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqOBgzCBgDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUBAf8EFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFFPLTAAgOmco9gmFb1YqhKQC1gtJMB8GA1UdIwQYMBaAFCzlbH2Qh5l1onJeyR/+Rljun+kYMAoGCCqGSM49BAMCA0kAMEYCIQCNbDHplBV7w3zP5pa/27tKbqbfTWBYK2xvC8nDglqqhgIhAJREY8i/E8YlT/HYlmaN5QtmcMVi8EN/ByMHyp/dqYzm","nodeId":4294967303,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE G-noc1-ownernode 2026-12-11T01:27:44.162Z {"label":"G-noc1-ownernode","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":211976402, \"needCat\":false}"}}
+
+=== 2026-12-11T01:27:44.720Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc1-ownernode
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\":211976402, \"needCat\":false}","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1}
+<< {"result":{"fabricId":40241093,"noc":"MIIB4TCCAYegAwIBAgIJAa8g4wLFBa3sMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjc0M1oXDTQ2MTIwNjAxMjc0M1owRDEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMENBMjgwRDIxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqOBgzCBgDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUBAf8EFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFFPLTAAgOmco9gmFb1YqhKQC1gtJMB8GA1UdIwQYMBaAFCzlbH2Qh5l1onJeyR/+Rljun+kYMAoGCCqGSM49BAMCA0gAMEUCIQDN7Y/botOYvLkGIirwsinhsm8Y6MZJ0F+6Cfx8k7EubAIgVxHaXUtCHpojNDLXFUxRy2src1k5xOyLxfC063NfjrM=","nodeId":211976402,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952463239,"success":true,"status":"ok"}
+### RESULT G-noc1-ownernode success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB4TCCAYegAwIBAgIJAa8g4wLFBa3sMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjc0M1oXDTQ2MTIwNjAxMjc0M1owRDEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMENBMjgwRDIxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqOBgzCBgDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUBAf8EFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFFPLTAAgOmco9gmFb1YqhKQC1gtJMB8GA1UdIwQYMBaAFCzlbH2Qh5l1onJeyR/+Rljun+kYMAoGCCqGSM49BAMCA0gAMEUCIQDN7Y/botOYvLkGIirwsinhsm8Y6MZJ0F+6Cfx8k7EubAIgVxHaXUtCHpojNDLXFUxRy2src1k5xOyLxfC063NfjrM=","nodeId":211976402,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE G-noc1-needcat-ownernode 2026-12-11T01:27:44.723Z {"label":"G-noc1-needcat-ownernode","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":211976402, \"needCat\":true}"}}
+
+=== 2026-12-11T01:27:45.019Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=G-noc1-needcat-ownernode
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\":211976402, \"needCat\":true}","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1}
+<< {"result":{"fabricId":40241093,"noc":"MIIB+jCCAaGgAwIBAgIJARdmLl8Q7bbaMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjc0M1oXDTQ2MTIwNjAxMjc0M1owXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMENBMjgwRDIxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIRkQ5MEJDRDYwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASnECp+AQHyDi1NV9nZoLZmFFrs9gpyEwTEKJCmZbWxEONtkTznhunaRyHSbl51jZkulVmxGmQngkJaPZc/DmNmo4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUU8tMACA6Zyj2CYVvViqEpALWC0kwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDRwAwRAIgDqomTb0b62/eIYy8SADttnzHWXjf0z4NvvayYNFkRTACIHqPv8n3AgcyDdIAi9jPzjfxzFhCl4QXSFUUJixqNh0n","nodeId":211976402,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952463860,"success":true,"status":"ok"}
+### RESULT G-noc1-needcat-ownernode success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB+jCCAaGgAwIBAgIJARdmLl8Q7bbaMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjc0M1oXDTQ2MTIwNjAxMjc0M1owXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMENBMjgwRDIxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIRkQ5MEJDRDYwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASnECp+AQHyDi1NV9nZoLZmFFrs9gpyEwTEKJCmZbWxEONtkTznhunaRyHSbl51jZkulVmxGmQngkJaPZc/DmNmo4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUU8tMACA6Zyj2CYVvViqEpALWC0kwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDRwAwRAIgDqomTb0b62/eIYy8SADttnzHWXjf0z4NvvayYNFkRTACIHqPv8n3AgcyDdIAi9jPzjfxzFhCl4QXSFUUJixqNh0n","nodeId":211976402,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE G-passcode-l1 2026-12-11T01:28:03.848Z {"label":"G-passcode-l1","api":"smartlife.m.matter.derivation.passcode.get","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","forceRefresh":false}}
+
+=== 2026-12-11T01:28:04.107Z smartlife.m.matter.derivation.passcode.get v1.0 gid=0 [Business] PROBE=G-passcode-l1
+>> {"devId":"ebbda3ylahjj5zbo","forceRefresh":false}
+<< {"result":{"discriminator":2372,"duration":300,"expireTime":1796952782898,"iteration":1000,"passcode":42831345,"version":0},"t":1796952482899,"success":true,"status":"ok"}
+### RESULT G-passcode-l1 success=true code=null msg=null result={"discriminator":2372,"duration":300,"expireTime":1796952782898,"iteration":1000,"passcode":42831345,"version":0}
+
+### PROBE G-aclsync-l1 2026-12-11T01:28:04.109Z {"label":"G-aclsync-l1","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:28:04.322Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=G-aclsync-l1
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402,94245652]}],"t":1796952483164,"success":true,"status":"ok"}
+### RESULT G-aclsync-l1 success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402,94245652]}]
+
+### PROBE G-aclsync-l2 2026-12-11T01:28:04.324Z {"label":"G-aclsync-l2","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"eb91ea9pwfqcb2b9"}}
+
+=== 2026-12-11T01:28:04.529Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=G-aclsync-l2
+>> {"devId":"eb91ea9pwfqcb2b9"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,94245652,211976402]}],"t":1796952483369,"success":true,"status":"ok"}
+### RESULT G-aclsync-l2 success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,94245652,211976402]}]
+
+### PROBE G-devauth-l1 2026-12-11T01:28:04.532Z {"label":"G-devauth-l1","api":"m.life.app.matter.device.auth","v":"2.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:28:05.050Z m.life.app.matter.device.auth v2.0 gid=0 [Business] PROBE=G-devauth-l1
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":{},"t":1796952483815,"success":true,"status":"ok"}
+### RESULT G-devauth-l1 success=true code=null msg=null result={}
+
+### PROBE G-sharednoc-l1 2026-12-11T01:28:05.051Z {"label":"G-sharednoc-l1","api":"smartlife.m.matter.noc.issue","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}}
+
+=== 2026-12-11T01:28:05.338Z smartlife.m.matter.noc.issue v1.0 gid=0 [Business] PROBE=G-sharednoc-l1
+>> {"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}
+<< {"result":{"fabricId":40241093,"icac":"MIIBnjCCAUSgAwIBAgIJAZIVjQhLZkY6MAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjgwNFoXDTQ2MTIwNjAxMjgwNFowIjEgMB4GCisGAQQBgqJ8AQMMEDEwRTRGN0Y3MTgzMTdDMDAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASiCZUxhymk11PUB0Aqn3OEhJM4EmQf+dI+N0jLMD/JfEnxBJj5kV2TAw44fcpxDYixVeIapcHvbMJ2Ut4syxgho2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQU7bEuplpwO92T6thtay3JP5cOTYUwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIgbPJWkHbwK09P3HOmdL3DjGhy1uYGYRm/vaw+pk8vtaICIQCylGr8uBmP51F0TLOj4Tt7/l0zAZUSOj4ANhv6MS944g==","noc":"MIIB/DCCAaGgAwIBAgIJASpGRDzu1qVBMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEDDBAxMEU0RjdGNzE4MzE3QzAwMB4XDTI2MTIxMTAxMjgwNFoXDTQ2MTIwNjAxMjgwNFowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAU7bEuplpwO92T6thtay3JP5cOTYUwCgYIKoZIzj0EAwIDSQAwRgIhAOEHhEMlIoQVS03ykP6R473lgi/BwzqAorXnusKpoA7UAiEA1gYkYv33q7scbz2d429WOGbePCKF4gIWhQJN7l5yS+A=","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952484140,"success":true,"status":"ok"}
+### RESULT G-sharednoc-l1 success=true code=null msg=null result={"fabricId":40241093,"icac":"MIIBnjCCAUSgAwIBAgIJAZIVjQhLZkY6MAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjgwNFoXDTQ2MTIwNjAxMjgwNFowIjEgMB4GCisGAQQBgqJ8AQMMEDEwRTRGN0Y3MTgzMTdDMDAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASiCZUxhymk11PUB0Aqn3OEhJM4EmQf+dI+N0jLMD/JfEnxBJj5kV2TAw44fcpxDYixVeIapcHvbMJ2Ut4syxgho2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQU7bEuplpwO92T6thtay3JP5cOTYUwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIgbPJWkHbwK09P3HOmdL3DjGhy1uYGYRm/vaw+pk8vtaICIQCylGr8uBmP51F0TLOj4Tt7/l0zAZUSOj4ANhv6MS944g==","noc":"MIIB/DCCAaGgAwIBAgIJASpGRDzu1qVBMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEDDBAxMEU0RjdGNzE4MzE3QzAwMB4XDTI2MTIxMTAxMjgwNFoXDTQ2MTIwNjAxMjgwNFowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAU7bEuplpwO92T6thtay3JP5cOTYUwCgYIKoZIzj0EAwIDSQAwRgIhAOEHhEMlIoQVS03ykP6R473lgi/BwzqAorXnusKpoA7UAiEA1gYkYv33q7scbz2d429WOGbePCKF4gIWhQJN7l5yS+A=","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+=== 2026-12-11T01:28:44.671Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb4f75b5bb20799b5f0m"}
+<< {"result":{},"t":1796952523502,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:28:44.743Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb4f75b5bb20799b5f0m"}
+<< {"result":{},"t":1796952523567,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:28:44.926Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"RZOG9NwKx7qrXkLF/7wcpK+3Txhvm6xcP9IgyYcX8eSiCUi7OeBx2+Ua457YqEA=","requestId":"846b1339-66ca-4e0e-83f1-1f5aa25c1049","sign":"REDACTED"result":[{"result":[{"bizId":"ebbda3ylahjj5zbo","bizType":6,"displayOrder":2,"homeDisplayOrder":0,"roomId":"182666285"},{"bizId":"eb91ea9pwfqcb2b9","bizType":6,"displayOrder":3,"homeDisplayOrder":1,
+
+=== 2026-12-11T01:28:44.939Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"I0ky5/gMZPgm9slqUt3wzRtbfmiORpWuit3YcHMvIbvRzuDGVvRSx5e1Ny5+","requestId":"b6749cfd-64d2-452c-906c-6fd7526f1bd8","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:28:44.955Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":32987xxxx}
+<< {"result":{},"t":1796952523764,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:28:47.669Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":32987xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh","oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance
+
+### PROBE GCM-node.batch 2026-12-11T01:29:21.957Z {"label":"GCM-node.batch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:29:22.350Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business] PROBE=GCM-node.batch
+>> {"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}],"t":1796952561146,"success":true,"status":"ok"}
+### RESULT GCM-node.batch success=true code=null msg=null result=[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}]
+
+### PROBE GCM-noc2 2026-12-11T01:29:22.353Z {"label":"GCM-noc2","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:29:22.686Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GCM-noc2
+>> {"gid":"32987xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"result":{"fabricId":40241093,"noc":"MIIB/DCCAaGgAwIBAgIJAX93HKZrP7YVMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjkyMVoXDTI2MTIxMTAzMjkyMVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSQAwRgIhAMYaBDoILVhec3qBev8mXCj1J1n+56Gi9QJSxajS8aVsAiEAvvvKqJjEdA1UfAsn31CsyxzmMZchEP/8+SJAsXj7SDE=","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952561473,"success":true,"status":"ok"}
+### RESULT GCM-noc2 success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB/DCCAaGgAwIBAgIJAX93HKZrP7YVMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjkyMVoXDTI2MTIxMTAzMjkyMVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSQAwRgIhAMYaBDoILVhec3qBev8mXCj1J1n+56Gi9QJSxajS8aVsAiEAvvvKqJjEdA1UfAsn31CsyxzmMZchEP/8+SJAsXj7SDE=","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE GCM-noc1-needcat-ownernode 2026-12-11T01:29:22.688Z {"label":"GCM-noc1-needcat-ownernode","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":211976402, \"needCat\":true}"}}
+
+=== 2026-12-11T01:29:22.968Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GCM-noc1-needcat-ownernode
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\":211976402, \"needCat\":true}","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1}
+<< {"t":1796952561751,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GCM-noc1-needcat-ownernode success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GCM-passcode-l1 2026-12-11T01:29:22.969Z {"label":"GCM-passcode-l1","api":"smartlife.m.matter.derivation.passcode.get","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","forceRefresh":false}}
+
+=== 2026-12-11T01:29:23.284Z smartlife.m.matter.derivation.passcode.get v1.0 gid=0 [Business] PROBE=GCM-passcode-l1
+>> {"devId":"ebbda3ylahjj5zbo","forceRefresh":false}
+<< {"t":1796952562037,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GCM-passcode-l1 success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GCM-aclsync-l1 2026-12-11T01:29:23.288Z {"label":"GCM-aclsync-l1","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:29:23.587Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=GCM-aclsync-l1
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402,94245652]}],"t":1796952562368,"success":true,"status":"ok"}
+### RESULT GCM-aclsync-l1 success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402,94245652]}]
+
+### PROBE GCM-sharednoc-l1 2026-12-11T01:29:23.590Z {"label":"GCM-sharednoc-l1","api":"smartlife.m.matter.noc.issue","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}}
+
+=== 2026-12-11T01:29:23.898Z smartlife.m.matter.noc.issue v1.0 gid=0 [Business] PROBE=GCM-sharednoc-l1
+>> {"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}
+<< {"result":{"fabricId":40241093,"icac":"MIIBnTCCAUSgAwIBAgIJAdx2TfUkdClrMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjkyMloXDTQ2MTIwNjAxMjkyMlowIjEgMB4GCisGAQQBgqJ8AQMMEDU0MzE2OTBFRUU3RjA0MDAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASRTiKyyJrckWOpdjORy9OqvRKLrTefD6lJA6hJk8TbOnhvmPJ5msYbF5N+0f78jIHsT6MDaRNqFUXjQiMPkEjHo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQU3hPDdF8L4OzzafXLh/n17B8RViwwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDRwAwRAIgOoTN8bYXnCxnswuZK//vVBzuSpgdvqPuvR6NKO5cK60CICAsoNZ1EOTzl/PMaiWtAz4PHX0pORyltwX6CI923b/q","noc":"MIIB/DCCAaGgAwIBAgIJASQlZ0s477amMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEDDBA1NDMxNjkwRUVFN0YwNDAwMB4XDTI2MTIxMTAxMjkyMloXDTQ2MTIwNjAxMjkyMlowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAU3hPDdF8L4OzzafXLh/n17B8RViwwCgYIKoZIzj0EAwIDSQAwRgIhAIVmgIsrNAtGjfUMK7eWFm6pRonPQ7jW+zqh9t6LGRhsAiEAxHOQPyKLWY71q1pOhefW+IY0P4528Ep089AMRPAJbe0=","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796952562676,"success":true,"status":"ok"}
+### RESULT GCM-sharednoc-l1 success=true code=null msg=null result={"fabricId":40241093,"icac":"MIIBnTCCAUSgAwIBAgIJAdx2TfUkdClrMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMjkyMloXDTQ2MTIwNjAxMjkyMlowIjEgMB4GCisGAQQBgqJ8AQMMEDU0MzE2OTBFRUU3RjA0MDAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASRTiKyyJrckWOpdjORy9OqvRKLrTefD6lJA6hJk8TbOnhvmPJ5msYbF5N+0f78jIHsT6MDaRNqFUXjQiMPkEjHo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQU3hPDdF8L4OzzafXLh/n17B8RViwwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDRwAwRAIgOoTN8bYXnCxnswuZK//vVBzuSpgdvqPuvR6NKO5cK60CICAsoNZ1EOTzl/PMaiWtAz4PHX0pORyltwX6CI923b/q","noc":"MIIB/DCCAaGgAwIBAgIJASQlZ0s477amMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEDDBA1NDMxNjkwRUVFN0YwNDAwMB4XDTI2MTIxMTAxMjkyMloXDTQ2MTIwNjAxMjkyMlowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAU3hPDdF8L4OzzafXLh/n17B8RViwwCgYIKoZIzj0EAwIDSQAwRgIhAIVmgIsrNAtGjfUMK7eWFm6pRonPQ7jW+zqh9t6LGRhsAiEAxHOQPyKLWY71q1pOhefW+IY0P4528Ep089AMRPAJbe0=","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE GCM-aclsynclist 2026-12-11T01:29:23.900Z {"label":"GCM-aclsynclist","api":"smartlife.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:29:24.299Z smartlife.m.matter.device.acl.sync.list v1.0 gid=0 [Business] PROBE=GCM-aclsynclist
+>> {"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}],"t":1796952562948,"success":true,"status":"ok"}
+### RESULT GCM-aclsynclist success=true code=null msg=null result=[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}]
+
+### PROBE GCM-node.batch-after-report 2026-12-11T01:30:18.381Z {"label":"GCM-node.batch-after-report","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:30:18.686Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business] PROBE=GCM-node.batch-after-report
+>> {"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}],"t":1796952617503,"success":true,"status":"ok"}
+### RESULT GCM-node.batch-after-report success=true code=null msg=null result=[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}]
+
+=== 2026-12-11T01:30:52.546Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796952651352,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:52.724Z smartlife.m.location.extend.list v1.0 gid=0 [Business]
+>> 
+<< {"result":{"28856xxxx":{"defaultHome":"0"}},"t":1796952651476,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:52.798Z smartlife.m.security.home.check v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarmState":0,"mode":0,"securityHome":false},"t":1796952651620,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:52.923Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796952651752,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:53.252Z smartlife.m.device.allow.maxNum v1.0 gid=28856xxxx [Business]
+>> 
+<< {"result":{"allowMaxNum":1000},"t":1796952651964,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:53.352Z m.scene.rule.delay.time v1.0 gid=0 [Business]
+>> {"endTime":"1799544652912","gid":"28856xxxx","limit":2,"startTime":"1796952652912","timeZoneId":"America/Chicago"}
+<< {"result":{"hasNext":false,"list":[],"pageIndex":1,"pageSize":2},"t":1796952652151,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:53.381Z m.ug.ad.position.strategy v2.0 gid=0 [Business]
+>> {"agreeMarket":false,"appVersion":"7.13.3","attStatus":false,"countryCode":"1","gid":28856xxxx,"os":"android","pid":"","posCode":"pos_my","sdkVersion":"7.13.0","timeZoneId":"America/Chicago","umpStatu
+<< {"result":{"adStrategyVO":{"adFormat":"BANNER","adUnitId":"ca-app-pub-2346062658371393/7038741163","adUnitName":"TuyaSmartAndroidUserCenterBanner02_BAN","appId":"168","fatigue":24,"needInspect":false,
+
+=== 2026-12-11T01:30:53.385Z m.ug.ad.position.strategy v2.0 gid=0 [Business]
+>> {"agreeMarket":false,"appVersion":"7.13.3","attStatus":false,"countryCode":"1","gid":28856xxxx,"os":"android","pid":"","posCode":"pos_index","sdkVersion":"7.13.0","timeZoneId":"America/Chicago","umpSt
+<< {"result":{"adStrategyVO":{"adFormat":"BANNER","adUnitId":"ca-app-pub-2346062658371393/5868063406","adUnitName":"TuyaSmartAndroidHomeBanner03_BAN","appId":"168","fatigue":24,"needInspect":false,"os":"
+
+=== 2026-12-11T01:30:53.442Z m.life.app.ai.assistant.enable v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952652237,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:53.492Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.group.room.map.get","et":"3","params":"d4kY+9wRiE+GBFIHQ7sIiKPdEHuDOgKmMDONFPf31+DP6lAp5Sng7gyYUqDm","requestId":"3bfa431c-9bd2-4a07-a5f3-992ccaa946e2","sign":"REDACTED"result":[{"result":{"roomGroupMap":{},"rooms":[{"background":"","displayOrder":1,"id":161174737,"name":"Bedroom"},{"background":"","displayOrder":2,"id":161181561,"name":"Siebel Lab"}]},"a":"m.life.
+
+=== 2026-12-11T01:30:53.507Z smartlife.m.security.home.check v1.0 gid=28856xxxx [Business]
+>> 
+<< {"result":{"alarmState":0,"mode":0,"securityHome":false},"t":1796952652334,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:53.572Z m.life.app.ai.bubble.recommend v1.0 gid=0 [Business]
+>> {"currentTime":1796952653016,"extParam":"{\"loadRecommendDesc\":false}","gid":28856xxxx,"version":"11"}
+<< {"result":{"activitySkin":{"darkLandscapeBackgroundUrl":"https://usimagesd1448c85ulz2o4.cdn5th.com/ai/activity/christmas_2026/skin/v1/chat_landscape_dark.png","darkPortraitBackgroundUrl":"https://usim
+
+=== 2026-12-11T01:30:53.890Z m.ipc.protect.card.data.get v1.0 gid=0 [Business]
+>> {"homeId":28856xxxx,"timeZone":"America/Chicago"}
+<< {"result":{"defaultDesc":"24/7 smart security diagnosis, detects risks accurately"},"t":1796952652709,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:53.916Z m.life.app.agent.shortcut.config.list v13.0 gid=0 [Business]
+>> {"gid":28856xxxx}
+<< {"result":[{"applicationKey":"agent_ai_equipment_management","applicationType":0,"bubbleActionType":0,"bubbleAgentKey":"agent_ai_equipment_management","bubbleAgentName":"Smart Control","bubbleDesc":"S
+
+=== 2026-12-11T01:30:54.347Z m.life.app.smart.smart.get.card.info v9.0 gid=0 [Business]
+>> {"cardType":"new_smart","homeId":28856xxxx,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\
+<< {"result":{"contentUrl":"https://buy.tuyaus.com/order","messageQueryStatus":"OK","miniProgramWidgets":[{"categoryList":[],"categoryManagement":false,"miniProgramSortNum":1,"miniProgramWidgetName":"Rec
+
+=== 2026-12-11T01:30:54.388Z m.scene.rule.simple.query v1.0 gid=28856xxxx [Business]
+>> {"params":{"filterNewGeofence":false,"filterStruct":false,"gid":"28856xxxx"}}
+<< {"result":[],"t":1796952653192,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:54.895Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796952653673,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:54.997Z m.thing.ble.mesh.create v2.0 gid=0 [Business]
+>> {"gid":28856xxxx}
+<< {"result":{"appKey":"8743728CE1F969806B6626C66582474B","code":"meeb3bbc364ec4a7f2b1jh","id":"meeb3bbc364ec4a7f2b1jh","localKey":"2164c6a9a399274e","meshId":"meeb3bbc364ec4a7f2b1jh","meshKey":"8743728C
+
+=== 2026-12-11T01:30:55.180Z m.life.app.home.page.card.list v2.9 gid=28856xxxx [Business]
+>> {"cardTypes":"diyHome","cloudApiVersion":55,"gid":28856xxxx,"isGray":true,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\"1.0.15\",\"AIStreamKit\":\"2.3.2\",\"MapKit\":\"7.12.7\",\"HealthKit\":\"7.11.0\",\"HomeKit\":\"3.27.3\",\"DeviceKit\":\"7.12.12\",\"SweeperKit\":\"2.0.0\",\"MiniKit\":\"3.37.0\",\"WearKit\":\"3.5.9\",\"ThirdAuthKit\":\"1.0.15\",\"MediaPlayerKit\":\"1.0.36\",\"AIKit\":\"2.2.1\",\"PlayNetKit\":\"7.13.21\",\"LightKit\":\"1.0.19\",\"MediaKit\":\"3.7.4\",\"ThirdPartyDeviceKit\":\"1.0.0-rc.4\",\"BasicLibrary\":\"2.33.7\",\"containerVersion\":\"3.57.20\"}","weatherInfo":"{\"gid\":28856xxxx,\"lat\":\"0.0\",\"lon\":\"0.0\"}"}
+<< {"result":{"isAutoInit":false,"isShowGuide":false,"list":[],"wholeHomeFollowOwner":1},"t":1796952653953,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:55.360Z smartlife.m.linkage.fence.query v2.0 gid=0 [Business]
+>> 
+<< {"result":[],"t":1796952654083,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:55.510Z m.life.home.recommend.data.query v1.0 gid=28856xxxx [Business]
+>> {"cardTypes":"diyHome","cloudApiVersion":55,"extend":"","gid":28856xxxx,"isGray":true,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\"1.0.15\",\"AIStreamKit\":\"2.3.2\",\"MapKit\":\"7.12.7\",\"HealthKit\":\"7.11.0\",\"HomeKit\":\"3.27.3\",\"DeviceKit\":\"7.12.12\",\"SweeperKit\":\"2.0.0\",\"MiniKit\":\"3.37.0\",\"WearKit\":\"3.5.9\",\"ThirdAuthKit\":\"1.0.15\",\"MediaPlayerKit\":\"1.0.36\",\"AIKit\":\"2.2.1\",\"PlayNetKit\":\"7.13.21\",\"LightKit\":\"1.0.19\",\"MediaKit\":\"3.7.4\",\"ThirdPartyDeviceKit\":\"1.0.0-rc.4\",\"BasicLibrary\":\"2.33.7\",\"containerVersion\":\"3.57.20\"}","weatherInfo":"{\"gid\":28856xxxx,\"lat\":\"0.0\",\"lon\":\"0.0\"}"}
+<< {"result":{"commodityData":[{"cardContentId":"CMfop4htzt8tgf","cardInfo":{"desc":"App control makes any appliance smart","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfop4htzt8tgf&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"8.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfop4htzt8tgf&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"10.99","subTitle":"GHome Smart Plug, WiFi Smart Plugs Work with Alexa and Google Home, Smart Outlet Timer with APP Remote Control, 2.4GHz Wi-Fi Only, No Hub Required, ETL FCC Listed, White","tags":[{"color":"#FFA500","name":"Easy Upgrade"}]}},"cardName":"GHome Smart Plug, WiFi Smart Plugs Work with Alexa and Google Home, Smart Outlet Timer with APP Remote Control, 2.4GHz Wi-Fi Only, No Hub Required, ETL FCC Listed, White","icon":"https://images.tuyaus.com/ecommerce/1796886802c03fca56167.jpg"},{"cardContentId":"CMg5k0ggkwcqag","cardInfo":{"desc":"16M colors. Change vibes with one tap","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg5k0ggkwcqag&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"11.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg5k0ggkwcqag&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"17.99","subTitle":"【Early Bird Exclusive】Smart LED Bulb 8W A19 E26 Dimmable, Works with Alexa & Google Home, 2700K Tunable White WiFi Bulb, App Remote Control, No Hub Required, 2.4GHz WiFi Only","tags":[{"color":"#FFA500","name":"Set the Mood"}]}},"cardName":"【Early Bird Exclusive】Smart LED Bulb 8W A19 E26 Dimmable, Works with Alexa & Google Home, 2700K Tunable White WiFi Bulb, App Remote Control, No Hub Required, 2.4GHz WiFi Only","icon":"https://images.tuyaus.com/ecommerce/17968700261dace93094f.jpg"},{"cardContentId":"CMfvfuc5w925ag","cardInfo":{"desc":"Auto-records motion to keep family safe","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfvfuc5w925ag&mallCode=Mf6jza2pxdhso&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"14.90","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfvfuc5w925ag&mallCode=Mf6jza2pxdhso&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"87.9","subTitle":"Mini WiFi Security Camera Plus - Wireless Cameras Mini with Advanced Night Vision, Real-Time Motion Detection, Long-Lasting Rechargeable Battery, Easy Mounting and App Control - Wireless, Compact, and Discreet Surveillance Solution","tags":[{"color":"#FFA500","name":"24/7 Security"}]}},"cardName":"Mini WiFi Security Camera Plus - Wireless Cameras Mini with Advanced Night Vision, Real-Time Motion Detection, Long-Lasting Rechargeable Battery, Easy Mounting and App Control - Wireless, Compact, and Discreet Surveillance Solution","icon":"https://images.tuyaus.com/ecommerce/1791958596f2f9a774f01.jpg"},{"cardContentId":"CMfopbdr4pvzua","cardInfo":{"desc":"App control makes any appliance smart","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfopbdr4pvzua&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"15.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfopbdr4pvzua&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"21.99","subTitle":"GHome Smart Switch SW6, 3 Way Light Wi-Fi Switch Compatible with Alexa and Google Home, 2.4GHz Schedule Timer, Neutral Wire Required, 3-Way Installation and No Hub Required, FCC Listed (2-Pack), White","tags":[{"color":"#FFA500","name":"Easy Upgrade"}]}},"cardName":"GHome Smart Switch SW6, 3 Way Light Wi-Fi Switch Compatible with Alexa and Google Home, 2.4GHz Schedule Timer, Neutral Wire Required, 3-Way Installation and No Hub Required, FCC Listed (2-Pack), White","icon":"https://images.tuyaus.com/ecommerce/178108392060b59e58d15.jpg"},{"cardContentId":"CMg19glwtr8p3o","cardInfo":{"desc":"16M colors. Change vibes with one tap","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg19glwtr8p3o&mallCode=Mg0o4zf73fdai&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"46.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg19glwtr8p3o&mallCode=Mg0o4zf73fdai&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"85.99","subTitle":"Permanent Outdoor Lights, 150ft with 90 LEDs Smart RGB, 68+ Scene Modes IP66 Waterproof, Alexa/Google Assistant Compatible Holiday Lighting for Christmas Halloween Patio Decor","tags":[{"color":"#FFA500","name":"Set the Mood"}]}},"cardName":"Permanent Outdoor Lights, 150ft with 90 LEDs Smart RGB, 68+ Scene Modes IP66 Waterproof, Alexa/Google Assistant Compatible Holiday Lighting for Christmas Halloween Patio Decor","icon":"https://images.tuyaus.com/ecommerce/17969003163217e10dab0.png"},{"cardContentId":"CMg59b404rycs3","cardInfo":{"desc":"Auto-records motion to keep family safe","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg59b404rycs3&mallCode=Mg4tqi38br2gx&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"75.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg59b404rycs3&mallCode=Mg4tqi38br2gx&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"99.99","subTitle":"2-Pack 2K 3MP Window Security Camera for House","tags":[{"color":"#FFA500","name":"24/7 Security"}]}},"cardName":"2-Pack 2K 3MP Window Security Camera for House","icon":"https://images.tuyaus.com/ecommerce/179551559591572e49d44.jpg"},{"cardContentId":"CMfnw7mulg4da0","cardInfo":{"desc":"Fast fingerprint unlock. No keys needed","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfnw7mulg4da0&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"37.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfnw7mulg4da0&mallCode=Mdf0yjuv8g4ra&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"99.99","subTitle":"GHome Smart Deadbolt Lock, Fingerprint Code Keyless Entry Door Lock for Front Door, Auto Lock, App Control, Digital Keypad deadbolt, Smart Door Lock for Home Airbnb Apartment Hotel Garage, Black","tags":[{"color":"#FFA500","name":"Secure Entry"}]}},"cardName":"GHome Smart Deadbolt Lock, Fingerprint Code Keyless Entry Door Lock for Front Door, Auto Lock, App Control, Digital Keypad deadbolt, Smart Door Lock for Home Airbnb Apartment Hotel Garage, Black","icon":"https://images.tuyaus.com/ecommerce/1796889156b5f54e1ae10.jpg"},{"cardContentId":"CMf9xhzq1nq0kc","cardInfo":{"desc":"16M colors. Change vibes with one tap","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMf9xhzq1nq0kc&mallCode=Mf9jahgy7vp6a&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"59.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMf9xhzq1nq0kc&mallCode=Mf9jahgy7vp6a&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"99.99","subTitle":"Lumary RGBAICW Smart Wall Sconces ","tags":[{"color":"#FFA500","name":"Set the Mood"}]}},"cardName":"Lumary RGBAICW Smart Wall Sconces ","icon":"https://images.tuyaus.com/ecommerce/1796899315cd719baa57c.jpg"},{"cardContentId":"CMg44slmo9d4aq","cardInfo":{"desc":"Auto-records motion to keep family safe","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg44slmo9d4aq&mallCode=Mf1sghs763up3&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"31.99","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMg44slmo9d4aq&mallCode=Mf1sghs763up3&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"79.99","subTitle":"Window Cameras for Home Security (2.4Ghz-2pcs)","tags":[{"color":"#FFA500","name":"24/7 Security"}]}},"cardName":"Window Cameras for Home Security (2.4Ghz-2pcs)","icon":"https://images.tuyaus.com/ecommerce/179453670018069c616bb.jpg"},{"cardContentId":"CMfz2wn0ftbsyn","cardInfo":{"desc":"Schedule remote feeds. Travel stress-free","mallInfo":{"buyLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfz2wn0ftbsyn&mallCode=Mfx7y9y8n9vts&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","currency":"USD","currencySymbol":"$","cutPrice":"29.90","detailLink":"tuyaSmart://miniApp?uniqueCode=entryk9kxmihorjwpn&miniPagePath=pages/details/index&commodityCode=CMfz2wn0ftbsyn&mallCode=Mfx7y9y8n9vts&siteCode=US&userSiteCode=US&biz_source=home_discover&t_ref=bp","orinPrice":"59.9","subTitle":"3MP 2K Aquarium & Terrarium Pet Camera","tags":[{"color":"#FFA500","name":"Happy Pets"}]}},"cardName":"3MP 2K Aquarium & Terrarium Pet Camera","icon":"https://images.tuyaus.com/ecommerce/179013037878e6322ed80.jpg"}],"serviceData":[{"cardContentId":"ty52wofypxc1eucchv","cardInfo":{"desc":"Get to know your pet inside out","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://ty52wofypxc1eucchv"},"cardName":"Pet Center","cardState":1,"cardStyle":3,"cardType":5,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/ay1547449191509ue1kA/1782358078ce7ce244c8c.png","padSortNum":60,"sortNum":60},{"cardContentId":"tyek15rururnnbmhqq","cardInfo":{"desc":"A smart door lock to manage rental properties","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://tyek15rururnnbmhqq"},"cardName":"RentEase","cardState":1,"cardStyle":3,"cardType":5,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/ay1528171129443W4cjm/176672135526d03c36ab5.png","padSortNum":42,"sortNum":42},{"cardContentId":"tyawqoyej4wi3pqebb","cardInfo":{"desc":"Activate and manage featured such as cloud storage and AI for smartlocks.","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://tyawqoyej4wi3pqebb"},"cardName":"Smart Lock Service","cardState":1,"cardStyle":3,"cardType":5,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/ay1557901851281KP4Ug/17629129866a89970611d.png","padSortNum":32,"sortNum":32},{"cardContentId":"tyam4cmqd9eaztkjwi","cardInfo":{"code":"ty_health_space","desc":"Sense the environment and devices，automatically adjust your home environment","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://tyam4cmqd9eaztkjwi","miniprogramDetail":{"air":[{"devId":"outdoor-weather_28856xxxx","dpId":3,"fieldName":"temp","icon":"https://images.tuyaus.com/smart_res/location_dashboard/dp_temp.png","id":1391731079,"name":"Outdoor temperature","ownerId":"28856xxxx","roomName":"","show":true,"type":2,"unit":"°F","value":"--"},{"devId":"outdoor-weather_28856xxxx","dpId":2,"fieldName":"pm25","icon":"https://images.tuyaus.com/smart_res/location_dashboard/dp_pm25.png","id":1391731080,"name":"Outdoor PM2.5","ownerId":"28856xxxx","roomName":"","show":false,"type":2,"unit":"","value":"--"},{"devId":"outdoor-weather_28856xxxx","dpId":4,"fieldName":"humidity","icon":"https://images.tuyaus.com/smart_res/location_dashboard/dp_humidity.png","id":1391731082,"name":"Outdoor humidity","ownerId":"28856xxxx","roomName":"","show":false,"type":2,"unit":"%","value":"--"},{"devId":"outdoor-weather_28856xxxx","dpId":7,"fieldName":"pressure","icon":"https://images.tuyaus.com/smart_res/location_dashboard/dp_pressure.png","id":1391731083,"name":"Outdoor air pressure","ownerId":"28856xxxx","roomName":"","show":true,"type":2,"unit":"hPa","value":"--"},{"devId":"outdoor-weather_28856xxxx","dpId":13,"fieldName":"windspeed","icon":"https://images.tuyaus.com/smart_res/location_dashboard/dp_windspeed.png","id":1391731084,"name":"Outdoor wind speed","ownerId":"28856xxxx","roomName":"","show":true,"type":2,"unit":"m/s","value":"--"}],"weather":{"city":"REDACTED","cityId":"1002105731480027189","condition":"Sunny","iconUrl":"https://images.tuyaus.com/smart/weather/icon3/CLEAR@3x.png","inIconUrl":"https://images.tuyaus.com/smart/weather/icon3/CLEAR@3x_in.png","mark":"Clear","temp":"11.6"}}},"cardName":"AI Comfort Space","cardState":1,"cardStyle":3,"cardType":5,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/ay1545286700533Vcv0l/1763102963fc960e69823.png","padSortNum":15,"sortNum":15},{"cardContentId":"ai_translate","cardInfo":{"aiHeadsetInfo":{"homeUrl":"thingSmart://miniApp?uniqueCode=entrypc2owrbdozkad&miniPagePath=pages/home/index&utm_source=app&utm_medium=app_home_translate","quickWidgets":[{"id":"translation_simultaneous_interpretation","linkUrl":"thingSmart://miniApp?uniqueCode=entrypc2owrbdozkad&miniPagePath=pages/simultaneous/index&fromType=app&utm_source=app&utm_medium=app_home_translate_si"},{"id":"translation_face_to_face","linkUrl":"thingSmart://miniApp?uniqueCode=entrypc2owrbdozkad&miniPagePath=pages/FaceToFace/index&fromType=app&utm_source=app&utm_medium=app_home_translate_f2f"}]},"desc":"AI-Powered, Accurate & Natural.","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://ty0u9m1s5ea1k71m2h"},"cardName":"AI Translate","cardState":1,"cardStyle":3,"cardType":18,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/bay1616676200713pktg/1762867701110147e952f.png","padSortNum":9,"sortNum":9},{"cardContentId":"ai_bt_headset","cardInfo":{"aiHeadsetInfo":{"haveDeviceLinkUrl":"thingSmart://miniApp?uniqueCode=entryvcwhwqrmqa1wn&miniPagePath=pages/home/index&utm_source=app&utm_medium=app_home_card","noDeviceLinkUrl":"tuyaSmart://miniApp?url=godzilla%3A%2F%2Ftyshxmcu06n4dy4f4q","quickWidgets":[{"id":"live_recording","linkUrl":"thingSmart://miniApp?uniqueCode=entryvcwhwqrmqa1wn&miniPagePath=pages/recordingMode/index&modeKey=liveRecording&fromType=app&utm_source=app&utm_medium=app_home_card_record"},{"id":"realtime_recording","linkUrl":"thingSmart://miniApp?uniqueCode=entryvcwhwqrmqa1wn&miniPagePath=pages/recordingMode/index&modeKey=realTimeRecording&fromType=app&utm_source=app&utm_medium=app_home_card_realtime"},{"id":"simultaneous_interpretation","linkUrl":"thingSmart://miniApp?uniqueCode=entryvcwhwqrmqa1wn&miniPagePath=pages/recordingMode/index&modeKey=simultaneousInterpretation&fromType=app&utm_source=app&utm_medium=app_home_card_translate"}]},"desc":"Record, Transcribe, Summarize","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://tyshxmcu06n4dy4f4q"},"cardName":"AI Notes","cardState":1,"cardStyle":3,"cardType":14,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/bay1745235318198B9F4/1747644797738e5a85148.png","padSortNum":8,"sortNum":8},{"cardContentId":"ai_calorie","cardInfo":{"desc":"Snap to ID food cals","entranceType":0,"link":"tuyaSmart://miniApp?url=godzilla://tynxdl2md2rjswjg4c"},"cardName":"AI Calories","cardState":1,"cardStyle":3,"cardType":17,"icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogram/basicinfo/bay1677047463609Naot/1762913376b87413a306d.png","padSortNum":7,"sortNum":7}],"templateConfig":[{"slotSize":3,"slotType":2,"sort":0},{"slotSize":3,"slotType":2,"sort":1}],"templateRefreshInterval":60},"t":1796952654277,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:56.341Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"MDS18qM2+Pum/Jh9HxXfk8NZ/aluiPhXB2ZBIXNqT7uzzc8S6vHVKyjexe4H","requestId":"6fe3817b-684b-4632-991b-25d9534340e4","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:30:56.361Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"ynmCpikKCyVsrXYlNjIS7V+KNJRxzKANoj3GryTFLFoCn3Ri/IEjo6TrfkKhkYk=","requestId":"a2040384-5a4c-406b-b25a-c92951fb0941","sign":"REDACTED"result":[{"result":[{"bizId":"ebf948vgr0gz3nvg","bizType":6,"displayOrder":-1,"homeDisplayOrder":0,"roomId":"-1"}],"a":"m.life.my.group.device.sort.list","t":1796952655044,"success":true,"v":"2.1","
+
+=== 2026-12-11T01:30:56.599Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb756226608c4b85e3xj"}
+<< {"result":{},"t":1796952655270,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:56.605Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":28856xxxx}
+<< {"result":{},"t":1796952655300,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:56.646Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796952655296,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:57.715Z smartlife.m.smartenergy.common.isOpen v1.0 gid=0 [Business]
+>> {"ownerId":28856xxxx}
+<< {"result":{"flag":false,"pid":"l60qh1qmafioc962"},"t":1796952656065,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:57.759Z m.life.app.smart.smart.get.card.info v8.0 gid=0 [Business]
+>> {"cardTypes":"home,smart","homeId":28856xxxx,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\"
+<< {"result":{"home":{"contentUrl":"https://buy.tuyaus.com/order","miniprograms":[{"area":"home","desc":"Sense the environment and devices，automatically adjust your home environment","entranceMark":"tyam
+
+=== 2026-12-11T01:30:57.770Z smartlife.m.device.latest.product.warn.info v1.0 gid=28856xxxx [Business]
+>> 
+<< {"result":[],"t":1796952656454,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:57.864Z m.iot.independent.application.get v1.1 gid=0 [Business]
+>> {"codes":["tycryc71qaug8at6yt","tybuolvpknlsdrlu53","tyko2ipbcpehi0hwtv"]}
+<< {"result":[],"t":1796952656643,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.077Z m.light.rule.query v1.5 gid=28856xxxx [Business]
+>> {"ownerId":28856xxxx,"sceneTypes":"1,2,3,4,5,6,7"}
+<< {"result":[],"t":1796952656874,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.109Z m.life.app.home.device.hide.list v1.0 gid=0 [Business]
+>> {"homeId":"28856xxxx"}
+<< {"result":[],"t":1796952656886,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.119Z m.light.detail.rule.query v1.1 gid=28856xxxx [Business]
+>> {"ownerId":28856xxxx,"sceneTypes":"1,2,3,4,5,6,7"}
+<< {"result":[],"t":1796952656873,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.121Z smartlife.m.light.app.vas.info.get v1.0 gid=0 [Business]
+>> {"code":"LIGHTING_SCENE"}
+<< {"result":{"code":"LIGHTING_SCENE","value":{"expired":false,"mode":1}},"t":1796952656892,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.236Z m.light.family.dg.group.id.list v1.0 gid=0 [Business]
+>> {"ownerId":28856xxxx}
+<< {"result":[],"t":1796952657002,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.246Z smartlife.m.light.product.ext.info.batch.get v1.0 gid=0 [Business]
+>> {"productIds":["oxfcbdwaji8tpbeh"]}
+<< {"result":[{"lightStandard":false,"productId":"oxfcbdwaji8tpbeh","productType":1,"supportJoinGroupProductIds":["oxfcbdwaji8tpbeh"]}],"t":1796952657005,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:58.351Z smartlife.m.device.ref.info.list v5.2 gid=0 [Business]
+>> {"productIds":"[\"l60qh1qmafioc962\"]","zigbeeGroup":true}
+<< {"result":[{"attribute":4,"bizAttribute":0,"capability":1,"category":"dlq","categoryCode":"wf_dlq","i18nTime":1786503461618,"id":"l60qh1qmafioc962","meshCategory":"","panelConfig":{"bic":[{"code":"tim
+
+=== 2026-12-11T01:30:58.753Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952657550,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:59.134Z m.thing.matter.dp.convert.config.batch.get v1.0 gid=0 [Business]
+>> {"productInfos":"[{\"engineVersion\":\"0.0.9\",\"productId\":\"oxfcbdwaji8tpbeh\",\"version\":\"1.0.2\"}]"}
+<< {"result":[{"latestVersion":"1.0.2","name":"oxfcbdwaji8tpbeh_e1mpoqm4_1.0.2.json","needUpgrade":false,"productId":"oxfcbdwaji8tpbeh","size":441,"type":2,"url":"https://images.tuyaus.com/smart/product/matter/db295b9be1d552b8cbd8653f11f50544"}],"t":1796952657699,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:59.247Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business]
+>> {"devIds":["ebf948vgr0gz3nvg"]}
+<< {"result":[{"control":true,"devId":"ebf948vgr0gz3nvg","fabricId":31569075,"nodeId":4294967320}],"t":1796952658054,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:59.550Z smartlife.m.smartenergy.common.isOpen v1.0 gid=0 [Business]
+>> {"ownerId":28856xxxx}
+<< {"result":{"flag":false,"pid":"l60qh1qmafioc962"},"t":1796952658336,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:59.648Z smartlife.m.matter.device.acl.sync.list v1.0 gid=0 [Business]
+>> {"deviceIds":["ebf948vgr0gz3nvg"]}
+<< {"result":[{"deviceId":"ebf948vgr0gz3nvg","overLimit":false,"syncStatus":1}],"t":1796952658475,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:30:59.788Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":28856xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance
+
+=== 2026-12-11T01:31:00.208Z smartlife.m.device.ref.info.list v5.2 gid=0 [Business]
+>> {"productIds":"[\"l60qh1qmafioc962\"]","zigbeeGroup":true}
+<< {"result":[{"attribute":4,"bizAttribute":0,"capability":1,"category":"dlq","categoryCode":"wf_dlq","i18nTime":1786503461618,"id":"l60qh1qmafioc962","meshCategory":"","panelConfig":{"bic":[{"code":"tim
+
+=== 2026-12-11T01:31:00.215Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952658926,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:31:01.776Z m.life.user.third.property.setting v2.0 gid=0 [Business]
+>> {"propList":"[{\"thirdCode\":\"appsflyer\",\"thirdUniqueId\":\"1785624488125-1961920584280885880\",\"mediaSource\":\"Organic\"}]"}
+<< {"result":true,"t":1796952660562,"success":true,"status":"ok"}
+
+### PROBE GRM-node.batch 2026-12-11T01:31:04.432Z {"label":"GRM-node.batch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:31:04.738Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business] PROBE=GRM-node.batch
+>> {"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"t":1796952663563,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GRM-node.batch success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GRM-noc2 2026-12-11T01:31:04.741Z {"label":"GRM-noc2","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:31:05.062Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GRM-noc2
+>> {"gid":"32987xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"t":1796952663831,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GRM-noc2 success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GRM-noc1 2026-12-11T01:31:05.064Z {"label":"GRM-noc1","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":211976402, \"needCat\":true}"}}
+
+=== 2026-12-11T01:31:05.385Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GRM-noc1
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\":211976402, \"needCat\":true}","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1}
+<< {"t":1796952664192,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GRM-noc1 success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GRM-passcode-l1 2026-12-11T01:31:05.388Z {"label":"GRM-passcode-l1","api":"smartlife.m.matter.derivation.passcode.get","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","forceRefresh":false}}
+
+=== 2026-12-11T01:31:05.660Z smartlife.m.matter.derivation.passcode.get v1.0 gid=0 [Business] PROBE=GRM-passcode-l1
+>> {"devId":"ebbda3ylahjj5zbo","forceRefresh":false}
+<< {"t":1796952664520,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GRM-passcode-l1 success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GRM-aclsync-l1 2026-12-11T01:31:05.662Z {"label":"GRM-aclsync-l1","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:31:05.884Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=GRM-aclsync-l1
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"t":1796952664699,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GRM-aclsync-l1 success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GRM-sharednoc-l1 2026-12-11T01:31:05.885Z {"label":"GRM-sharednoc-l1","api":"smartlife.m.matter.noc.issue","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}}
+
+=== 2026-12-11T01:31:06.162Z smartlife.m.matter.noc.issue v1.0 gid=0 [Business] PROBE=GRM-sharednoc-l1
+>> {"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}
+<< {"t":1796952664952,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GRM-sharednoc-l1 success=false code=PERMISSION_DENIED msg=No access result=null
+
+### PROBE GRM-devauth-l1 2026-12-11T01:31:06.163Z {"label":"GRM-devauth-l1","api":"m.life.app.matter.device.auth","v":"2.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:31:06.519Z m.life.app.matter.device.auth v2.0 gid=0 [Business] PROBE=GRM-devauth-l1
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"t":1796952665195,"success":false,"errorCode":"1106","status":"error","errorMsg":"permission deny"}
+### RESULT GRM-devauth-l1 success=false code=1106 msg=permission deny result=null
+
+=== 2026-12-11T01:31:11.704Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952670334,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:31:21.887Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952680645,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:31:33.268Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952692030,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:31:43.498Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952702268,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:31:53.524Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952712303,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:32:03.955Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952722789,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:32:14.204Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952732936,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:32:24.333Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952743132,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:32:34.746Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952753436,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:32:45.343Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952764169,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:32:55.403Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952774100,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:33:29.164Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb4f75b5bb20799b5f0m"}
+<< {"t":1796952808008,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+
+=== 2026-12-11T01:33:29.236Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796952808055,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:33:29.237Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796952808057,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:33:29.263Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb756226608c4b85e3xj"}
+<< {"result":{},"t":1796952808057,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:33:29.474Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":28856xxxx}
+<< {"result":{},"t":1796952808285,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:33:29.476Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"oljn8H84iwlWPvBGUYUhV1RiUUPwRc5Ka9gGvbNKOSek3KbbCtLsPWABXVUShko=","requestId":"e1a75b1e-4964-4f27-8808-e01b829bf111","sign":"REDACTED"result":[{"result":[{"bizId":"ebf948vgr0gz3nvg","bizType":6,"displayOrder":-1,"homeDisplayOrder":0,"roomId":"-1"}],"a":"m.life.my.group.device.sort.list","t":1796952808201,"success":true,"v":"2.1","
+
+=== 2026-12-11T01:33:29.491Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"DwCoPFA0Yri3blXbw3z7iA+OwJoztVHGsEqXgEpfjt5jjGL1egOzaaU+y5B8","requestId":"8b549971-626d-40ef-8314-63a67dca8248","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:33:32.074Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":28856xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance
+
+=== 2026-12-11T01:34:11.611Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"},{"admin":true,"background":"","dealStatus":1,"displayOrder":10,"geoName":"","gid":32987xxxx,"gmtCreate":1796938214,"gmtModified":1796946098,"groupId":32987xxxx,"groupUserId":318294433,"homeMode":0,"id":296841670,"lat":0,"lon":0,"managementStatus":true,"name":"TestHome","ownerId":"32987xxxx","role":1,"status":true,"uid":"az1796938208220Rxxxx"}],"t":1796952850438,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:11.715Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"},{"admin":true,"background":"","dealStatus":1,"displayOrder":10,"geoName":"","gid":32987xxxx,"gmtCreate":1796938214,"gmtModified":1796946098,"groupId":32987xxxx,"groupUserId":318294433,"homeMode":0,"id":296841670,"lat":0,"lon":0,"managementStatus":true,"name":"TestHome","ownerId":"32987xxxx","role":1,"status":true,"uid":"az1796938208220Rxxxx"}],"t":1796952850580,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:11.794Z smartlife.m.location.extend.list v1.0 gid=0 [Business]
+>> 
+<< {"result":{"28856xxxx":{"defaultHome":"0"},"32987xxxx":{"defaultHome":"0"}},"t":1796952850642,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:11.919Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"H8Va3FJQDL9rkqpBvsFLmI4KFmtyVRDB74YP/gZUgCuMvB7QqzPe3p4wQLAbXok=","requestId":"49a87b48-5eb2-4006-b283-2b300fbe32d8","sign":"REDACTED"result":[{"a":"m.life.my.group.device.sort.list","t":1796952850744,"success":false,"v":"2.1","errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"},{"a":"m.life.my.group.device.lis
+
+=== 2026-12-11T01:34:12.176Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":32987xxxx}
+<< {"t":1796952850813,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+
+=== 2026-12-11T01:34:12.177Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"tDvUqSmfL2z8K7E7U+12s0ijpbFCBF6wLk+yHy8SFfRT08dMakS0H0G0WWxh","requestId":"331a5bc1-83ab-46ec-a3cb-3f07f1323c7f","sign":"REDACTED"result":[{"a":"m.life.product.ext.prop.list","t":1796952850801,"success":false,"v":"1.1","errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"},{"a":"m.life.device.ext.prop.list","
+
+=== 2026-12-11T01:34:12.388Z m.life.app.smart.smart.get.card.info v9.0 gid=0 [Business]
+>> {"cardType":"new_smart","homeId":28856xxxx,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\
+<< {"result":{"contentUrl":"https://buy.tuyaus.com/order","messageQueryStatus":"OK","miniProgramWidgets":[{"categoryList":[],"categoryManagement":false,"miniProgramSortNum":1,"miniProgramWidgetName":"Rec
+
+=== 2026-12-11T01:34:12.679Z m.light.family.dg.group.id.list v1.0 gid=0 [Business]
+>> {"ownerId":28856xxxx}
+<< {"result":[],"t":1796952851398,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:14.013Z smartlife.m.group.member.process v1.0 gid=0 [Business]
+>> {"action":false,"gid":32987xxxx}
+<< {"result":true,"t":1796952852835,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:14.248Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796952853075,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:14.341Z smartlife.m.location.extend.list v1.0 gid=0 [Business]
+>> 
+<< {"result":{"28856xxxx":{"defaultHome":"0"}},"t":1796952853189,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:14.729Z m.life.app.smart.smart.get.card.info v9.0 gid=0 [Business]
+>> {"cardType":"new_smart","homeId":28856xxxx,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\
+<< {"result":{"contentUrl":"https://buy.tuyaus.com/order","messageQueryStatus":"OK","miniProgramWidgets":[{"categoryList":[],"categoryManagement":false,"miniProgramSortNum":1,"miniProgramWidgetName":"Rec
+
+=== 2026-12-11T01:34:35.319Z smartlife.m.miniprogram.entrance.config.get v1.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","entranceCodes":"[\"entryk9kxmihorjwpn\"]"}
+<< {"result":{"configMap":{"entryk9kxmihorjwpn":{"channelId":"","entranceCode":"entryk9kxmihorjwpn","miniprogramId":"tyvxn7rym1mkstvmjm","miniprogramPath":"","miniprogramVersion":"","supportPad":true}}},
+
+=== 2026-12-11T01:34:35.586Z smartlife.m.miniprogram.entrance.config.get v1.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","entranceCodes":"[\"entryk9kxmihorjwpn\"]"}
+<< {"result":{"configMap":{"entryk9kxmihorjwpn":{"channelId":"","entranceCode":"entryk9kxmihorjwpn","miniprogramId":"tyvxn7rym1mkstvmjm","miniprogramPath":"","miniprogramVersion":"","supportPad":true}}},
+
+=== 2026-12-11T01:34:35.641Z smartlife.m.miniprogram.entrance.config.get v1.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","entranceCodes":"[\"entryk9kxmihorjwpn\"]"}
+<< {"result":{"configMap":{"entryk9kxmihorjwpn":{"channelId":"","entranceCode":"entryk9kxmihorjwpn","miniprogramId":"tyvxn7rym1mkstvmjm","miniprogramPath":"","miniprogramVersion":"","supportPad":true}}},
+
+=== 2026-12-11T01:34:35.664Z m.iot.miniprogram.personalization.config v1.0 gid=0 [Business]
+>> {"miniProgramId":"tyvxn7rym1mkstvmjm","param":"{}"}
+<< {"result":{"_customConfigs":{"extFixedSafeArea":"{   \"pre\": \"36px\",   \"prod\": \"36px\" }","tc_ai_service_grey":"{     \"pre\": {         \"percent\": 100 },     \"prod\": {         \"percent\": 
+
+=== 2026-12-11T01:34:36.461Z smartlife.m.pull.config.data.for.app v1.0 gid=0 [Business]
+>> {"input":[{"appId":"","appVersion":"7.13.3","lastGmtModified":1757476044966,"lastId":"5026178&287509","lastVersion":6,"module":"tuyaclient:miniApp:basicRule","type":"android"},{"appId":"","appVersion"
+<< {"result":{"output":[],"size":0},"t":1796952874744,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:36.502Z smartlife.m.miniprogram.info.get v4.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","jssdkVersion":"2.33.7","miniprogramId":"tyvxn7rym1mkstvmjm","paramsJson":"{\"channelId\":\"\",\"dependencies\":{\"AIKit\":\"2.2.1\",\"AIStreamKit\":\"2.3.2\",\"AVideoKit\
+<< {"result":{"authControlVO":{"authApiList":["tuya.m.dp.stat.days.list","m.ecm.brand.c.favorite.commodity.like","m.ecm.mall.c.administrative-division.province.list","tuya.m.device.lqi.refresh","tuya.m.d
+
+=== 2026-12-11T01:34:37.197Z smartlife.m.miniprogram.i18n.get v2.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","langKey":"en_US","miniProgramId":"tyvxn7rym1mkstvmjm"}
+<< {"result":{"langContent":{"en_US":{"MINI_ENTRANCE_DESCRIPTION":"Explore smart devices and accessories.","MINI_PLATFORM_NAME":"Shop","add_collection":"Add Collection","address.billingAddress":"Billing 
+
+=== 2026-12-11T01:34:39.266Z smartlife.m.miniprogram.info.get v4.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","jssdkVersion":"2.33.7","miniprogramId":"typantpoxxssmgcpbg","paramsJson":"{\"channelId\":\"\",\"dependencies\":{\"AIKit\":\"2.2.1\",\"AIStreamKit\":\"2.3.2\",\"AVideoKit\
+<< {"result":{"authControlVO":{"authApiList":["tuya.m.light.rhythm.time.list","tuya.m.dp.stat.days.list","m.light.rc.dp.group.creatable.check","tuya.m.clock.category.status.update","tuya.m.menu.star.list
+
+=== 2026-12-11T01:34:39.569Z smartlife.m.miniprogram.i18n.get v2.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","langKey":"en_US","miniProgramId":"tyvxn7rym1mkstvmjm"}
+<< {"result":{"langContent":{"en_US":{"MINI_ENTRANCE_DESCRIPTION":"Explore smart devices and accessories.","MINI_PLATFORM_NAME":"Shop","add_collection":"Add Collection","address.billingAddress":"Billing 
+
+=== 2026-12-11T01:34:39.672Z smartlife.m.miniprogram.i18n.get v2.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","langKey":"en_US","miniProgramId":"typantpoxxssmgcpbg"}
+<< {"result":{"langContent":{"en_US":{"AI_smart_assitstant":"AI Assistant","MINI_ENTRANCE_DESCRIPTION":"AI Assistant Mini Program Template","MINI_PLATFORM_NAME":"AI Assistant Mini Program Template","abou
+
+=== 2026-12-11T01:34:40.509Z m.ecm.brand.c.brand.region.site v1.0 gid=0 [Business]
+>> {"input":{"countryCode":"1"}}
+<< {"result":{"reginSiteInfoList":[{"countryList":[{"countryCode":"US","countryName":"United States"}],"currentSite":true,"merchantCountryCode":"US","siteCode":"US","siteEnName":"United States","siteZnNa
+
+=== 2026-12-11T01:34:41.510Z m.ecm.brand.c.commodity.recommended.simple.list v1.0 gid=0 [Business]
+>> {"input":{"commodityCode":"CMfvfuc5w925ag","pageSize":16,"siteCode":"US"}}
+<< {"result":[{"commodityCode":"CMf7u7hqizop41","provideFrom":"recommend"},{"commodityCode":"CMfxw60bd8qmfq","provideFrom":"recommend"},{"commodityCode":"CMfux35bis6wxb","provideFrom":"recommend"},{"comm
+
+=== 2026-12-11T01:34:41.645Z m.ecm.brand.c.commodity.detail v1.0 gid=0 [Business]
+>> {"input":{"commodityCode":"CMfvfuc5w925ag","countryCode":"1","iapType":0,"mallCode":"Mf6jza2pxdhso","siteCode":"US","userSiteCode":"US"}}
+<< {"result":{"commodityModel":{"attrList":[{"attrCode":"ATf78yf787lgzn","attrName":"内存","attrValueModelList":[{"attrValue":"NO CARD","attrValueId":"7050801","source":"seller"},{"attrValue":"32G CARD","a
+
+=== 2026-12-11T01:34:42.606Z m.ecm.brand.c.browse.report v1.0 gid=0 [Business]
+>> {"input":{"browsingTime":"20261210","targetCode":"CMfvfuc5w925ag","targetType":0}}
+<< {"result":true,"t":1796952881426,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:42.744Z m.ecm.brand.c.commodity.shipping.region.list v1.0 gid=0 [Business]
+>> {"input":{"commodityCode":"CMfvfuc5w925ag","userSiteCode":"US"}}
+<< {"result":{"reginSiteInfoList":[{"currentSite":true,"siteCode":"US","siteEnName":"United States","siteZnName":"美国","taxMode":"EXCL_TAX"}]},"t":1796952881554,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:42.758Z m.ecm.mall.c.commodity.evaluate.list v1.0 gid=0 [Business]
+>> {"input":{"commodityCode":"CMfvfuc5w925ag","needSelfEvaluate":1,"needStatistic":1,"pageNo":1,"pageSize":2,"seeMyself":1,"withFeedback":1}}
+<< {"result":{"canEvaluate":1,"evaluateStatistic":{"averageRate":5,"hasMediaCount":0,"isBuyerCount":3,"totalCount":3},"hasPurchasedCurrentCommodity":false,"pageList":{"data":[{"appId":"168","buyCount":2,
+
+=== 2026-12-11T01:34:42.772Z m.ecm.brand.c.agreement.list v1.0 gid=0 [Business]
+>> {"input":{"countryCode":"US","marketSiteCode":"US"}}
+<< {"result":[{"agreementCode":"SHOPPING_POLICY","contentCode":"1c9e002feec0102a","lang":"en","link":"tuyaSmart://miniApp?uniqueCode=entryqtusohvcpyzfz&category=protocol&contentCode=1c9e002feec0102a&lang
+
+=== 2026-12-11T01:34:42.777Z m.ecm.mall.c.tc.user.address.list v1.0 gid=0 [Business]
+>> {"input":{"site":"US"}}
+<< {"result":[],"t":1796952881519,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:34:42.902Z m.ecm.brand.c.commodity.recommended.list v1.0 gid=0 [Business]
+>> {"input":{"commodityCodeList":["CMf7u7hqizop41","CMfxw60bd8qmfq","CMfux35bis6wxb","CMf6k6mklq3fq3","CMf790jzjhfqci","CMf1t0vpq3mogs","CMg2cogt3k7zo8","CMf5cmf2tgn5nj","CMfxw3lk5mycyt","CMf97qno2rrdhz"
+<< {"result":{"data":[{"commodityCode":"CMfxw60bd8qmfq","commodityName":"Hugolog 3K 5MP Indoor Pan/Tilt Security Camera with Auto‑Focus, Baby & Pet Monitor for Home Security","commodityPrice":{"currency"
+
+=== 2026-12-11T01:34:47.021Z smartlife.m.miniprogram.info.get v4.0 gid=0 [Business]
+>> {"bundleId":"com.tuya.smart","jssdkVersion":"2.33.7","miniprogramId":"tyvxn7rym1mkstvmjm","miniprogramVersion":"5.32.1","paramsJson":"{\"channelId\":\"\",\"dependencies\":{\"AIKit\":\"2.2.1\",\"AIStre
+<< {"result":{"authControlVO":{"authApiList":["tuya.m.dp.stat.days.list","m.ecm.brand.c.favorite.commodity.like","m.ecm.mall.c.administrative-division.province.list","tuya.m.device.lqi.refresh","tuya.m.d
+loaded 32601
+hooks set 32601
+
+=== 2026-12-11T01:35:15.505Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952914220,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:22.893Z m.life.project.entrance v1.0 gid=0 [Business]
+>> 
+<< {"result":{"hasProject":false,"projects":[]},"t":1796952921578,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:23.178Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796952921804,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:23.517Z m.si.project.entrance.compose.recover v1.0 gid=0 [Business]
+>> 
+<< {"result":{"available":false},"t":1796952922118,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:26.000Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952924778,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:36.431Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952935029,"success":true,"status":"ok"}
+
+### PROBE G-accept-invite 2026-12-11T01:35:43.801Z {"label":"G-accept-invite","api":"thing.m.group.member.process","v":"1.0","postRaw":"{\"gid\":32987xxxx,\"action\":true}","post":{}}
+
+=== 2026-12-11T01:35:44.428Z smartlife.m.group.member.process v1.0 gid=0 [Business] PROBE=G-accept-invite
+>> {"action":true,"gid":32987xxxx}
+<< {"t":1796952942945,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT G-accept-invite success=false code=PERMISSION_DENIED msg=No access result=null
+
+=== 2026-12-11T01:35:46.207Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952944983,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:56.202Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952955034,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:58.769Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796952957600,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:58.968Z m.life.project.entrance v1.0 gid=0 [Business]
+>> 
+<< {"result":{"hasProject":false,"projects":[]},"t":1796952957749,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:35:59.420Z m.si.project.entrance.compose.recover v1.0 gid=0 [Business]
+>> 
+<< {"result":{"available":false},"t":1796952958104,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:01.129Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796952959878,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:04.831Z m.life.user.third.property.setting v2.0 gid=0 [Business]
+>> {"propList":"[{\"thirdCode\":\"appsflyer\",\"thirdUniqueId\":\"1785624488125-1961920584280885880\",\"mediaSource\":\"Organic\"}]"}
+<< {"result":true,"t":1796952963596,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:06.379Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952965129,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:12.310Z smartlife.m.security.home.check v1.0 gid=28856xxxx [Business]
+>> 
+<< {"result":{"alarmState":0,"mode":0,"securityHome":false},"t":1796952971071,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:13.565Z smartlife.m.user.info.get v1.0 gid=0 [Business]
+>> 
+<< {"result":{"attribute":12582912,"commPref":[],"domain":{"aispeechHttpsUrl":"https://aispeech.tuyaus.com","aispeechQuicUrl":"https://i1.tuyaus.com","deviceHttpsPskUrl":"https://a3.tuyaus.com","fusionUr
+
+=== 2026-12-11T01:36:13.798Z m.life.device.upgrade.list v1.1 gid=0 [Business]
+>> {"gid":"28856xxxx"}
+<< {"result":{"list":[],"status":true},"t":1796952972536,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:13.876Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796952972594,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:13.917Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952972680,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.020Z m.ug.achievement.app.summary v1.0 gid=0 [Business]
+>> {"gameCode":"cv1s","limitCount":3}
+<< {"result":{"achievementInfoList":[],"allCount":0},"t":1796952972784,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.035Z m.life.device.upgrade.list v1.1 gid=0 [Business]
+>> {"gid":"28856xxxx"}
+<< {"result":{"list":[],"status":true},"t":1796952972804,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.078Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952972831,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.155Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796952972935,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.217Z m.ug.achievement.app.summary v1.0 gid=0 [Business]
+>> {"gameCode":"cv1s","limitCount":3}
+<< {"result":{"achievementInfoList":[],"allCount":0},"t":1796952972965,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.227Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952972993,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:14.261Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796952973042,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:17.220Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952976035,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:19.229Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796952978077,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:19.491Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796952978191,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:19.926Z smartlife.m.msg.list v4.0 gid=0 [Business]
+>> {"limit":15,"msgType":2,"offset":0}
+<< {"result":{"datas":[{"dateTime":"2026-12-10 19:34","icon":"https://images.tuyaus.com/smart_res/msg_center/family.png","id":2131200836397875202,"idStr":"2131200836397875202","isExpirePics":false,"isExp
+
+=== 2026-12-11T01:36:20.111Z m.ug.ad.position.feedback.options v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"code":"A","displayText":"Not relevant","i18nKey":"ad.feedback.OPT.A","subOptions":[]},{"code":"B","displayText":"Too frequent","i18nKey":"ad.feedback.OPT.B","subOptions":[]},{"code":"C","
+
+=== 2026-12-11T01:36:20.631Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":false,"notification":false},"t":1796952979495,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:27.877Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952986652,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:33.851Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952992588,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:33.856Z smartlife.m.security.home.check v1.0 gid=28856xxxx [Business]
+>> 
+<< {"result":{"alarmState":0,"mode":0,"securityHome":false},"t":1796952992595,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:33.938Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":false,"notification":false},"t":1796952992760,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:33.973Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":false,"notification":false},"t":1796952992794,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:34.030Z m.life.device.upgrade.list v1.1 gid=0 [Business]
+>> {"gid":"28856xxxx"}
+<< {"result":{"list":[],"status":true},"t":1796952992854,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:34.039Z m.ug.achievement.app.summary v1.0 gid=0 [Business]
+>> {"gameCode":"cv1s","limitCount":3}
+<< {"result":{"achievementInfoList":[],"allCount":0},"t":1796952992878,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:34.048Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952992855,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:38.283Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796952997018,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:43.101Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"}],"t":1796953001747,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:36:48.996Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953007675,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:22.869Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb756226608c4b85e3xj"}
+<< {"result":{},"t":1796953041688,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:22.994Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796953041802,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:23.009Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796953041794,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:23.163Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"43Mh+9XEBppnFRa/Yn/2CmRQTEXP9uQjAzx3sFFe3+qyXTIBEvrPRQtWi62ne+g=","requestId":"0b1156c0-f099-4679-9f7b-659a1831dee5","sign":"REDACTED"result":[{"result":[{"bizId":"ebf948vgr0gz3nvg","bizType":6,"displayOrder":-1,"homeDisplayOrder":0,"roomId":"-1"}],"a":"m.life.my.group.device.sort.list","t":1796953041948,"success":true,"v":"2.1","
+
+=== 2026-12-11T01:37:23.370Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"iaWC3RvQTFwgft4W4tGjUABnHBEjH/DrcmnSVy03qlRvo4mTpLBka6D78Py+","requestId":"85a2df7a-1849-4003-8e3f-56034e5e466a","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:37:23.388Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":28856xxxx}
+<< {"result":{},"t":1796953042039,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:26.036Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":28856xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance
+
+=== 2026-12-11T01:37:41.989Z m.life.group.invitation.code.region.map v1.0 gid=0 [Business]
+>> 
+<< {"result":{"invitationRegionCodeMap":{"C":"AZ","H":"SG"},"openRegion":true},"t":1796953060817,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:42.209Z m.life.user.server.switch.check v1.0 gid=0 [Business]
+>> {"server":"AZ"}
+<< {"result":false,"t":1796953061021,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:42.486Z smartlife.m.group.invitation.member.add v1.0 gid=0 [Business]
+>> {"invitationCode":"MCSW33Y"}
+<< {"result":true,"t":1796953061329,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:42.712Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"},{"admin":false,"background":"","dealStatus":2,"displayOrder":11,"geoName":"","gid":32987xxxx,"gmtCreate":1796938214,"gmtModified":1796946098,"groupId":32987xxxx,"groupUserId":318294433,"homeMode":0,"id":296841670,"lat":0,"lon":0,"managementStatus":true,"name":"TestHome","ownerId":"32987xxxx","role":0,"status":true,"uid":"az1796938208220Rxxxx"}],"t":1796953061564,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:42.818Z m.life.home.space.list v1.0 gid=0 [Business]
+>> 
+<< {"result":[{"admin":true,"background":"","dealStatus":2,"displayOrder":1,"geoName":"","gid":28856xxxx,"gmtCreate":1772409067,"gmtModified":1796946065,"groupId":28856xxxx,"groupUserId":269906365,"homeMode":0,"id":252030181,"lat":0,"lon":0,"managementStatus":true,"name":"GuestHome","ownerId":"28856xxxx","role":2,"status":true,"uid":"az1772409059432Cxxxx"},{"admin":false,"background":"","dealStatus":2,"displayOrder":11,"geoName":"","gid":32987xxxx,"gmtCreate":1796938214,"gmtModified":1796946098,"groupId":32987xxxx,"groupUserId":318294433,"homeMode":0,"id":296841670,"lat":0,"lon":0,"managementStatus":true,"name":"TestHome","ownerId":"32987xxxx","role":0,"status":true,"uid":"az1796938208220Rxxxx"}],"t":1796953061660,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:43.240Z m.life.app.smart.smart.get.card.info v9.0 gid=0 [Business]
+>> {"cardType":"new_smart","homeId":28856xxxx,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\
+<< {"result":{"contentUrl":"https://buy.tuyaus.com/order","messageQueryStatus":"OK","miniProgramWidgets":[{"categoryList":[],"categoryManagement":false,"miniProgramSortNum":1,"miniProgramWidgetName":"Rec
+
+=== 2026-12-11T01:37:45.727Z smartlife.m.app.version.upgrade v4.0 gid=0 [Business]
+>> {"attachment":"{\"countryPhonePrefix\":\"1\"}","clientType":"android","newType":"1","region":"international","version":"7.13.3"}
+<< {"result":{"message":"","title":"","upgradeLevel":0,"url":""},"t":1796953064577,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:45.844Z smartlife.m.app.ad.list v2.0 gid=0 [Business]
+>> {"inputJson":"{\"height\":1965,\"width\":1008}"}
+<< {"result":[],"t":1796953064667,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:45.844Z smartlife.m.user.mobile.sendcode.whitelist v2.0 gid=0 [Business]
+>> 
+<< {"result":{"countryCodes":"86"},"t":1796953064665,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.096Z smartlife.m.security.home.check v1.0 gid=28856xxxx [Business]
+>> 
+<< {"result":{"alarmState":0,"mode":0,"securityHome":false},"t":1796953064946,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.224Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796953065029,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.226Z smartlife.m.feedback.whether.exist.unread v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796953065031,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.230Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796953065031,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.236Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796953065040,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.333Z m.life.device.upgrade.list v1.1 gid=0 [Business]
+>> {"gid":"28856xxxx"}
+<< {"result":{"list":[],"status":true},"t":1796953065152,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:46.336Z m.ug.achievement.app.summary v1.0 gid=0 [Business]
+>> {"gameCode":"cv1s","limitCount":3}
+<< {"result":{"achievementInfoList":[],"allCount":0},"t":1796953065152,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:47.091Z smartlife.m.msg.list v4.0 gid=0 [Business]
+>> {"limit":15,"msgType":1,"offset":0}
+<< {"result":{"datas":[],"pageNo":0,"totalCount":0},"t":1796953065873,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:47.330Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796953066161,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:37:47.343Z smartlife.m.msg.list v4.0 gid=0 [Business]
+>> {"limit":15,"msgType":2,"offset":0}
+<< {"result":{"datas":[{"dateTime":"2026-12-10 19:37","icon":"https://images.tuyaus.com/smart_res/msg_center/family.png","id":2131201723274956891,"idStr":"2131201723274956891","isExpirePics":false,"isExp
+
+=== 2026-12-11T01:37:47.501Z smartlife.m.msg.new v1.0 gid=0 [Business]
+>> 
+<< {"result":{"alarm":false,"family":true,"notification":false},"t":1796953066302,"success":true,"status":"ok"}
+
+### PROBE GRJ-noc2 2026-12-11T01:38:09.980Z {"label":"GRJ-noc2","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:38:10.362Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GRJ-noc2
+>> {"gid":"32987xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"result":{"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAWj/v8ZeVONKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMzgwOVoXDTI2MTIxMTAzMzgwOVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAPEmD+VWyet+EZGyzsLMUks7MM9t7d7jxIpUpF5GRyrbAiA1jBvIPKFEdgry7f/kqRoL1F1uoAZe4PzPJxywIQU8jg==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796953089151,"success":true,"status":"ok"}
+### RESULT GRJ-noc2 success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAWj/v8ZeVONKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMzgwOVoXDTI2MTIxMTAzMzgwOVowXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAPEmD+VWyet+EZGyzsLMUks7MM9t7d7jxIpUpF5GRyrbAiA1jBvIPKFEdgry7f/kqRoL1F1uoAZe4PzPJxywIQU8jg==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE GRJA-noc2 2026-12-11T01:39:14.084Z {"label":"GRJA-noc2","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2,"options":""}}
+
+=== 2026-12-11T01:39:14.617Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GRJA-noc2
+>> {"gid":"32987xxxx","options":"","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk=","type":2}
+<< {"result":{"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAQMbdbDn4a9OMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMzkxM1oXDTI2MTIxMTAzMzkxM1owXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAL0fG1sS6ouqF5KET/OGXpNrWGp4xFv9Mr3Bq+70v7ttAiB4U7tULeaTqEZchAQsovnsXSdEGZH2jrWpdEDSsK+hoA==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796953153285,"success":true,"status":"ok"}
+### RESULT GRJA-noc2 success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB+zCCAaGgAwIBAgIJAQMbdbDn4a9OMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxMzkxM1oXDTI2MTIxMTAzMzkxM1owXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1NzUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAL0fG1sS6ouqF5KET/OGXpNrWGp4xFv9Mr3Bq+70v7ttAiB4U7tULeaTqEZchAQsovnsXSdEGZH2jrWpdEDSsK+hoA==","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE GRJA-node.batch 2026-12-11T01:39:32.112Z {"label":"GRJA-node.batch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:39:32.518Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business] PROBE=GRJA-node.batch
+>> {"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}],"t":1796953171252,"success":true,"status":"ok"}
+### RESULT GRJA-node.batch success=true code=null msg=null result=[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}]
+
+### PROBE GRJA-acl.sync.list 2026-12-11T01:39:32.525Z {"label":"GRJA-acl.sync.list","api":"thing.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}
+
+=== 2026-12-11T01:39:32.729Z smartlife.m.matter.device.acl.sync.list v1.0 gid=0 [Business] PROBE=GRJA-acl.sync.list
+>> {"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}],"t":1796953171574,"success":true,"status":"ok"}
+### RESULT GRJA-acl.sync.list success=true code=null msg=null result=[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":0}]
+
+### PROBE GRJA-aclsync-l1 2026-12-11T01:39:50.138Z {"label":"GRJA-aclsync-l1","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}
+
+=== 2026-12-11T01:39:50.544Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business] PROBE=GRJA-aclsync-l1
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402]}],"t":1796953189257,"success":true,"status":"ok"}
+### RESULT GRJA-aclsync-l1 success=true code=null msg=null result=[{"privilege":5,"subjects":[-8630780714,211976402]}]
+
+### PROBE GRJA-noc1-fresh 2026-12-11T01:40:08.165Z {"label":"GRJA-noc1-fresh","api":"m.thing.matter.noc.issue","v":"1.0","gid":32987xxxx,"post":{"gid":"32987xxxx","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1,"options":"{\"matterNodeId\":4294967304, \"needCat\":false}"}}
+
+=== 2026-12-11T01:40:08.568Z m.thing.matter.noc.issue v1.0 gid=32987xxxx [Business] PROBE=GRJA-noc1-fresh
+>> {"gid":"32987xxxx","options":"{\"matterNodeId\":4294967304, \"needCat\":false}","pubKey":"MIHHMHACAQAwDjEMMAoGA1UECgwDQ1NSMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqAAMAoGCCqGSM49BAMCA0cAMEQCIBJ7d3M7IUT0v1kGp2pkmQHX+5YzegHEJ6n4tQtUtxfPAiAQvJjd8d4ykS1lzEk1HXSE9/K6adl7ax/PaK0AdxPrfQ==","type":1}
+<< {"result":{"fabricId":40241093,"noc":"MIIB4jCCAYegAwIBAgIJAZRfrbKmmEc8MAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxNDAwN1oXDTQ2MTIwNjAxNDAwN1owRDEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAxMDAwMDAwMDgxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqOBgzCBgDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUBAf8EFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFFPLTAAgOmco9gmFb1YqhKQC1gtJMB8GA1UdIwQYMBaAFCzlbH2Qh5l1onJeyR/+Rljun+kYMAoGCCqGSM49BAMCA0kAMEYCIQC+mB/E5Fbt5/m3h5ojciPe4J2sweSE3Q6SohZlQSekkgIhAP+OxBClftbRS2u0cK6W+y0L6kB+PFXkAp2qbCC6G6CZ","nodeId":4294967304,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796953207306,"success":true,"status":"ok"}
+### RESULT GRJA-noc1-fresh success=true code=null msg=null result={"fabricId":40241093,"noc":"MIIB4jCCAYegAwIBAgIJAZRfrbKmmEc8MAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxNDAwN1oXDTQ2MTIwNjAxNDAwN1owRDEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAxMDAwMDAwMDgxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEpxAqfgEB8g4tTVfZ2aC2ZhRa7PYKchMExCiQpmW1sRDjbZE854bp2kch0m5edY2ZLpVZsRpkJ4JCWj2XPw5jZqOBgzCBgDAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDAgBgNVHSUBAf8EFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwHQYDVR0OBBYEFFPLTAAgOmco9gmFb1YqhKQC1gtJMB8GA1UdIwQYMBaAFCzlbH2Qh5l1onJeyR/+Rljun+kYMAoGCCqGSM49BAMCA0kAMEYCIQC+mB/E5Fbt5/m3h5ojciPe4J2sweSE3Q6SohZlQSekkgIhAP+OxBClftbRS2u0cK6W+y0L6kB+PFXkAp2qbCC6G6CZ","nodeId":4294967304,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+### PROBE GRJA-sharednoc-l1 2026-12-11T01:40:24.188Z {"label":"GRJA-sharednoc-l1","api":"smartlife.m.matter.noc.issue","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}}
+
+=== 2026-12-11T01:40:24.637Z smartlife.m.matter.noc.issue v1.0 gid=0 [Business] PROBE=GRJA-sharednoc-l1
+>> {"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}
+<< {"result":{"fabricId":40241093,"icac":"MIIBnTCCAUSgAwIBAgIJAY1fqmqSyaamMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxNDAyM1oXDTQ2MTIwNjAxNDAyM1owIjEgMB4GCisGAQQBgqJ8AQMMEDBDQjc2RDk4ODRFMjAwMDAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASTCKTR21Vp/O74POtbfk4rrIB6oxDwCWAZVWs4S/alEw6hyBNSrPKvHccQVE2QS9cVjQvV3qDmHi6YCuGr274Ao2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQUKLuJeq0SRRQpVOgEOBIzJ0DIoscwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDRwAwRAIgGPgPGRNr/iDmvvtyTNIhZEzBZx9/CaBcJnRvAEgiSAQCIBRSMn8vQuY+kI+tB8yLhv1a7Mio4r9IOZD2RpxTC1BX","noc":"MIIB+jCCAaGgAwIBAgIJAeNaKXkyJZZrMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEDDBAwQ0I3NkQ5ODg0RTIwMDAwMB4XDTI2MTIxMTAxNDAyM1oXDTQ2MTIwNjAxNDAyM1owXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAUKLuJeq0SRRQpVOgEOBIzJ0DIoscwCgYIKoZIzj0EAwIDRwAwRAIgUxXqPO7nYwglrRVTwj3FBo61YqCpFyzcavjP24DOx5ECIAOJ6Pt1uJj0kCS/qW+pOsSxpno+zqyGlVwElfuvc2GQ","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="},"t":1796953223428,"success":true,"status":"ok"}
+### RESULT GRJA-sharednoc-l1 success=true code=null msg=null result={"fabricId":40241093,"icac":"MIIBnTCCAUSgAwIBAgIJAY1fqmqSyaamMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTI2MTIxMTAxNDAyM1oXDTQ2MTIwNjAxNDAyM1owIjEgMB4GCisGAQQBgqJ8AQMMEDBDQjc2RDk4ODRFMjAwMDAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASTCKTR21Vp/O74POtbfk4rrIB6oxDwCWAZVWs4S/alEw6hyBNSrPKvHccQVE2QS9cVjQvV3qDmHi6YCuGr274Ao2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQUKLuJeq0SRRQpVOgEOBIzJ0DIoscwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDRwAwRAIgGPgPGRNr/iDmvvtyTNIhZEzBZx9/CaBcJnRvAEgiSAQCIBRSMn8vQuY+kI+tB8yLhv1a7Mio4r9IOZD2RpxTC1BX","noc":"MIIB+jCCAaGgAwIBAgIJAeNaKXkyJZZrMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEDDBAwQ0I3NkQ5ODg0RTIwMDAwMB4XDTI2MTIxMTAxNDAyM1oXDTQ2MTIwNjAxNDAyM1owXjEgMB4GCisGAQQBgqJ8AQEMEDAwMDAwMDAwMDU5RTEzMTQxIDAeBgorBgEEAYKifAEFDBAwMDAwMDAwMDAyNjYwN0M1MRgwFgYKKwYBBAGConwBBgwIREM1NEU1OTQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARJkDcWNnL8BFv/Ba4KTHq/O+T7J8IuNi26eDnH6NOx0aohQOiAI/qge3cBLxj0QmzDfOPdwigH9EfGwQJ91Ty5o4GDMIGAMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgeAMCAGA1UdJQEB/wQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAdBgNVHQ4EFgQUgapFsw3Ow0dW0sGzIUhxhowYOWkwHwYDVR0jBBgwFoAUKLuJeq0SRRQpVOgEOBIzJ0DIoscwCgYIKoZIzj0EAwIDRwAwRAIgUxXqPO7nYwglrRVTwj3FBo61YqCpFyzcavjP24DOx5ECIAOJ6Pt1uJj0kCS/qW+pOsSxpno+zqyGlVwElfuvc2GQ","nodeId":94245652,"rcac":"MIIBnjCCAUSgAwIBAgIJAXGSlxZQuIhKMAoGCCqGSM49BAMCMCIxIDAeBgorBgEEAYKifAEEDBBDQUNBQ0FDQTAwMDAwMDAxMB4XDTIzMDIyMTA4MTU1NVoXDTQzMDIxNjA4MTU1NVowIjEgMB4GCisGAQQBgqJ8AQQMEENBQ0FDQUNBMDAwMDAwMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASk3JPbEOG4KtUdCR4MAHxhw6rqyPS64rlyiF8I4SQ5/MxIHRHq4jIh9ygWu3RTD72TkIMrf4OyB3OdmfCmblryo2MwYTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBBjAdBgNVHQ4EFgQULOVsfZCHmXWicl7JH/5GWO6f6RgwHwYDVR0jBBgwFoAULOVsfZCHmXWicl7JH/5GWO6f6RgwCgYIKoZIzj0EAwIDSAAwRQIhAOzXVhPIqFBkMHJYaPFgwevoPrM7qy6aj1SJIc4fbvaeAiABKYAcK9aRMMvAMwI4DQaddN/bsGGntP1SFZJpRIjU9g=="}
+
+=== 2026-12-11T01:41:30.151Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb756226608c4b85e3xj"}
+<< {"result":{},"t":1796953288943,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:41:30.179Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796953289005,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:41:30.183Z smartlife.m.mesh.relation.list v1.0 gid=0 [Business]
+>> {"meshId":"meeb37c4d3a78c3aa088ur"}
+<< {"result":{},"t":1796953289010,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:41:30.374Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"QyY4cYFnVndHdzGxJ/Kk0ZuZofyLcidiMElMvmJkudg+UHwjep2p/wu6OJkGYps=","requestId":"a84a4cc5-0054-4777-a60f-a3485f04c22e","sign":"REDACTED"result":[{"result":[{"bizId":"ebf948vgr0gz3nvg","bizType":6,"displayOrder":-1,"homeDisplayOrder":0,"roomId":"-1"}],"a":"m.life.my.group.device.sort.list","t":1796953289135,"success":true,"v":"2.1","
+
+=== 2026-12-11T01:41:30.377Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":28856xxxx}
+<< {"result":{},"t":1796953289120,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:41:30.510Z smartlife.m.api.batch.invoke v1.0 gid=28856xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"ebu0ZHLGp8daLnkYCh74953x6MfNCMmdL2GLBneA/Gc3VfG8omRp/ZAROH1z","requestId":"af1f00f5-75c4-4e98-a842-f3d27b3b1755","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:41:33.123Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":28856xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance

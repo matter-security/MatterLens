@@ -1,0 +1,4 @@
+$ chip-tool discover commissionables  (after guest removed LightL2; light2 = port 5541)
+Fri Dec 11 00:42:57 UTC 2026
+[1796949777.401] [88722:6748224:chip] [DIS] Mdns : OnNewInterface hostname:629BADF8BFC60000.local. fullname:77212B1144FF6C41._matterc._udp.local. interface: 14 port: 5540 TXT:"DN=Matter\x20Light,DT=256,D=3221,CM=2,PH=33,VP=65521+32768"
+[1796949777.403] [88722:6748224:chip] [DIS] Mdns : OnNewInterface hostname:629BADF8BFC60000.local. fullname:4B3BA1E60092619C._matterc._udp.local. interface: 14 port: 5541 TXT:"DN=Matter\x20Light,DT=256,D=2775,CM=2,PH=33,VP=65521+32768"

@@ -1,0 +1,23 @@
+description = "Instrumented virtual Matter devices (matter.js) that agents create, run, reset and inspect with `vdev`."
+kind = "npm"
+version = "0.18.0"                  # matter.js; keep equal to package.json
+agent_path = ["{tool_dir}/bin"]
+
+[install]
+package = "@matter/main"
+extra = ["qrcode@1.5.4"]            # renders pairing QR codes (`vdev qr`)
+
+[paths]
+executable = "{tool_dir}/bin/vdev"
+
+[[check]]
+command = ["{node}", "-e", "console.log(require('{dir}/node_modules/@matter/main/package.json').version)"]
+expect = '^0\.18\.0$'
+
+[[check]]
+command = ["{node}", "-e", "console.log(require('{dir}/node_modules/qrcode/package.json').version)"]
+expect = '^1\.5\.4$'
+
+[[check]]
+command = ["{executable}", "--help"]
+expect = 'usage: vdev'

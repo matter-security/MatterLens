@@ -1,0 +1,132 @@
+[MATTERLENS] MARK 2026-12-11T00:40:30+00:00 owner-open-window-l2
+[MATTERLENS] ▶ SUBSCRIBE  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21733
+  intervals       30s – 60s
+  keepExisting    true
+  fabricFiltered  true
+  attributes
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  SubscribeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21733
+  subscriptionId  3000031446
+  maxInterval     60s
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21734
+  fabricFiltered  false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).SupportedFabrics(0x0002)
+    - endpoint 0  OperationalCredentials(0x003E).CommissionedFabrics(0x0003)
+    - endpoint 0  AdministratorCommissioning(0x003C).WindowStatus(0x0000)
+    - endpoint 0  NetworkCommissioning(0x0031).FeatureMap(0xFFFC)
+    - endpoint 0  NetworkCommissioning(0x0031).Networks(0x0001)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21734
+  moreChunks      false
+  attributes
+    - endpoint 0  NetworkCommissioning(0x0031).FeatureMap(0xFFFC) → UnsupportedCluster (0xC3)
+    - endpoint 0  NetworkCommissioning(0x0031).Networks(0x0001) → UnsupportedCluster (0xC3)
+    - endpoint 0  OperationalCredentials(0x003E).SupportedFabrics(0x0002) = 254 (version 877908411)
+    - endpoint 0  OperationalCredentials(0x003E).CommissionedFabrics(0x0003) = 1 (version 877908411)
+    - endpoint 0  AdministratorCommissioning(0x003C).WindowStatus(0x0000) = 0 (version 3235009327)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21735
+  fabricFiltered  false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).Fabrics(0x0001)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21735
+  moreChunks      false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).Fabrics(0x0001) = [{"rootPublicKey":"<bytes:65>","vendorId":4701,"fabricId":"0x26607C5","nodeId":"0x100000003","label":"Tuya","fabricIndex":1}] (version 877908411)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 1745540199)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004) = 32768 (version 1745540199)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  StatusResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21736
+  status          Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  AdministratorCommissioning.openCommissioningWindow
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21736
+  discriminator  2775
+  timeout        300s
+  iterations     1000
+  verifier       97 bytes (content not logged)
+  salt           32 bytes (content not logged)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:25482
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34119 exchange 21736
+  commands
+    - endpoint 0  AdministratorCommissioning(0x003C).OpenCommissioningWindow(0x0000) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+

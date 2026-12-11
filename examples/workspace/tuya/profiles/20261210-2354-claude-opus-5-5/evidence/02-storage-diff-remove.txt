@@ -1,0 +1,4 @@
+owner ./files/thingmmkv/thing_matter_kvaz1796938208220Rxxxx
+owner ./files/thingmmkv/thing_matter_kvaz1796938208220Rxxxx.crc
+guest ./files/thingmmkv/thing_matter_kvaz1772409059432Cxxxx
+guest ./files/thingmmkv/thing_matter_kvaz1772409059432Cxxxx.crc

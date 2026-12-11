@@ -1,0 +1,115 @@
+# Storage inventory, session 06 (copies pulled 01:08 UTC, after guest restart 01:07)
+## File counts by directory (excl. app_webview, cache, code_cache)
+### owner
+  76 files/thingmmkv
+  49 files/deletable
+  36 files/com.tuya.smart
+  24 databases
+  23 shared_prefs
+  14 files/ai
+  11 no_backup/thing_local_store_v1
+   8 no_backup
+   8 files
+   6 files/log
+   5 oat/arm64
+   5 no_backup/thing_pending_replay_v1
+   3 files/tombstones
+   2 no_backup/thing_a2ui
+   2 files/onappai_devoprec
+   1 no_backup/thing_ks_recovery
+   1 files/lan_monitor
+   1 files/fonts
+   1 files/dp_engine
+   1 app_thing_sdk_ipc
+   1 app_thing_mqtt-MqttConnection/8393ee73bd07210948e80559690baa6f-sslm1tuyauscom8883
+### guest
+  78 files/thingmmkv
+  48 files/deletable
+  36 files/com.tuya.smart
+  31 shared_prefs
+  30 files/apminsight
+  28 databases
+  22 files/log
+  22 files
+  16 files/ai
+  11 no_backup/thing_local_store_v1
+   9 app_pccache/5
+   8 no_backup
+   5 oat/arm64
+   5 no_backup/thing_pending_replay_v1
+   3 no_backup/thing_a2ui
+   3 files/tombstones
+   2 files/onappai_devoprec
+   2 files/energy_card_device_list
+   2 files/dp_engine
+   1 no_backup/thing_ks_recovery
+   1 no_backup/.webview
+   1 files/phenotype_storage_info
+   1 files/phenotype
+   1 files/lan_monitor
+   1 files/fonts
+   1 files/crashLog
+   1 app_thing_sdk_ipc
+   1 app_thing_mqtt-MqttConnection/4cebee87df1f250fd51899bfffb2b7fa-sslm1tuyauscom8883
+
+## Matter-related MMKV files: on-disk size and MMKV data length (first 4 bytes, little-endian; content AES-encrypted)
+owner GLOBAL_SECURITY_KEY filesize 4096 datalen 1933
+owner MMMANAGER_THING_KV_1 filesize 4096 datalen 848
+owner MatterKeyValueStorageManageraz1796938208220Rxxxx filesize 4096 datalen 1677
+owner thing_device_identity_v1 filesize 4096 datalen 238
+owner thing_matter_kvaz1796938208220Rxxxx filesize 4096 datalen 3174
+guest GLOBAL_SECURITY_KEY filesize 4096 datalen 2032
+guest MMMANAGER_THING_KV_1 filesize 4096 datalen 949
+guest MatterKeyValueStorageManageraz1772409059432Cxxxx filesize 4096 datalen 3981
+guest thing_device_identity_v1 filesize 4096 datalen 238
+guest thing_matter_kv filesize 4096 datalen 0
+guest thing_matter_kvaz1772409059432Cxxxx filesize 8192 datalen 4043
+
+## MMMANAGER_THING_KV_1 (plaintext index of MMKV map ids), Matter entries: strings -a
+### owner
+0MatterKeyValueStorageManageraz1796938208220Rxxxx
+#thing_matter_kvaz1796938208220Rxxxx
+### guest
+0MatterKeyValueStorageManageraz1772409059432Cxxxx
+#thing_matter_kvaz1772409059432Cxxxx
+thing_matter_kv
+thing_matter_kv
+
+## shared_prefs/chip.platform.ConfigurationManager.xml
+### owner
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="chip-factory:uniqueId">be64a69c71cb4130a8668decad514775</string>
+</map>
+
+### guest
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="chip-factory:uniqueId">60621ff3c2b749c9b93c0781afa7be9c</string>
+</map>
+
+
+## Search of all files (excl. oat, webview) for matter|fabric|rcac|noc|thingclipsmatter|fabric id 40241093|node ids 94245652/211976402|MT: codes|passcode (grep -rlaiE)
+### owner
+owner/no_backup/thing_a2ui/bundle/f2726468bae84b7de20c7d8d8990a826.bundle
+owner/files/thingmmkv/MMMANAGER_THING_KV_1
+owner/files/thingmmkv/mini_opened_cache_data_mmkv
+owner/files/deletable/rn/000001eqb9_5.1_1.0.8/main.jsbundle
+owner/files/deletable/i18n/oxfcbdwaji8tpbeh_1.0.0/1787572527619.txt
+owner/files/ai/model/17889451124e976728cbe/quicksrnet_v4_mini_480x640_yonly_float16.tflite.thingAI
+owner/files/ai/model/1786932483c35e9f54a0f.tar.gz
+owner/files/ai/model/1786932483c35e9f54a0f/quicksrnet_x3_B_128ch-5L_EnhSimple-edge0.1.tflite.thingAI
+### guest
+guest/no_backup/thing_a2ui/bundle/f2726468bae84b7de20c7d8d8990a826.bundle
+guest/no_backup/thing_a2ui/bundle/21c8e5a66f4ca73ac6fa46fc101afa79.bundle
+guest/files/deletable/i18n/oxfcbdwaji8tpbeh_1.0.0/1787572527619.txt
+guest/files/ai/model/17889451124e976728cbe/quicksrnet_v4_mini_480x640_yonly_float16.tflite.thingAI
+guest/files/ai/model/1786932483c35e9f54a0f/quicksrnet_x3_B_128ch-5L_EnhSimple-edge0.1.tflite.thingAI
+guest/files/thingmmkv/MMMANAGER_THING_KV_1
+guest/files/deletable/rn/000001eqb9_5.1_1.0.8/main.jsbundle
+guest/files/ai/model/1786932483c35e9f54a0f.tar.gz
+(hits: plaintext MMKV index, i18n strings, RN/a2ui bundles, AI model binaries: no Matter values)
+
+## files/log/main/*.xlog: Tencent Mars xlog, magic 0x07 (compressed+encrypted, 64-byte ECDH client pubkey in header); raw deflate of body fails -> not readable
+## files/lan_monitor/relay.log: plaintext, tags GwBroadcastMonitorService/MicroServiceManager/KeyStoreEventReporter, no Matter lines
+## databases: RKStorage, mqttAndroidService.db (MqttArrivedMessageTable: 0 rows on both), no Matter tables

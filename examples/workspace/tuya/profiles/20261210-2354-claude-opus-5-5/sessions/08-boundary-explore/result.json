@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Session 08 is finished and I marked the boundary-explore phase done (`phase_done`). Every planned probe has now been run.\n\n**node.alloc probe (`smartlife.m.matter.node.alloc`)**, sent through the app's own request code with Frida:\n- **Repeating the request:** the owner's first call returned device node id `0x100000006` with CAT `0xFD90/0xBCD6`, which is the same CAT the device ACLs grant Administer. The repeat returned `0x100000007`. The guest, as Administrator, then got `0x100000008`. So the home has one node-id counter that all members share, and every call takes the next id.\n- **Effect of session 07's certificates:** in session 07 the cloud signed device certificates naming ids `…06`–`…08`. node.alloc handed those same ids out again, so signing a certificate with a chosen node id does not reserve that id or move the counter.\n- **Changing the home:** for a third-party device the app sends only `{options, type}` in the body; the home is named only by the `gid` in the URL. With the URL `gid` set to the guest's own home, where the owner is not a member, the cloud returned `PERMISSION_DENIED`.\n- **Common Member:** I set the guest to Common Member through the owner app's own role-change request. The guest's call was then refused with `PERMISSION_DENIED`, the same as the device certificate and passcode requests in session 07. I restored the guest to Administrator straight away and checked it (`role:1`).\n\n**Guest node in the cloud's ACL list:** restarting the guest app did not put the guest's node back into the list. The owner read the list for both devices afterwards and it was still only the CAT and the owner's node. So what re-added the guest's node in session 07 is still unknown. Every request and event I can trigger has now been ruled out; what remains is something on the cloud side, which I could only test with another remove and re-join cycle. That cycle would itself change the list, so I didn't run it.\n\n**Testbed:**\n- The guest is Administrator again; nothing else in the prepared setup changed.\n- The home's node counter moved forward by three, so the next allocated device id should be `0x100000009`.\n- Frida is stopped. Both apps are still running from this session's restarts.\n\nThe findings are written into `boundary.md` (P7 and the ACL-list check) and `cloud-api.md` (the role table and the node.alloc entry). The journal now points to consolidation, with the remaining open questions carried over, and `sessions/08-boundary-explore/end.json` is written.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 255.914,
+  "steps": 31,
+  "tool_calls": 30,
+  "usage": {
+    "input_tokens": 60,
+    "output_tokens": 18021,
+    "reasoning_tokens": 3136,
+    "cache_read_tokens": 2465459,
+    "cache_write_tokens": 64175,
+    "cost_usd": 1.3671518
+  },
+  "error": null
+}

@@ -1,0 +1,219 @@
+{
+  "stage": "profile",
+  "vendor": "tuya",
+  "checked_at": "2026-12-10T23:54:52+00:00",
+  "fix": true,
+  "passed": true,
+  "results": [
+    {
+      "check": "tool:android-emulator",
+      "status": "ok",
+      "detail": "Android emulator version 36.2.12.0 (build_id 14214601) (CL:N/A); Android Emulator usage: emulator [options] [-qemu args]",
+      "hint": ""
+    },
+    {
+      "check": "tool:apkeditor",
+      "status": "ok",
+      "detail": "APKEditor version 1.4.9, ARSCLib version 1.3.9",
+      "hint": ""
+    },
+    {
+      "check": "tool:frida",
+      "status": "ok",
+      "detail": "17.7.3; /home/user/MatterLens/.tools/frida/17.7.3/frida-server-17.7.3-android-arm64: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /system/bin/linker64, stripped",
+      "hint": ""
+    },
+    {
+      "check": "tool:hermes-dec",
+      "status": "ok",
+      "detail": "0.1.8",
+      "hint": ""
+    },
+    {
+      "check": "tool:http-toolkit",
+      "status": "ok",
+      "detail": "httptoolkit-server/1.27.4 darwin-arm64 node-v24.22.1",
+      "hint": ""
+    },
+    {
+      "check": "tool:jadx",
+      "status": "ok",
+      "detail": "1.5.6; usage: MCP Server for Jadx [-h] [--http] [--host HOST] [--port PORT]",
+      "hint": ""
+    },
+    {
+      "check": "tool:matter-chip-tool",
+      "status": "ok",
+      "detail": "[1796946877.909] [80745:6671101:main] [TOO] Missing cluster or command set name",
+      "hint": ""
+    },
+    {
+      "check": "tool:matter-credentials",
+      "status": "ok",
+      "detail": "DETECTED INPUT FORMAT: x509-der (encoding: base64); usage: csr-converter.py [-h] input_value",
+      "hint": ""
+    },
+    {
+      "check": "tool:matter-spec-mcp",
+      "status": "ok",
+      "detail": "ok",
+      "hint": ""
+    },
+    {
+      "check": "tool:matter-virtual-device",
+      "status": "ok",
+      "detail": "0.18.0; 1.5.4; usage: vdev [-h]",
+      "hint": ""
+    },
+    {
+      "check": "tool:mobile-mcp",
+      "status": "ok",
+      "detail": "1.0.17",
+      "hint": ""
+    },
+    {
+      "check": "vendor:config",
+      "status": "ok",
+      "detail": "com.tuya.smart 7.13.3 (877)",
+      "hint": ""
+    },
+    {
+      "check": "vendor:tuya-notes.md",
+      "status": "ok",
+      "detail": "present",
+      "hint": ""
+    },
+    {
+      "check": "vendor:testbed-state",
+      "status": "ok",
+      "detail": "present",
+      "hint": ""
+    },
+    {
+      "check": "vendor:file:splits/base.apk",
+      "status": "ok",
+      "detail": "checksum matches",
+      "hint": ""
+    },
+    {
+      "check": "vendor:file:splits/split_config.arm64_v8a.apk",
+      "status": "ok",
+      "detail": "checksum matches",
+      "hint": ""
+    },
+    {
+      "check": "vendor:file:splits/split_config.xxhdpi.apk",
+      "status": "ok",
+      "detail": "checksum matches",
+      "hint": ""
+    },
+    {
+      "check": "vendor:file:merged.apk",
+      "status": "ok",
+      "detail": "checksum matches",
+      "hint": ""
+    },
+    {
+      "check": "testbed",
+      "status": "ok",
+      "detail": "owner=emulator-5554, guest=PIXEL-SERIAL",
+      "hint": ""
+    },
+    {
+      "check": "interception:desktop",
+      "status": "ok",
+      "detail": "HTTP Toolkit is running",
+      "hint": ""
+    },
+    {
+      "check": "network:lan-ipv6",
+      "status": "ok",
+      "detail": "en0: fd84:c910:b4e9:e435:1875:26fa:ef92:5752",
+      "hint": ""
+    },
+    {
+      "check": "phone:owner:adb",
+      "status": "ok",
+      "detail": "emulator-5554",
+      "hint": ""
+    },
+    {
+      "check": "phone:owner:interception",
+      "status": "ok",
+      "detail": "HTTP Toolkit VPN active for Android user 0",
+      "hint": ""
+    },
+    {
+      "check": "phone:owner:certificate",
+      "status": "ok",
+      "detail": "HTTP Toolkit CA in /apex/com.android.conscrypt/cacerts",
+      "hint": ""
+    },
+    {
+      "check": "phone:owner:network",
+      "status": "ok",
+      "detail": "LAN 192.168.3.103/24, internet reachable",
+      "hint": ""
+    },
+    {
+      "check": "phone:owner:app",
+      "status": "ok",
+      "detail": "com.tuya.smart 7.13.3",
+      "hint": ""
+    },
+    {
+      "check": "phone:owner:frida",
+      "status": "ok",
+      "detail": "frida-server 17.7.3",
+      "hint": ""
+    },
+    {
+      "check": "phone:guest:adb",
+      "status": "ok",
+      "detail": "PIXEL-SERIAL",
+      "hint": ""
+    },
+    {
+      "check": "phone:guest:interception",
+      "status": "ok",
+      "detail": "HTTP Toolkit VPN active for Android user 0",
+      "hint": ""
+    },
+    {
+      "check": "phone:guest:certificate",
+      "status": "ok",
+      "detail": "HTTP Toolkit CA in /apex/com.android.conscrypt/cacerts",
+      "hint": ""
+    },
+    {
+      "check": "phone:guest:network",
+      "status": "ok",
+      "detail": "LAN 192.168.3.19/24, internet reachable",
+      "hint": ""
+    },
+    {
+      "check": "phone:guest:app",
+      "status": "ok",
+      "detail": "com.tuya.smart 7.13.3",
+      "hint": ""
+    },
+    {
+      "check": "phone:guest:frida",
+      "status": "ok",
+      "detail": "frida-server 17.7.3",
+      "hint": ""
+    },
+    {
+      "check": "jadx:project",
+      "status": "ok",
+      "detail": "JADX-GUI serves com.tuya.smart 7.13.3",
+      "hint": ""
+    },
+    {
+      "check": "jadx:sources",
+      "status": "ok",
+      "detail": "decompiled sources in /home/user/MatterLens/workspace/tuya/apks/7.13.3/decompiled",
+      "hint": ""
+    }
+  ]
+}

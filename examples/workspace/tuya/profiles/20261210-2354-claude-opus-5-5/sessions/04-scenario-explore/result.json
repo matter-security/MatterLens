@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Session 04 is finished. I ran the \"share with another ecosystem\" scenario on light1 as both the owner and the guest (Administrator), then had the guest delete a device. All documents are updated, and the session is closed with status `continue`.\n\n**Sharing with another ecosystem** (details in `scenarios/share-over-matter.md`)\n- **Who opens the window:** whoever opens the share page. \"Share via Matter Gateway\" and Share Device → \"Share over Matter\" are the same page. That person's phone sends OpenCommissioningWindow to the device itself, over its own Matter session, for 300 seconds. This was the same for owner and guest.\n- **The setup code comes from the cloud and there is one per device.** When the guest pressed Refresh, the owner's app then showed the guest's new code, and the other way round. A code stays the same until someone presses Refresh, even after another ecosystem (chip-tool, a Matter test controller) has already joined with it.\n- **An open window gets replaced.** Before opening, the app checks for an open window. If there is one, it cancels it first, even if the other member opened it.\n- **What leaves a window open:** leaving the page, force-stopping and restarting the app, deleting another ecosystem's access, and deleting the device. Only a successful join or the device's own 5-minute timeout closed one.\n- **\"Matter Service\"** lists the other ecosystems on the device as \"Third-Party App\". Owner and Administrator guest can both remove them; the device then drops that ecosystem.\n- Tuya's own access list on the device never changed during any of this.\n\n**Guest (Administrator) deletes a device** (details in `scenarios/guest-remove-device.md`)\n- **Nothing reached the device.** It disappeared from both apps, but kept Tuya's credentials and access list, which still name both phones. The window the owner had opened on it stayed open.\n- **After restarting both apps, neither phone connected to it again.**\n- **The owner's removal does tell the device to forget Tuya.** I repeated it once with light2 re-added, and it worked again, so the difference is tied to the guest's side.\n- **Why the guest's removal did nothing is still open.** In the code, the cloud deletion comes first. The app then tells the device to forget Tuya only if the phone still has a live connection to it and recognises the device as non-Tuya-native. The guest did have a live connection, so this didn't settle it. My guesses are in `chip-sdk.md`.\n\nCloud traffic still can't be seen (the app rejects intercepted connections and kills itself when Frida attaches). So the cloud parts are inferred from the code and from what the apps showed.\n\n**Testbed now:** light1 is exactly as at the start (Tuya only, same access list, no window open). light2 is uncommissioned and out of the app. The guest is still Administrator.\n\n**Next session:** the owner removes the guest, then shares the home again; re-sharing may need a person to accept the invitation. First, a cheap repeat of the guest deleting a device should settle the open question above. The storage review comes last.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 873.793,
+  "steps": 223,
+  "tool_calls": 239,
+  "usage": {
+    "input_tokens": 366,
+    "output_tokens": 71489,
+    "reasoning_tokens": 8847,
+    "cache_read_tokens": 24988165,
+    "cache_write_tokens": 278510,
+    "cost_usd": 8.449018000000004
+  },
+  "error": null
+}

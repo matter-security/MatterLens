@@ -1,0 +1,1 @@
+"""PoC Validation stage."""

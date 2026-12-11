@@ -1,0 +1,18 @@
+9244-2026-12-10 19:16:58.135 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+9245-2026-12-10 19:16:58.143 DEBUG OccurrenceManager Recorded event #9 eventId: 0 clusterId: 31 endpointId: 0 priority: 1 epochTimestamp: 1796951818143 payload: { changeType: 0, adminNodeId: 211976402, adminPasscodeId: null, latestValue: { privilege: 5, authMode: 2, subjects: [ 18446744065078770902, 211976402 ], targets: null, fabricIndex: 1 }, fabricIndex: 1 }
+9246-
+9247:[MATTERLENS] ▶ ACL WRITE  AccessControl.acl
+9248-──────────────────────────────────────────────────────────────────────────────
+9249-  from      fe80::3458:7b32:7dad:d559%en0:20469
+9250-  nodeId    0x000000000CA280D2 (211976402)
+9251-  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+9252-  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+9253-  session 5263 exchange 20322
+9254-  entries   1 → 1
+9255-    [0] privilege=Administer(5) authMode=Case(2) fabricIndex=1
+9256-         subjects=CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6] + node 0x000000000CA280D2 (211976402)
+9257-         targets=*
+9258-──────────────────────────────────────────────────────────────────────────────
+9259-
+9260-2026-12-10 19:16:58.143 DEBUG AccessControlServer ACL attribute updated, but interaction still in progress, delaying update of ACL manager for FabricIndex 1
+9261-[MATTERLENS] MATTERLENS_OBSERVATION {"schemaVersion":1,"timestamp":"2026-12-11T01:16:58.143Z","event":"access_control.acl_changed","data":{"entryCount":1}}

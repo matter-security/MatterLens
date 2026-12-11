@@ -1,0 +1,86 @@
+[MATTERLENS] MARK 2026-12-11T03:20:06+00:00 guest-chipexp-after-removal
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::10da:d9a2:475c:a847%en0:55003
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17437 exchange 2648
+  fabricFiltered  true
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::10da:d9a2:475c:a847%en0:55003
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17437 exchange 2648
+  moreChunks      false
+  attributes
+    - endpoint 1  OnOff(0x0006).OnOff(0x0000) = false (version 843032644)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OnOff.toggle
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::10da:d9a2:475c:a847%en0:55451
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17438 exchange 15701
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OnOff.on
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::10da:d9a2:475c:a847%en0:55451
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17438 exchange 15701
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::10da:d9a2:475c:a847%en0:55451
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17438 exchange 15701
+  commands
+    - endpoint 1  OnOff(0x0006).Toggle(0x0002) → Success (0x00)
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::10da:d9a2:475c:a847%en0:53131
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17439 exchange 16406
+  fabricFiltered  true
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::10da:d9a2:475c:a847%en0:53131
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]
+  session 17439 exchange 16406
+  moreChunks      false
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000) = [{"privilege":5,"authMode":2,"subjects":["0xFFFFFFFDFD90BCD6","0xCA280D2","0x59E1314"],"targets":null,"fabricIndex":1}] (version 3878042667)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+

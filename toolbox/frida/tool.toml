@@ -1,0 +1,27 @@
+description = """Frida 17.7.3: the CLI tools on the Mac and frida-server for the phones. Client and
+server must be the same Frida version."""
+kind = "python"
+version = "17.7.3"
+agent_path = ["{dir}/venv/bin", "{tool_dir}/bin"]   # frida, frida-ps, ...; frida-server-ctl
+
+# frida-server for arm64 Android, which covers both physical phones and the
+# arm64 emulator images used on Apple Silicon.
+[[install.artifacts]]
+url = "https://github.com/frida/frida/releases/download/17.7.3/frida-server-17.7.3-android-arm64.xz"
+sha256 = "1dfb355eb4b24c8234d4ee6ec6669e947a39fb370ae1da28b7895e00883d27b4"
+unpack = "xz"
+
+[install.python]
+packages = ["frida==17.7.3", "frida-tools==14.6.0"]   # 14.6.0 is the last to accept 17.7.3
+
+[paths]
+executable = "{dir}/venv/bin/frida"
+server = "{dir}/frida-server-17.7.3-android-arm64"
+
+[[check]]
+command = ["{executable}", "--version"]
+expect = '^17\.7\.3$'
+
+[[check]]
+command = ["file", "{server}"]
+expect = 'ELF 64-bit LSB .*ARM aarch64'

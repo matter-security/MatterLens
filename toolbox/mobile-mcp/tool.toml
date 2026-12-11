@@ -1,0 +1,16 @@
+description = "Mobile MCP: drives Android devices and emulators over adb (screen, taps, apps, logs)."
+kind = "npm"
+version = "1.0.17"
+
+[install]
+package = "@mobilenext/mobile-mcp"
+
+[paths]
+executable = "{dir}/node_modules/.bin/mcp-server-mobile"
+
+[check]
+command = ["{node}", "-e", "console.log(require('{dir}/node_modules/@mobilenext/mobile-mcp/package.json').version)"]
+expect = '^1\.0\.17$'
+
+[mcp]
+command = ["{executable}"]

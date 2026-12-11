@@ -1,0 +1,14 @@
+{
+  "name": "@matterlens/matter-virtual-device-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/device.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@matter/main": "0.18.0",
+    "qrcode": "1.5.4"
+  }
+}

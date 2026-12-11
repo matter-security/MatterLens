@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Switch HTTP Toolkit's interception of one Android phone on or off (see ../README.md).
+
+    intercept status <serial>
+    intercept off <serial> [--reason TEXT]
+    intercept on  <serial> [--reason TEXT]
+
+It does what HTTP Toolkit's "Android device via ADB" does, through the HTTP
+Toolkit Android app's ACTIVATE / DEACTIVATE intents: `on` reads the running
+proxy's port and certificate fingerprint from HTTP Toolkit (which must be
+running on the Mac), sets up the adb reverse tunnel and starts the app's VPN;
+`off` stops the VPN. Afterwards it checks the result (VPN state, internet
+reachable) and exits non-zero if the phone did not end up as asked.
+
+Each switch is appended to $MATTERLENS_INTERCEPTION_LOG when set (a profile
+run sets it to the session's interception.jsonl), so that gaps in the
+session's traffic record are explained.
+"""
+
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import os
+import re
+import shlex
+import shutil
+import subprocess
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+REPOSITORY = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(REPOSITORY / "src"))
+
+APP = "tech.httptoolkit.android.v1"
+SERVICE_PACKAGE = "tech.httptoolkit.android"     # its VPN service's package
+MAIN_ACTIVITY = f"{APP}/tech.httptoolkit.android.MainActivity"
+EMULATOR_HOST_IPS = ["10.0.2.2", "10.0.3.2"]     # as HTTP Toolkit's own ADB interceptor
+LOG_ENV = "MATTERLENS_INTERCEPTION_LOG"
+# A real HTTP request: through the VPN, ping may be answered locally.
+INTERNET_CHECK = ("(printf 'GET /generate_204 HTTP/1.1\\r\\nHost: connectivitycheck.gstatic.com"
+                  "\\r\\nConnection: close\\r\\n\\r\\n'; sleep 4) | toybox nc -w 8 "
+                  "connectivitycheck.gstatic.com 80 | head -1")
+
+
+class InterceptError(Exception):
+    pass
+
+
+def adb_executable() -> str:
+    executable = os.environ.get("MATTERLENS_ADB") or shutil.which("adb")
+    if not executable:
+        raise InterceptError("adb not found")
+    return executable
+
+
+def adb(serial: str, *args: str, timeout: float = 60) -> str:
+    result = subprocess.run([adb_executable(), "-s", serial, *args], capture_output=True,
+                            text=True, timeout=timeout)
+    if result.returncode != 0:
+        raise InterceptError(f"adb {' '.join(args[:3])} failed: "
+                             f"{(result.stderr or result.stdout).strip()}")
+    return result.stdout
+
+
+def vpn_up(serial: str) -> bool:
+    services = adb(serial, "shell", f"dumpsys activity services {SERVICE_PACKAGE}")
+    tun = adb(serial, "shell", "ip -br addr show tun0 2>/dev/null || true")
+    return "ProxyVpnService" in services and "tun0" in tun
+
+
+def internet_ok(serial: str) -> bool:
+    try:
+        return "204" in adb(serial, "shell", INTERNET_CHECK, timeout=30)
+    except (InterceptError, subprocess.TimeoutExpired):
+        return False
+
+
+def proxy_config() -> dict:
+    """The running proxy's port, certificate (SPKI) fingerprint and addresses."""
+    from matterlens.profiling.traffic import HttpToolkitSource
+    from matterlens.tooling import ToolError, load_tools
+    try:
+        executable = load_tools()["http-toolkit"].path("executable")
+    except (ToolError, KeyError) as error:
+        raise InterceptError(f"HTTP Toolkit is not set up: {error}") from error
+    source = HttpToolkitSource((str(executable), "mcp"))
+    try:
+        config = source._tool("proxy_get-config")
+    except RuntimeError as error:
+        raise InterceptError(f"cannot reach HTTP Toolkit: {error}") from error
+    finally:
+        source.close()
+    if not config or not config.get("httpProxyPort"):
+        raise InterceptError("HTTP Toolkit is not running on the Mac (no proxy); a person must open it")
+    return config
+
+
+def activate_url(config: dict) -> str:
+    """The URL HTTP Toolkit's ADB interceptor sends with the ACTIVATE intent."""
+    port = int(config["httpProxyPort"])
+    params = {
+        "addresses": EMULATOR_HOST_IPS + list(config.get("externalNetworkAddresses") or []),
+        "port": port,
+        "localTunnelPort": port,
+        "enableSocks": False,
+        "certFingerprint": config["certFingerprint"],
+    }
+    # HTTP Toolkit's urlSafeBase64 replaces only the first '+' and '/'; do the same.
+    data = (base64.b64encode(json.dumps(params, separators=(",", ":")).encode()).decode()
+            .replace("+", "-", 1).replace("/", "_", 1))
+    return f"https://android.httptoolkit.tech/connect/?data={data}"
+
+
+def wait_for(condition, seconds: float) -> bool:
+    deadline = time.monotonic() + seconds
+    while time.monotonic() < deadline:
+        if condition():
+            return True
+        time.sleep(1)
+    return condition()
+
+
+def log(serial: str, action: str, result: str, reason: str | None) -> None:
+    path = os.environ.get(LOG_ENV)
+    if not path:
+        return
+    entry = {"time": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+             "phone": serial, "action": action, "result": result, "reason": reason}
+    with open(path, "a", encoding="utf-8") as stream:
+        stream.write(json.dumps(entry) + "\n")
+
+
+def foreground_package(serial: str) -> str | None:
+    """The package of the activity in front, if any."""
+    out = adb(serial, "shell", "dumpsys activity activities | grep -m1 topResumedActivity")
+    match = re.search(r" ([\w.]+)/[\w.$]+", out)
+    return match.group(1) if match else None
+
+
+def bring_back(serial: str, package: str | None) -> None:
+    """Put the app that was in front back in front: switching interception
+    brings HTTP Toolkit's app forward, and a later tap would land on it."""
+    if not package or package.startswith(SERVICE_PACKAGE):
+        return
+    try:
+        adb(serial, "shell", "monkey", "-p", package, "-c", "android.intent.category.LAUNCHER", "1")
+        wait_for(lambda: foreground_package(serial) == package, 5)
+    except (InterceptError, subprocess.TimeoutExpired):
+        pass                                    # best effort; the switch itself succeeded
+
+
+def status(serial: str) -> str:
+    return (f"{serial}: {'intercepted' if vpn_up(serial) else 'not intercepted'}, "
+            f"internet {'reachable' if internet_ok(serial) else 'unreachable'}")
+
+
+def switch_off(serial: str) -> None:
+    if vpn_up(serial):
+        adb(serial, "shell", "am", "start", "-n", MAIN_ACTIVITY)      # intents need it in front
+        adb(serial, "shell", "am", "start", "-W", "-a", "tech.httptoolkit.android.DEACTIVATE")
+        if not wait_for(lambda: not vpn_up(serial), 20):
+            raise InterceptError("the VPN is still up after DEACTIVATE")
+    try:
+        port = int(proxy_config()["httpProxyPort"])
+        adb(serial, "reverse", "--remove", f"tcp:{port}")
+    except InterceptError:
+        pass                                    # no tunnel, or HTTP Toolkit is not running
+    if not internet_ok(serial):
+        raise InterceptError("interception is off but the phone has no internet; check its Wi-Fi")
+
+
+def switch_on(serial: str) -> None:
+    config = proxy_config()
+    port = int(config["httpProxyPort"])
+    try:
+        adb(serial, "reverse", f"tcp:{port}", f"tcp:{port}")
+    except InterceptError:
+        pass                                    # the phone can reach the Mac over the LAN instead
+    adb(serial, "shell", "am", "start", "-n", MAIN_ACTIVITY)
+    adb(serial, "shell", "am start -W -a tech.httptoolkit.android.ACTIVATE -d "
+        + shlex.quote(activate_url(config)))
+    if not wait_for(lambda: vpn_up(serial), 30):
+        raise InterceptError("the VPN did not come up (a consent dialog on the phone? "
+                             "the HTTP Toolkit app not installed?)")
+    if not wait_for(lambda: internet_ok(serial), 20):
+        raise InterceptError(f"the VPN is up but traffic does not get through the proxy "
+                             f"(port {port}); is HTTP Toolkit still running?")
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("action", choices=("status", "on", "off"))
+    parser.add_argument("serial", help="adb serial of the phone")
+    parser.add_argument("--reason", help="why, for the session's record")
+    args = parser.parse_args(argv)
+    try:
+        if args.action == "status":
+            print(status(args.serial))
+            return 0
+        front = foreground_package(args.serial)
+        try:
+            (switch_on if args.action == "on" else switch_off)(args.serial)
+        finally:
+            bring_back(args.serial, front)
+    except (InterceptError, subprocess.TimeoutExpired) as error:
+        if args.action != "status":
+            log(args.serial, args.action, f"failed: {error}", args.reason)
+        print(f"intercept {args.action} {args.serial}: {error}", file=sys.stderr)
+        return 1
+    log(args.serial, args.action, "ok", args.reason)
+    print(status(args.serial))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

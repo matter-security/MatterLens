@@ -1,0 +1,5 @@
+[{"label":"G-passcode-l1","api":"smartlife.m.matter.derivation.passcode.get","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","forceRefresh":false}},
+ {"label":"G-aclsync-l1","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}},
+ {"label":"G-aclsync-l2","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"eb91ea9pwfqcb2b9"}},
+ {"label":"G-devauth-l1","api":"m.life.app.matter.device.auth","v":"2.0","post":{"devId":"ebbda3ylahjj5zbo"}},
+ {"label":"G-sharednoc-l1","api":"smartlife.m.matter.noc.issue","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo","pubKey":"BEmQNxY2cvwEW/8FrgpMer875Psnwi42Lbp4Ocfo07HRqiFA6IAj+qB7dwEvGPRCbMN8493CKAf0R8bBAn3VPLk="}}]

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11T00:52:35.065Z",
+  "device": {
+    "uniqueId": "ms-light2-cc407080",
+    "port": 5541,
+    "discriminator": 1453,
+    "vendorId": "0xFFF1",
+    "productId": "0x8000",
+    "productName": "Matter Light"
+  },
+  "commissioned": true,
+  "pairingCodes": {
+    "manualPairingCode": "12569936841",
+    "qrPairingCode": "MT:Y.K90C0R155-YA2IA10"
+  },
+  "commissioningWindow": {
+    "status": "WindowNotOpen",
+    "adminFabricIndex": null,
+    "adminVendorId": null
+  },
+  "fabrics": [
+    {
+      "fabricIndex": 1,
+      "fabricId": "0x26607C5",
+      "nodeId": "0x100000005",
+      "vendorId": "0x125D",
+      "label": "Tuya",
+      "ipkEpochKey": "7468696e67636c6970736d6174746572",
+      "operationalIpk": "3c0c79d828aa6e2f81b07ef4844e8f04"
+    }
+  ],
+  "nocs": [
+    {
+      "fabricIndex": 1,
+      "noc": {
+        "subject": {
+          "nodeId": "0x100000005",
+          "fabricId": "0x26607C5"
+        },
+        "issuer": {
+          "rcacId": "0xCACACACA00000001"
+        },
+        "notBefore": "2026-12-11T00:49:42.000Z",
+        "notAfter": "2046-12-06T00:49:42.000Z"
+      }
+    }
+  ],
+  "trustedRoots": [
+    {
+      "subject": {
+        "rcacId": "0xCACACACA00000001"
+      },
+      "issuer": {
+        "rcacId": "0xCACACACA00000001"
+      },
+      "notBefore": "2023-02-21T08:15:55.000Z",
+      "notAfter": "2043-02-16T08:15:55.000Z"
+    }
+  ],
+  "acl": [
+    {
+      "fabricIndex": 1,
+      "privilege": "Administer",
+      "authMode": "Case",
+      "subjects": [
+        "CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6]",
+        "node 0x00000000059E1314 (94245652)",
+        "node 0x000000000CA280D2 (211976402)"
+      ],
+      "targets": null
+    }
+  ],
+  "sessions": [
+    {
+      "name": "@1:59e1314\u20228600",
+      "peerNodeId": "0x59E1314",
+      "fabricIndex": 1
+    },
+    {
+      "name": "@1:ca280d2\u20228601",
+      "peerNodeId": "0xCA280D2",
+      "fabricIndex": 1
+    },
+    {
+      "name": "@1:ca280d2\u20228602",
+      "peerNodeId": "0xCA280D2",
+      "fabricIndex": 1
+    }
+  ],
+  "onOff": true
+}

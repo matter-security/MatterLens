@@ -1,0 +1,3 @@
+[{"label":"O-role-to-Admin","api":"m.life.group.member.update","v":"4.0","post":{"memberId":318294433,"name":"Guest","role":1}},
+ {"label":"O-members-after-Admin","api":"m.life.group.member.get","v":"3.0","post":{"groupId":"32987xxxx"}},
+ {"label":"O-aclsync-l1-end","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}}]

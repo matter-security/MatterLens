@@ -1,0 +1,41 @@
+{
+  "vendor": "tuya",
+  "runtime": "claude",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "phases": [
+    "fact-mapping",
+    "model-construction"
+  ],
+  "created": "2026-12-11T01:52:05+00:00",
+  "phase_index": 2,
+  "sessions": [
+    {
+      "number": 1,
+      "phase": "fact-mapping",
+      "directory": "sessions/01-fact-mapping",
+      "outcome": "phase_done",
+      "summary": "Read the library, the Acme example, vendor notes and the full Tuya profile; wrote model-notes.md mapping every model-relevant summary fact (F1-F22) to a model element, with assumptions A1-A5 (owner AclWriter timing, single-device-share behavior) and the abstractions; journal lists the construction steps.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "43a4dac4-8442-41b3-a2a2-7b85a84d98d2",
+      "continues": null,
+      "started": "2026-12-11T01:52:05+00:00",
+      "finished": "2026-12-11T01:56:01+00:00"
+    },
+    {
+      "number": 2,
+      "phase": "model-construction",
+      "directory": "sessions/02-model-construction",
+      "outcome": "phase_done",
+      "summary": "Wrote Tuya.tla and Tuya.cfg from model-notes.md (hubless; controller/device/shared-device NOC APIs, member-phone commissioning, acl.sync whole-ACL write, Share over Matter, device and member removal). Structural invariants hold, all six witnesses are reachable, and each shared role finishes (Administrator 223k states in 58 s); model-notes.md updated with the narrowings and abstractions.",
+      "human_request": null,
+      "human_request_id": null,
+      "harness_session_id": "e5f8500e-9868-410f-aa61-6e55ca95d6ba",
+      "continues": null,
+      "started": "2026-12-11T01:56:01+00:00",
+      "finished": "2026-12-11T03:00:03+00:00"
+    }
+  ],
+  "devices_stopped": []
+}

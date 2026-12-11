@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Static recon (session 01) is finished and I ended it as `phase_done`. The facts below come from reading the code; none has been seen at run time yet. The testbed is unchanged: I only read code and took file-hash snapshots of both phones' app storage.\n\n**Who issues the certificates**\n- **Phone NOCs:** the cloud signs them. Each phone sends `m.thing.matter.noc.issue` with `type=2`, its home id (`gid`) and the raw public key of an Android Keystore key (alias `OperationalKeypair`, P-256). It sends no CSR and no key attestation, so nothing proves the phone holds the private key.\n- **When a phone asks:** every account that opens a home containing a Matter device asks for its own NOC, and the app checks no role first. So the guest would ask too.\n- **Device NOCs:** the cloud signs these as well. During commissioning the phone forwards the device's CSR to the same API (`type=1`) with options `matterNodeId` and `needCat`. The device's node id comes from the cloud (`smartlife.m.matter.node.alloc`), which also returns CATs (shared identity tags).\n- **CA keys:** the cloud never sends a CA private key. Native functions that could generate an RCAC/ICAC/NOC on the phone exist in the CHIP library, but nothing in this APK calls them.\n\n**IPK**\n- It is hard-coded: the 16 ASCII bytes `thingclipsmatter` (`bpbbqdb.dpdbqdp`). The same value is used for every home, account and device; the cloud never sends one.\n\n**Commissioning and ACLs**\n- **Commissioner:** the phone commissions the device with its own CHIP controller and sends CommissioningComplete. A second path through Google Play Services' Matter commissioning also exists.\n- **CaseAdminSubject:** set to the commissioning phone's own node id.\n- **ACL after commissioning:** the phone then writes the whole ACL: Administer privilege, CASE, with subjects = its own node id plus the CATs from node allocation.\n- **Third-party devices:** the cloud decides the ACL subjects (`m.thing.device.matter.acl.sync`). The phone writes them and reports them back (`smartlife.m.device.matter.acl.report`).\n\n**Sharing**\n- The home-member APIs (role codes: owner 2, admin 1, member 0) trigger no Matter action in the app. Nothing on the device side responds directly to a role change or a removal.\n- \"Share Over Matter\" gets its pairing passcode from the cloud (`smartlife.m.matter.derivation.passcode.get`), so the cloud knows the passcode for each window the app opens.\n\n**What this means for the next phase**\n- **Traffic:** request bodies are AES-GCM encrypted under a per-session key, so HTTP Toolkit shows only the API name and URL parameters. The Matter fields will need Frida hooks at run time.\n- **App storage:** Matter material is in encrypted MMKV files (`MatterKeyValueStorageManager<uid>` and `thing_matter_kv<uid>`), so their content also needs Frida. Both files already exist on both phones even though the home has no Matter device; I haven't looked inside yet.\n\nThe drafts are `cloud-api.md`, `chip-sdk.md` and `app-data.md`, with 23 evidence files under `evidence/`. `journal.md` lists the run-time checks for scenario-explore and the boundary candidates: role gating on NOC issue, whether `gid` is bound to the caller's membership, NOCs for a public key the phone doesn't hold, caller-chosen `matterNodeId`/`needCat`, and pairing-code APIs called by guest roles.\n\n`tuya-notes.md` shows as modified in git; I only read it, so that change was already there.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 552.318,
+  "steps": 90,
+  "tool_calls": 89,
+  "usage": {
+    "input_tokens": 176,
+    "output_tokens": 51994,
+    "reasoning_tokens": 7063,
+    "cache_read_tokens": 12970534,
+    "cache_write_tokens": 195739,
+    "cost_usd": 5.2006027999999995
+  },
+  "error": null
+}

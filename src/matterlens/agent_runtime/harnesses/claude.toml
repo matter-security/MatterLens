@@ -1,0 +1,13 @@
+description = "Claude Code, the agent harness behind the claude runtime."
+kind = "npm"
+version = "2.1.330"
+
+[install]
+package = "@anthropic-ai/claude-code"
+
+[paths]
+executable = "{dir}/node_modules/.bin/claude"
+
+[check]
+command = ["{executable}", "--version"]
+expect = '^2\.1\.330 '

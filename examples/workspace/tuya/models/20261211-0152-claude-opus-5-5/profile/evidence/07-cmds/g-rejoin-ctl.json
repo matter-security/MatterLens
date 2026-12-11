@@ -1,0 +1,2 @@
+[{"label":"GRJA-node.batch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}},
+ {"label":"GRJA-acl.sync.list","api":"thing.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}]

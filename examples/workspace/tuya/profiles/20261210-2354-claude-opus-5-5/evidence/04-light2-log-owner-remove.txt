@@ -1,0 +1,154 @@
+[MATTERLENS] MARK 2026-12-11T00:46:30+00:00 owner-remove-device
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9548
+  fabricFiltered  false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).UniqueId(0x0012)
+    - endpoint 0  BasicInformation(0x0028).SerialNumber(0x000F)
+    - endpoint 0  BasicInformation(0x0028).ProductLabel(0x000E)
+    - endpoint 0  BasicInformation(0x0028).ProductUrl(0x000D)
+    - endpoint 0  BasicInformation(0x0028).SoftwareVersionString(0x000A)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9548
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).ProductUrl(0x000D) → UnsupportedAttribute (0x86)
+    - endpoint 0  BasicInformation(0x0028).UniqueId(0x0012) = "ms-light2-cc407080" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).SerialNumber(0x000F) = "ms-ms-light2-cc407080" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).ProductLabel(0x000E) = "Matter Light" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).SoftwareVersionString(0x000A) = "0" (version 2314445860)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9549
+  fabricFiltered  false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).HardwareVersionString(0x0008)
+    - endpoint 0  BasicInformation(0x0028).HardwareVersion(0x0007)
+    - endpoint 0  BasicInformation(0x0028).Location(0x0006)
+    - endpoint 0  BasicInformation(0x0028).NodeLabel(0x0005)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9549
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).HardwareVersionString(0x0008) = "0" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).HardwareVersion(0x0007) = 0 (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).Location(0x0006) = "XX" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).NodeLabel(0x0005) = "Matter Light" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).ProductId(0x0004) = 32768 (version 2314445860)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9550
+  fabricFiltered  false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).ProductName(0x0003)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002)
+    - endpoint 0  BasicInformation(0x0028).VendorName(0x0001)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9550
+  moreChunks      false
+  attributes
+    - endpoint 0  BasicInformation(0x0028).ProductName(0x0003) = "Matter Light" (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).VendorId(0x0002) = 65521 (version 2314445860)
+    - endpoint 0  BasicInformation(0x0028).VendorName(0x0001) = "Matter" (version 2314445860)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ READ  Attributes / Events
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9551
+  fabricFiltered  true
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).CurrentFabricIndex(0x0005)
+  events     <none>
+  dataFilters     0
+  eventFilters    0
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  ReportData (read)
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9551
+  moreChunks      false
+  attributes
+    - endpoint 0  OperationalCredentials(0x003E).CurrentFabricIndex(0x0005) = 1 (version 254194109)
+  events     <none>
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ▶ COMMAND  OperationalCredentials.removeFabric
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9552
+  fabricIndex  1
+──────────────────────────────────────────────────────────────────────────────
+
+[MATTERLENS] ◀ RESPONSE  InvokeResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:24424
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 48128 exchange 9552
+  commands
+    - endpoint 0  OperationalCredentials(0x003E).NocResponse(0x0008) = {"statusCode":0,"fabricIndex":1}
+──────────────────────────────────────────────────────────────────────────────
+

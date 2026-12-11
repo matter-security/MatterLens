@@ -1,0 +1,14 @@
+description = "Android Emulator from the Android SDK, running the owner and guest phones."
+kind = "system"
+
+[paths]
+executable = "{home}/Library/Android/sdk/emulator/emulator"
+manage = "{tool_dir}/avd.sh"
+
+[[check]]
+command = ["{executable}", "-version"]
+expect = 'Android emulator version'
+
+[[check]]                        # bridged networking puts the AVD on the LAN for Matter
+command = ["{executable}", "-help"]
+expect = '-vmnet-bridged'

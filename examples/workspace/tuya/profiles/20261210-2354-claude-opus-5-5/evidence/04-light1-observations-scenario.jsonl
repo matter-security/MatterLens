@@ -1,0 +1,21 @@
+{"schemaVersion":1,"timestamp":"2026-12-11T00:35:05.983Z","event":"commissioning_window.status_changed","data":{"status":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:35:23.631Z","event":"access_control.acl_changed","data":{"entryCount":2}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:35:25.624Z","event":"commissioning_window.status_changed","data":{"status":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:35:25.626Z","event":"commissioning.fabric_changed","data":{"fabricIndex":2,"action":"added","fabricCount":2,"aclEntryCount":2,"commissioningWindowStatus":0,"commissionedFabri
+{"schemaVersion":1,"timestamp":"2026-12-11T00:35:34.557Z","event":"commissioning_window.status_changed","data":{"status":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:36:03.340Z","event":"access_control.acl_changed","data":{"entryCount":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:36:03.369Z","event":"commissioning.fabric_changed","data":{"fabricIndex":2,"action":"deleted","fabricCount":1,"aclEntryCount":1,"commissioningWindowStatus":1,"commissionedFab
+{"schemaVersion":1,"timestamp":"2026-12-11T00:36:35.053Z","event":"commissioning_window.status_changed","data":{"status":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:36:35.857Z","event":"commissioning_window.status_changed","data":{"status":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:36:57.887Z","event":"commissioning_window.status_changed","data":{"status":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:36:58.351Z","event":"commissioning_window.status_changed","data":{"status":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:12.096Z","event":"commissioning_window.status_changed","data":{"status":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:12.264Z","event":"commissioning_window.status_changed","data":{"status":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:32.415Z","event":"access_control.acl_changed","data":{"entryCount":2}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:34.317Z","event":"commissioning_window.status_changed","data":{"status":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:34.318Z","event":"commissioning.fabric_changed","data":{"fabricIndex":3,"action":"added","fabricCount":2,"aclEntryCount":2,"commissioningWindowStatus":0,"commissionedFabri
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:51.083Z","event":"access_control.acl_changed","data":{"entryCount":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:37:51.116Z","event":"commissioning.fabric_changed","data":{"fabricIndex":3,"action":"deleted","fabricCount":1,"aclEntryCount":1,"commissioningWindowStatus":0,"commissionedFab
+{"schemaVersion":1,"timestamp":"2026-12-11T00:38:07.175Z","event":"commissioning_window.status_changed","data":{"status":1}}
+[MATTERLENS] MARK 2026-12-11T00:38:20+00:00 owner-app-forcestop-window-open
+{"schemaVersion":1,"timestamp":"2026-12-11T00:43:09.184Z","event":"commissioning_window.status_changed","data":{"status":0}}

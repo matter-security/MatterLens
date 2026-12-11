@@ -1,0 +1,219 @@
+loaded 24520
+loaded 24520
+hooked com.thingclips.smart.android.network.Business
+hooked com.thingclips.smart.android.network.highway.HighwayBusiness
+hooked com.thingclips.smart.android.network.fusion.FusionBusiness
+hooks set 24520
+
+=== 2026-12-11T01:20:22.468Z smartlife.m.product.ui.info.batch.get v1.1 gid=0 [Business]
+>> {"pids":"[{\"pid\":\"oxfcbdwaji8tpbeh\",\"ver\":\"1.0.0\"}]"}
+<< {"result":[{"i18nTime":1787572527619,"id":"oxfcbdwaji8tpbeh","panelConfig":{"bic":[{"code":"timer","selected":false},{"code":"jump_url","selected":false}]},"productVer":"1.0.0","uiInfo":{"appRnVersion
+
+=== 2026-12-11T01:20:22.588Z m.life.ai.product.info v1.0 gid=0 [Business]
+>> {"params":{"pid":"oxfcbdwaji8tpbeh","appVersion":1}}
+<< {"result":{"blackPid":0,"deviceEndBindAiProjectFlag":false,"floatEnabled":1,"floatProject":{"agentKey":"agent_ai_equipment_management","icon":"https://usimagesd1448c85ulz2o4.cdn5th.com/smart/miniprogr
+
+=== 2026-12-11T01:20:22.981Z m.ug.ad.pid.category.check v1.0 gid=0 [Business]
+>> {"pid":"oxfcbdwaji8tpbeh"}
+<< {"result":false,"t":1796952023397,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:23.112Z m.life.app.agent.shortcut.config.list v13.0 gid=0 [Business]
+>> {"agentKey":"agent_ai_equipment_management","devId":"ebbda3ylahjj5zbo","gid":32987xxxx,"pid":"oxfcbdwaji8tpbeh"}
+<< {"result":[{"applicationKey":"agent_ai_equipment_management","applicationType":0,"bubbleActionType":0,"bubbleAgentKey":"agent_ai_equipment_management","bubbleAgentName":"Smart Control","bubbleDesc":"S
+
+=== 2026-12-11T01:20:23.219Z m.life.app.product.agreement.sign.info v1.0 gid=0 [Business]
+>> {"bizId":"ebbda3ylahjj5zbo","productId":"oxfcbdwaji8tpbeh"}
+<< {"result":{"agreeResult":1,"agreementCodeList":[],"bizId":"ebbda3ylahjj5zbo","uid":"az1796938208220Rxxxx"},"t":1796952023637,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:23.811Z m.life.app.product.agreement.parent.authorize.open v1.0 gid=0 [Business]
+>> {"productId":"oxfcbdwaji8tpbeh"}
+<< {"result":false,"t":1796952024235,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:23.899Z m.wearable.sync.switch.get v1.0 gid=0 [Business]
+>> 
+<< {"result":{"enabled":false,"syncType":"all","updateTime":-1},"t":1796952024335,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:24.001Z m.life.device.init.guide.info v1.0 gid=0 [Business]
+>> {"devId":"ebbda3ylahjj5zbo","pid":"oxfcbdwaji8tpbeh"}
+<< {"result":{"imageItemVo":[],"isShow":false,"jump":0,"screenType":0,"triggerType":0,"type":0},"t":1796952024432,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:24.354Z m.ipc.on.app.ai.file.list.get v2.0 gid=0 [Business]
+>> {"fileSubType":"Normal","fileType":"VoiceActivityDetectModel"}
+<< {"result":[{"fileName":"silero_vad_f16.tflite","fileSubType":"Normal","fileType":"VoiceActivityDetectModel","fileUrl":"https://ty-us-storage-permanent.s3.dualstack.us-west-2.amazonaws.com/app/ai/algom
+
+=== 2026-12-11T01:20:24.503Z m.ipc.on.app.ai.file.list.get v2.0 gid=0 [Business]
+>> {"fileSubType":"Normal","fileType":"VoiceActivityDetectModel"}
+<< {"result":[{"fileName":"silero_vad_f16.tflite","fileSubType":"Normal","fileType":"VoiceActivityDetectModel","fileUrl":"https://ty-us-storage-permanent.s3.dualstack.us-west-2.amazonaws.com/app/ai/algom
+
+=== 2026-12-11T01:20:24.773Z smartlife.m.ipc.ui.config.get v1.0 gid=0 [Business]
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":{"settingPanelVersion":"","settingTheme":""},"t":1796952025214,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:24.861Z smartlife.m.ipc.ap.status v1.0 gid=0 [Business]
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":{"businessResult":false},"t":1796952025293,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.027Z s.m.dev.property.get v2.0 gid=0 [Business]
+>> {"bizType":0,"devId":"ebbda3ylahjj5zbo"}
+<< {"result":{},"t":1796952025458,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.152Z s.m.dev.property.get v2.0 gid=0 [Business]
+>> {"bizType":0,"devId":"ebbda3ylahjj5zbo"}
+<< {"result":{},"t":1796952025592,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.176Z tuya.m.dp.statistics.dev.config.get v1.0 gid=32987xxxx [Business]
+>> {"devId":"ebbda3ylahjj5zbo","gwId":"ebbda3ylahjj5zbo"}
+<< {"result":[],"t":1796952025606,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.177Z s.m.linkage.timer.nearest.bat.get v1.0 gid=32987xxxx [Business]
+>> {"bizId":"ebbda3ylahjj5zbo","devId":"ebbda3ylahjj5zbo","gwId":"ebbda3ylahjj5zbo","instruct":"{\"devId\":\"ebbda3ylahjj5zbo\",\"dpIds\":\"101\"}","type":"device"}
+<< {"result":[{}],"t":1796952025611,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.190Z tuya.m.app.panel.info.get v1.0 gid=32987xxxx [Business]
+>> {"devId":"ebbda3ylahjj5zbo","gwId":"ebbda3ylahjj5zbo","productId":"oxfcbdwaji8tpbeh","timestamp":0}
+<< {"result":{},"t":1796952025623,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.200Z tuya.app.buyer.high.power.get v1.0 gid=32987xxxx [Business]
+>> {"devId":"ebbda3ylahjj5zbo","gwId":"ebbda3ylahjj5zbo","input":"{\"deviceId\":\"ebbda3ylahjj5zbo\",\"code\":\"tyabi5pxcv\"}"}
+<< {"result":{"code":"tyabi5pxcv","isBuy":false,"isEnable":false,"uuid":"ebbda3ylahjj5zbo"},"t":1796952025638,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.240Z s.m.dev.property.get v2.0 gid=0 [Business]
+>> {"bizType":0,"devId":"ebbda3ylahjj5zbo"}
+<< {"result":{},"t":1796952025679,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.408Z s.m.dev.dp.get v2.0 gid=32987xxxx [Business]
+>> {"devId":"ebbda3ylahjj5zbo","gwId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"code":"switch","dpId":101,"time":1796948153292,"type":"bool","value":"false"}],"t":1796952025846,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.509Z m.life.smart.panel.recommend.miniprogram v1.0 gid=0 [Business]
+>> {"devId":"ebbda3ylahjj5zbo","extraInfo":{"AIKit":"2.2.1","AIStreamKit":"2.3.2","AVideoKit":"1.0.15","BaseKit":"3.42.3","BasicLibrary":"2.33.7","BizKit":"4.34.1","CategoryCommonBizKit":"6.4.1","DeviceK
+<< {"result":{"activityBottomIcon":"","activityFoldIcon":"","activityTopIcon":"","countdown":0,"expirationTime":4094294400709,"fatigue":604800000},"t":1796952025950,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.611Z m.thing.firmware.upgrade.info.get v1.1 gid=0 [Business]
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[{"controlType":0,"currentVersion":"","devType":0,"disableBleDirectOTA":false,"lastUpgradeTime":0,"timeout":0,"type":0,"typeDesc":"Wired Module","upgradeStatus":0},{"controlType":0,"currentV
+
+=== 2026-12-11T01:20:25.679Z m.ug.ad.position.strategy v2.0 gid=0 [Business]
+>> {"agreeMarket":false,"appVersion":"7.13.3","attStatus":true,"countryCode":"1","gid":32987xxxx,"os":"android","pid":"oxfcbdwaji8tpbeh","posCode":"pos_sidebar","sdkVersion":"7.13.0","timeZoneId":"Americ
+<< {"result":{"adStrategyVO":{},"showAd":false},"t":1796952026116,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.682Z m.wearable.sync.switch.get v1.0 gid=0 [Business]
+>> 
+<< {"result":{"enabled":false,"syncType":"all","updateTime":-1},"t":1796952026124,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:25.780Z m.thing.device.product.check.for.updates v1.0 gid=0 [Business]
+>> {"devId":"ebbda3ylahjj5zbo"}
+<< {"result":[],"t":1796952026220,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:36.829Z smartlife.m.security.home.check v1.0 gid=32987xxxx [Business]
+>> 
+<< {"result":{"alarmState":0,"mode":0,"securityHome":false},"t":1796952037207,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:39.468Z m.scene.rule.delay.time v1.0 gid=0 [Business]
+>> {"endTime":"1799544038791","gid":"32987xxxx","limit":2,"startTime":"1796952038791","timeZoneId":"America/Chicago"}
+<< {"result":{"hasNext":false,"list":[],"pageIndex":1,"pageSize":2},"t":1796952039760,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:39.485Z smartlife.m.msg.notice.switch.status v1.0 gid=0 [Business]
+>> {"type":11}
+<< {"result":true,"t":1796952039787,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:39.559Z m.life.ai.chat.new.dot.get v1.0 gid=0 [Business]
+>> 
+<< {"result":false,"t":1796952039901,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:39.857Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.group.room.map.get","et":"3","params":"aGF76Sip/tqmamyC10laUKzNwXf8Z8HI7I83DXQ1h3d+zl01NiZ4pVR3sC0L","requestId":"b56025cc-96ad-46e7-a962-67455379d7be","sign":"REDACTED"result":[{"result":{"roomGroupMap":{},"rooms":[{"displayOrder":0,"id":182666285,"name":"Living Room"},{"displayOrder":1,"id":182666286,"name":"Study Room"}]},"a":"m.life.group.room.map.get","t":1796
+
+=== 2026-12-11T01:20:40.015Z m.ipc.protect.card.data.get v1.0 gid=0 [Business]
+>> {"homeId":32987xxxx,"timeZone":"America/Chicago"}
+<< {"result":{"defaultDesc":"24/7 smart security diagnosis, detects risks accurately"},"t":1796952040385,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:40.149Z m.life.app.home.page.card.list v2.9 gid=32987xxxx [Business]
+>> {"cardTypes":"diyHome","cloudApiVersion":55,"gid":32987xxxx,"isGray":true,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\":\"1.0.15\",\"AIStreamKit\":\"2.3.2\",\"MapKit\":\"7.12.7\",\"HealthKit\":\"7.11.0\",\"HomeKit\":\"3.27.3\",\"DeviceKit\":\"7.12.12\",\"SweeperKit\":\"2.0.0\",\"MiniKit\":\"3.37.0\",\"WearKit\":\"3.5.9\",\"ThirdAuthKit\":\"1.0.15\",\"MediaPlayerKit\":\"1.0.36\",\"AIKit\":\"2.2.1\",\"PlayNetKit\":\"7.13.21\",\"LightKit\":\"1.0.19\",\"MediaKit\":\"3.7.4\",\"ThirdPartyDeviceKit\":\"1.0.0-rc.4\",\"BasicLibrary\":\"2.33.7\",\"containerVersion\":\"3.57.20\"}","weatherInfo":"{\"gid\":32987xxxx,\"lat\":\"0.0\",\"lon\":\"0.0\"}"}
+<< {"result":{"isAutoInit":false,"isShowGuide":false,"list":[{"cardContentId":"ai_manage","cardName":"Hey Tuya","cardState":1,"cardStyle":3,"cardType":15,"icon":"/smart/app/package/ai/ai_assistant@3x.png","padSortNum":1,"sortNum":1},{"cardContentId":"ebbda3ylahjj5zbo","cardId":334046030,"cardInfo":{},"cardName":"","cardState":1,"cardStyle":2,"cardType":7,"gmtCreate":1796948249,"gmtModified":1796948249,"padSortNum":0,"sortNum":0},{"cardContentId":"eb91ea9pwfqcb2b9","cardId":334062485,"cardInfo":{},"cardName":"","cardState":1,"cardStyle":2,"cardType":7,"gmtCreate":1796950232,"gmtModified":1796950232,"padSortNum":0,"sortNum":0}],"wholeHomeFollowOwner":1},"t":1796952040539,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:40.243Z m.message.device.alarm.nodisturb.list v3.0 gid=0 [Business]
+>> 
+<< {"result":[],"t":1796952040634,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:42.310Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.my.group.device.sort.list","et":"3","params":"G975zOOwzeX0l77+Rx60/aDZT44c/y3b9PdFpezrxTsHsSlfrR+Ht1Nq6VZpIr8=","requestId":"1afc2ff4-bdc2-4c91-be63-e6570596487b","sign":"REDACTED"result":[{"result":[{"bizId":"ebbda3ylahjj5zbo","bizType":6,"displayOrder":2,"homeDisplayOrder":0,"roomId":"182666285"},{"bizId":"eb91ea9pwfqcb2b9","bizType":6,"displayOrder":3,"homeDisplayOrder":1,
+
+=== 2026-12-11T01:20:42.566Z smartlife.m.api.batch.invoke v1.0 gid=32987xxxx [Business]
+>> {"apis":[{"a":"m.life.product.ext.prop.list","et":"3","params":"H/3EXf9ffCw4JedEKE+HWuaSHD/OOMQy810iuT02TTEGVyKJny3Xp/B7UF7T","requestId":"7496d57c-b4f6-49ba-a449-32062ef54280","sign":"REDACTED"result":[{"result":[{"bizAttribute":0,"configMetas":{},"id":"oxfcbdwaji8tpbeh","standardConfig":{"category":"kg","functionSchemaList":[{"mainDpCode":"switch","mainDpType":"Boolean","relationDpIdMaps
+
+=== 2026-12-11T01:20:42.879Z m.life.app.smart.local.device.list v1.1 gid=0 [Business]
+>> {"groupType":"homeGroup","homeId":32987xxxx}
+<< {"result":{},"t":1796952043255,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:44.556Z m.life.app.smart.smart.get.card.info v8.0 gid=0 [Business]
+>> {"cardTypes":"home,smart","homeId":32987xxxx,"kitNameVersion":"{\"P2PKit\":\"7.7.6\",\"BaseKit\":\"3.42.3\",\"CategoryCommonBizKit\":\"6.4.1\",\"IPCKit\":\"7.13.1\",\"BizKit\":\"4.34.1\",\"AVideoKit\"
+<< {"result":{"home":{"contentUrl":"https://buy.tuyaus.com/order","miniprograms":[{"area":"home","desc":"Sense the environment and devices，automatically adjust your home environment","entranceMark":"tyam
+
+=== 2026-12-11T01:20:44.890Z m.iot.independent.application.get v1.1 gid=0 [Business]
+>> {"codes":["tycryc71qaug8at6yt","tyko2ipbcpehi0hwtv","tybuolvpknlsdrlu53"]}
+<< {"result":[],"t":1796952045228,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:44.946Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business]
+>> {"devIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"control":true,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":true,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}],"t":1796952045275,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.163Z m.thing.matter.dp.convert.config.batch.get v1.0 gid=0 [Business]
+>> {"productInfos":"[{\"engineVersion\":\"0.0.9\",\"productId\":\"oxfcbdwaji8tpbeh\",\"version\":\"1.0.2\"}]"}
+<< {"result":[{"latestVersion":"1.0.2","name":"oxfcbdwaji8tpbeh_e1mpoqm4_1.0.2.json","needUpgrade":false,"productId":"oxfcbdwaji8tpbeh","size":441,"type":2,"url":"https://images.tuyaus.com/smart/product/matter/db295b9be1d552b8cbd8653f11f50544"}],"t":1796952045355,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.659Z m.light.rule.query v1.5 gid=32987xxxx [Business]
+>> {"ownerId":32987xxxx,"sceneTypes":"1,2,3,4,5,6,7"}
+<< {"result":[],"t":1796952046013,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.675Z m.light.family.dg.group.id.list v1.0 gid=0 [Business]
+>> {"ownerId":32987xxxx}
+<< {"result":[],"t":1796952046023,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.683Z smartlife.m.light.app.vas.info.get v1.0 gid=0 [Business]
+>> {"code":"LIGHTING_SCENE"}
+<< {"result":{"code":"LIGHTING_SCENE","value":{"expired":false,"mode":1}},"t":1796952046013,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.721Z m.life.app.home.device.hide.list v1.0 gid=0 [Business]
+>> {"homeId":"32987xxxx"}
+<< {"result":[],"t":1796952046064,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.784Z m.scene.recommend.dev.list v1.0 gid=32987xxxx [Business]
+>> {"devIds":"eb91ea9pwfqcb2b9,ebbda3ylahjj5zbo","gid":"32987xxxx","os":"Android"}
+<< {"result":{},"t":1796952046031,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.791Z m.light.detail.rule.query v1.1 gid=32987xxxx [Business]
+>> {"ownerId":32987xxxx,"sceneTypes":"1,2,3,4,5,6,7"}
+<< {"result":[],"t":1796952046104,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.866Z smartlife.m.device.latest.product.warn.info v1.0 gid=32987xxxx [Business]
+>> 
+<< {"result":[],"t":1796952046197,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:45.996Z smartlife.m.matter.device.acl.sync.list v1.0 gid=0 [Business]
+>> {"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}
+<< {"result":[{"deviceId":"eb91ea9pwfqcb2b9","overLimit":false,"syncStatus":0},{"deviceId":"ebbda3ylahjj5zbo","overLimit":false,"syncStatus":1}],"t":1796952046375,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:46.089Z smartlife.m.light.product.ext.info.batch.get v1.0 gid=0 [Business]
+>> {"productIds":["oxfcbdwaji8tpbeh"]}
+<< {"result":[{"lightStandard":false,"productId":"oxfcbdwaji8tpbeh","productType":1,"supportJoinGroupProductIds":["oxfcbdwaji8tpbeh"]}],"t":1796952046447,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:46.642Z m.life.app.iap.check.config.list v1.0 gid=0 [Business]
+>> {"homeId":32987xxxx,"iapEnv":1,"pidList":["oxfcbdwaji8tpbeh","oxfcbdwaji8tpbeh"]}
+<< {"result":[{"entranceId":"tyo1ha959ndl4bfjok","entranceName":"AI玩具未成年用户信息验证","entranceProperty":"","entranceType":5,"forceIap":false,"hideReason":"","show":true},{"entranceId":"AI TOY panel","entrance
+
+=== 2026-12-11T01:20:46.801Z smartlife.m.smartenergy.common.isOpen v1.0 gid=0 [Business]
+>> {"ownerId":32987xxxx}
+<< {"result":{"flag":false,"pid":"l60qh1qmafioc962"},"t":1796952047175,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:46.926Z m.thing.device.matter.acl.sync v1.0 gid=0 [Business]
+>> {"devId":"eb91ea9pwfqcb2b9"}
+<< {"result":[{"privilege":5,"subjects":[-8630780714,211976402]}],"t":1796952047336,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:20:47.188Z smartlife.m.device.ref.info.list v5.2 gid=0 [Business]
+>> {"productIds":"[\"l60qh1qmafioc962\"]","zigbeeGroup":true}
+<< {"result":[{"attribute":4,"bizAttribute":0,"capability":1,"category":"dlq","categoryCode":"wf_dlq","i18nTime":1786503461618,"id":"l60qh1qmafioc962","meshCategory":"","panelConfig":{"bic":[{"code":"tim
+
+=== 2026-12-11T01:20:47.649Z smartlife.m.device.matter.acl.report v1.0 gid=0 [Business]
+>> {"ack":1,"devId":"eb91ea9pwfqcb2b9","subjects":[-8630780714,211976402]}
+<< {"result":true,"t":1796952048061,"success":true,"status":"ok"}

@@ -1,0 +1,86 @@
+12-10 18:18:30.040  7895  7989 I thing-matter: DMG: AccessControl: initializing
+12-10 18:18:30.041  7895  7989 I thing-matter: CTL: JNI_OnLoad() called
+12-10 18:18:30.042  7895  7989 I thing-matter: CTL: Loading Java class references.
+12-10 18:18:30.042  7895  7989 I thing-matter: CTL: Java class references loaded.
+12-10 18:18:30.042  7895  7989 I thing-matter: DL: AndroidChipPlatform JNI_OnLoad() called
+12-10 18:18:30.042  7895  7989 E thing-matter: SPT: JavaVM is already set
+12-10 18:18:30.042  7895  7989 I thing-matter: DL: Loading Java class references.
+12-10 18:18:30.042  7895  7989 I thing-matter: DL: Java class references loaded.
+12-10 18:18:30.042  7895  7989 I thing-matter: DL: BleConnectCallbackJNI_OnLoad
+12-10 18:18:30.042  7895  7989 I thing-matter: DL: Initializing tracing for android
+12-10 18:18:30.047  7895  7989 I thing-matter: DL: (Android JNI) nativeSetNFCCommissioningManager()
+12-10 18:18:30.047  7895  7989 I thing-matter: DL: NFCCommissioningManagerImpl::InitializeWithObject()
+12-10 18:18:30.048  7895  7989 E thing-matter: DIS: Failed to access Discover 'stopDiscover' method
+12-10 18:18:30.049  7895  7989 I thing-matter: DL: NFCCommissioningManagerImpl::_Init()
+12-10 18:18:30.061  7895  7989 I thing-matter: CTL: newDeviceController() called
+12-10 18:18:30.061  7895  7989 I thing-matter: CTL: Setting attestation nonce to random value
+12-10 18:18:30.061  7895  7989 I thing-matter: CTL: Setting CSR nonce to random value
+12-10 18:18:30.061  7895  7989 I thing-matter: CTL: Setting attestation nonce to random value
+12-10 18:18:30.062  7895  7989 I thing-matter: CTL: Setting CSR nonce to random value
+12-10 18:18:30.062  7895  7989 I thing-matter: CTL: KVS: Getting key g/icdfl
+12-10 18:18:30.062  7895  7989 I thing-matter: CTL: Setting attestation nonce to random value
+12-10 18:18:30.062  7895  7989 I thing-matter: CTL: Setting CSR nonce to random value
+12-10 18:18:30.062  7895  7989 I thing-matter: CTL: KVS: Getting key AndroidDeviceControllerKey
+12-10 18:18:30.075  7895  7989 D thing-matter: IN: UDP::Init bind&listen port=27200
+12-10 18:18:30.075  7895  7989 D thing-matter: IN: UDP::Init bound to port=27200
+12-10 18:18:30.075  7895  7989 D thing-matter: IN: UDP::Init bind&listen port=27200
+12-10 18:18:30.075  7895  7989 D thing-matter: IN: UDP::Init bound to port=27200
+12-10 18:18:30.075  7895  7989 D thing-matter: IN: BLEBase::Init - setting/overriding transport
+12-10 18:18:30.075  7895  7989 I thing-matter: CTL: NFCBase::Init
+12-10 18:18:30.075  7895  7989 D thing-matter: IN: TransportMgr initialized
+12-10 18:18:30.075  7895  7989 D thing-matter: FP: Initializing FabricTable from persistent storage
+12-10 18:18:30.075  7895  7989 I thing-matter: CTL: KVS: Getting key g/lkgt
+12-10 18:18:30.077  7895  7989 I thing-matter: TS: Last Known Good Time: 2026-12-10T23:44:12
+12-10 18:18:30.077  7895  7989 I thing-matter: CTL: KVS: Getting key g/fidx
+12-10 18:18:30.078  7895  7989 I thing-matter: CTL: KVS: Getting key f/1/n
+12-10 18:18:30.078  7895  7989 I thing-matter: CTL: KVS: Getting key f/1/r
+12-10 18:18:30.079  7895  7989 I thing-matter: CTL: KVS: Getting key f/1/m
+12-10 18:18:30.080  7895  7989 I thing-matter: FP: Fabric index 0x1 was retrieved from storage. Compressed FabricId 0x74793EECD79FE685, FabricId 0x0000000001E1B4B3, NodeId 0x0000000000010000, VendorId 0x125D
+12-10 18:18:30.080  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/n
+12-10 18:18:30.080  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/r
+12-10 18:18:30.081  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/m
+12-10 18:18:30.081  7895  7989 I thing-matter: FP: Fabric index 0x2 was retrieved from storage. Compressed FabricId 0x0D35F503BCCEADEC, FabricId 0x00000000026607C5, NodeId 0x00000000059E1314, VendorId 0x125D
+12-10 18:18:30.081  7895  7989 I thing-matter: CTL: KVS: Getting key g/fs/c
+12-10 18:18:30.082  7895  7989 I thing-matter: CTL: KVS: Getting key g/gcc
+12-10 18:18:30.082  7895  7989 I thing-matter: CTL: KVS: Getting key g/gdc
+12-10 18:18:30.082  7895  7989 I thing-matter: CTL: KVS: Setting key g/gcc
+12-10 18:18:30.083  7895  7989 I thing-matter: CTL: KVS: Setting key g/gdc
+12-10 18:18:30.084  7895  7989 I thing-matter: DMG: Ember attribute persistence requires setting up
+12-10 18:18:30.085  7895  7989 D thing-matter: CTL: System State Initialized...
+12-10 18:18:30.087  7895  7989 I thing-matter: CTL: Intermediate CA is not needed
+12-10 18:18:30.087  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/r
+12-10 18:18:30.088  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/r
+12-10 18:18:30.089  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/n
+12-10 18:18:30.090  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/r
+12-10 18:18:30.091  7895  7989 I thing-matter: FP: Validating NOC chain
+12-10 18:18:30.121  7895  7989 I thing-matter: FP: NOC chain validation successful
+12-10 18:18:30.121  7895  7989 I thing-matter: FP: Updated fabric at index: 0x2, Node ID: 0x00000000059E1314
+12-10 18:18:30.121  7895  7989 I thing-matter: TS: Last Known Good Time: 2026-12-10T23:44:12
+12-10 18:18:30.121  7895  7989 I thing-matter: TS: New proposed Last Known Good Time: 2026-12-10T23:44:12
+12-10 18:18:30.121  7895  7989 I thing-matter: TS: Retaining current Last Known Good Time
+12-10 18:18:30.121  7895  7989 I thing-matter: CTL: KVS: Getting key g/sri
+12-10 18:18:30.122  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/s/0000000100000000
+12-10 18:18:30.123  7895  7989 I thing-matter: CTL: KVS: Deleting key g/s/A/if571DwMTr2DVlBbRScA==
+12-10 18:18:30.123  7895  7989 I thing-matter: CTL: KVS: Deleting key f/2/s/0000000100000000
+12-10 18:18:30.124  7895  7989 I thing-matter: CTL: KVS: Setting key g/sri
+12-10 18:18:30.124  7895  7989 I thing-matter: CTL: KVS: Setting key g/fs/c
+12-10 18:18:30.124  7895  7989 I thing-matter: CTL: KVS: Setting key f/2/m
+12-10 18:18:30.125  7895  7989 I thing-matter: FP: Metadata for Fabric 0x2 persisted to storage.
+12-10 18:18:30.125  7895  7989 I thing-matter: CTL: KVS: Setting key f/2/n
+12-10 18:18:30.128  7895  7989 I thing-matter: CTL: KVS: Deleting key f/2/i
+12-10 18:18:30.132  7895  7989 I thing-matter: TS: Committing Last Known Good Time to storage: 2026-12-10T23:44:12
+12-10 18:18:30.132  7895  7989 I thing-matter: CTL: KVS: Setting key g/lkgt
+12-10 18:18:30.134  7895  7989 I thing-matter: CTL: KVS: Deleting key g/fs/c
+12-10 18:18:30.135  7895  7989 I thing-matter: CTL: Joined the fabric at index 2. Fabric ID is 0x00000000026607C5 (Compressed Fabric ID: 0D35F503BCCEADEC)
+12-10 18:18:30.135  7895  7989 I thing-matter: CTL: *** Missing DeviceAttestationVerifier configuration at DeviceCommissioner init: using global default, consider passing one in CommissionerInitParams.
+12-10 18:18:30.135  7895  7989 I thing-matter: CTL: Setting up group data for Fabric Index 2 with Compressed Fabric ID:
+12-10 18:18:30.135  7895  7989 D thing-matter: SPT: 0x0d, 0x35, 0xf5, 0x03, 0xbc, 0xce, 0xad, 0xec, 
+12-10 18:18:30.135  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/g
+12-10 18:18:30.135  7895  7989 I thing-matter: CTL: KVS: Getting key f/2/k/0
+12-10 18:18:30.136  7895  7989 I thing-matter: CTL: KVS: Setting key f/2/k/0
+12-10 18:18:30.137  7895  7989 I thing-matter: CTL: Setting attestation nonce to random value
+12-10 18:18:30.137  7895  7989 I thing-matter: CTL: Setting CSR nonce to random value
+12-10 18:18:30.138  7895  8496 I thing-matter: CTL: IO thread starting
+12-10 18:18:30.138  7895  8496 D thing-matter: DL: _OnPlatformEvent
+12-10 18:18:30.140  7895  7989 I thing-matter: CTL: setUseJavaCallbackForNOCRequest() called
+12-10 18:18:30.140  7895  7989 I thing-matter: CTL: setAttestationTrustStoreDelegate() called

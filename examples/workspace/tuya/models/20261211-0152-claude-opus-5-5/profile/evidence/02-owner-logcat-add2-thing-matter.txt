@@ -1,0 +1,8 @@
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  Parsing QRCode: MT:Y.K90C0R155-YA2IA10
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  CommissioningFlow: 0
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  VendorID: 65521
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  Version: 0
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  ProductID: 32768
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  Discriminator: 1453
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  SetUpPINCode: 60367971
+12-10 18:20:04.147  2230  2230 I thing-matter: thing-matter  discoveryCapabilities: [ON_NETWORK]

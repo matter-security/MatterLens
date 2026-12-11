@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Runs chip-tool as built with chip-exp (see ../README.md).
+
+Only chip-tool itself is put on the agent's PATH; chip-exp, built next to it,
+is for PoC synthesis.
+"""
+
+import os
+import sys
+from pathlib import Path
+
+repository = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(repository / "src"))
+from matterlens.tooling import ToolError, load_tools  # noqa: E402
+
+try:
+    executable = load_tools()["matter-chip-tool"].path("executable")
+except ToolError as error:
+    sys.exit(f"chip-tool: {error}")
+os.execv(executable, [executable, *sys.argv[1:]])

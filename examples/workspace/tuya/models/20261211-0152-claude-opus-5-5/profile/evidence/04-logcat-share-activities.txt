@@ -1,0 +1,14 @@
+work/04-guest-logcat.txt:12-10 18:36:34.936 I/ActivityTaskManager( 1652): START u0 {cmp=com.tuya.smart/com.thingclips.smart.device.sharedevice.matter.activity.MatterDeviceShareActivity (has extras)}
+work/04-guest-logcat.txt:12-10 18:37:42.051 I/ActivityTaskManager( 1652): START u0 {flg=0x10000000 cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.ShareDeviceManagerActivity (has extras)}
+work/04-guest-logcat.txt:12-10 18:37:46.393 I/ActivityTaskManager( 1652): START u0 {cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.MatterSharedDetailActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:34:49.083 I/ActivityTaskManager(  545): START u0 {flg=0x10000000 cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.ShareDeviceManagerActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:34:57.650 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.MatterSharedDetailActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:35:05.287 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.device.sharedevice.matter.activity.MatterDeviceShareActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:35:51.616 I/ActivityTaskManager(  545): START u0 {flg=0x10000000 cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.ShareDeviceManagerActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:35:58.636 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.MatterSharedDetailActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:37:11.619 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.device.sharedevice.matter.activity.MatterDeviceShareActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:38:04.156 I/ActivityTaskManager(  545): START u0 {flg=0x10000000 cmp=com.tuya.smart/com.thingclips.smart.sharedevice.ui.AddShareMainActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:38:06.569 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.device.sharedevice.matter.activity.MatterDeviceShareActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:39:24.134 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.activator.matter.ui.ui.MatterDeviceGuideActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:40:38.499 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.device.sharedevice.matter.activity.MatterDeviceShareActivity (has extras)}
+work/04-owner-logcat.txt:12-10 18:45:38.266 I/ActivityTaskManager(  545): START u0 {cmp=com.tuya.smart/com.thingclips.smart.activator.matter.ui.ui.MatterDeviceGuideActivity (has extras)}

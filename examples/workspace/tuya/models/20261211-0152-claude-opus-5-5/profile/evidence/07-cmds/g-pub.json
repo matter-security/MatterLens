@@ -1,0 +1,1 @@
+[{"label":"G-pubkey","eval":"var d=Java.use('com.thingclips.sdk.matter.util.OperationalKeypairDelegate').INSTANCE.value; Java.use('android.util.Base64').encodeToString(d.getPublicKey(),2)"}]

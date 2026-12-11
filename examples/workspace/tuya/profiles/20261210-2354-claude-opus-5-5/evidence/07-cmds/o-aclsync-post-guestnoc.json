@@ -1,0 +1,2 @@
+[{"label":"O-aclsync-l1-afterjoin-post-guestnoc","api":"m.thing.device.matter.acl.sync","v":"1.0","post":{"devId":"ebbda3ylahjj5zbo"}},
+ {"label":"O-aclsynclist-afterjoin-post-guestnoc","api":"smartlife.m.matter.device.acl.sync.list","v":"1.0","post":{"deviceIds":["eb91ea9pwfqcb2b9","ebbda3ylahjj5zbo"]}}]

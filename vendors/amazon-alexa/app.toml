@@ -1,0 +1,18 @@
+# Amazon Alexa Android app under test. The APKs are not committed; they are
+# kept in `local_dir` (under the ignored workspace/).
+
+package = "com.amazon.dee.app"
+version_name = "2.2.676222.0"
+version_code = 961222205
+min_sdk = 29
+target_sdk = 36
+abis = ["arm64-v8a"]
+source = "Google Play install on a test phone (last updated 2026-04-23), pulled with adb on 2026-11-25"
+
+local_dir = "workspace/amazon-alexa/apks/2.2.676222.0"
+install = ["splits/base.apk"]
+# Not packed; a single APK with libCHIPController.so.
+analysis_apk = "splits/base.apk"
+
+[sha256]
+"splits/base.apk" = "2d94c0764e1b4c43e772de1785658e417a774a040dbb7faa9103036fb4830dfe"

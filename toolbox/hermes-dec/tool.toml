@@ -1,0 +1,14 @@
+description = "hermes-dec 0.1.8: disassemble and decompile React Native Hermes bytecode (index.android.bundle), bytecode versions up to 99."
+kind = "python"
+version = "0.1.8"
+agent_path = ["{dir}/venv/bin"]   # hbc-decompiler, hbc-disassembler, hbc-file-parser
+
+[install.python]
+packages = ["hermes-dec==0.1.8"]
+
+[paths]
+executable = "{dir}/venv/bin/hbc-decompiler"
+
+[[check]]
+command = ["{python}", "-c", "import importlib.metadata as m; print(m.version('hermes-dec'))"]
+expect = '^0\.1\.8$'

@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Consolidation is finished and the session is closed with `phase_done`. I didn't touch the testbed this session; every check was against the files on disk.\n\n**Checks**\n- Every relative link in the documents points to an existing file. Four section anchors were broken and are now fixed.\n- I compared the key claims with the raw probe outputs and decoded certificates (`07-*-probes.out`, `08-*-probes.out`, `07-decoded-certs.txt`). They match the documents on: certificate lifetimes (2 hours and 20 years), node ids, CAT values, which role gets `PERMISSION_DENIED`, the node allocator, and the ACL list.\n- **One correction.** Session 05 recorded a \"PASE ACL write\" during the guest's commissioning. It was not a write by the phone: the device created that entry itself from AddNOC (vdev labels it `source local`). Both owner and guest commissionings send exactly one ACL write over the network. Fixed in `chip-sdk.md` and `scenarios/owner-remove-guest.md`.\n- **Outdated statements upgraded.** `cloud-api.md`, `chip-sdk.md` and several scenarios still said things like \"nothing seen at run time\", \"Matter TLV\", \"role differences unknown\", or labelled `control=false` / where the commissioning ACL comes from as inferred. Sessions 07–08 observed these, so the text now says so and cites that evidence. Notes added to the scenarios and the open-question lists were cut down to what is still unresolved.\n\n**`summary.md`** has four sections:\n1. **Cloud APIs**: what each Matter API returns to each role, which caller-chosen fields the cloud checked and which it didn't, and who holds which keys.\n2. **Matter flow**: commissioning and CommissioningComplete, `caseAdminSubject`, the final ACL, everyday CASE control, device removal.\n   - Commissioning windows by role: the owner and an Administrator can open one from the UI. A Common Member cannot, through either the UI or the passcode API. A removed member is refused by the cloud.\n3. **Delegation lifecycle**: what role changes, removal and re-sharing change and what they leave unchanged.\n4. **Not established**: a table of 11 open questions, each with what would settle it. The main ones:\n   - what re-added the re-joined guest's node to the cloud's ACL list in session 07, and what would make its `control` flag true;\n   - what `acl.report` compares against;\n   - whether each app start re-issues the 2-hour controller NOC;\n   - why the guest's device removal sent no RemoveFabric (seen once);\n   - whether a Common Member could open a commissioning window over its own CASE session.\n\nThe journal's open questions and next steps are updated, *Current session* is empty, and `sessions/09-consolidation/end.json` is written. The remaining items need another remove/re-join cycle with hooks running from app start, probes that were skipped on purpose because they change shared state, or a real Tuya-made Matter device.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 255.395,
+  "steps": 26,
+  "tool_calls": 25,
+  "usage": {
+    "input_tokens": 44,
+    "output_tokens": 23391,
+    "reasoning_tokens": 3397,
+    "cache_read_tokens": 2769148,
+    "cache_write_tokens": 119603,
+    "cost_usd": 1.9786495999999998
+  },
+  "error": null
+}

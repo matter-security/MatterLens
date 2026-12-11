@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MatterLens</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="logo">Matter<span>Lens</span></div>
+    <div class="spacer"></div>
+    <span id="global-pending" class="pending-badge hidden"></span>
+    <button id="notify" class="icon-button hidden" title="Get a desktop notification when an agent asks for a person">Enable notifications</button>
+  </header>
+  <div class="layout">
+    <aside class="runs" id="runs"></aside>
+    <main id="main"><div class="empty">Choose a run on the left.</div></main>
+    <aside class="requests" id="requests"></aside>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

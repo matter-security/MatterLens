@@ -1,0 +1,14 @@
+description = "chip-exp: chip-tool extended to act as a controller with existing Matter credentials."
+kind = "system"               # source in source/; build it once (see source/README.md)
+stages = ["validation"]       # PoC synthesis only, never profiling
+agent_path = ["{build}"]
+
+[paths]
+source = "{tool_dir}/source"
+build = "{source}/build"      # toolbox.local.toml may point elsewhere
+executable = "{build}/chip-exp"
+
+[check]
+command = ["{executable}"]    # no arguments: prints usage and exits with 1
+exit_code = 1
+expect = 'Usage:'

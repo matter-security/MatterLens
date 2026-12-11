@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Finding tuya-01 is **confirmed** on the testbed: after the owner removed the guest, a credential the guest had obtained earlier still let it control the owner's light.\n\n1. **Owner adds a light:** the owner's app added the virtual light `t01-light` (device node `0x100000009`). The light's access list gives full admin rights to the device tag `0xFD90/0xBCD6`, the owner's node `0x0CA280D2` and the guest's node.\n2. **Guest gets a certificate as the owner:** I generated a key pair on the host. While the guest was still an Administrator, its app sent Tuya's device-certificate request (`m.thing.matter.noc.issue`, type=1) with the owner's node id and `needCat:true`. I sent it with a Frida script reused from the profile, so it went out with the guest app's own session and signing. The cloud returned a certificate for the owner's node id that carries the device tag, valid for 20 years and signed by the home's root.\n3. **Owner removes the guest:** done in the owner's app. The cloud then refused the same request from the guest (`PERMISSION_DENIED`), but nothing changed on the light.\n4. **Guest controls the light anyway:** a `chip-exp` controller on the host, built from that certificate, opened sessions to the light on the owner's fabric. It read the light's access list, which takes admin rights, and sent Toggle, which succeeded. The light's log shows it switching on.\n\nThe light's log shows the session came from the host's address under the owner's node id with the device tag. The owner's own phone uses the same node id but a different tag (`0xDC54/0xE575`) and a different address. Since no new fabric appears on the device, the owner has nothing in the app to notice.\n\nTwo things differ from the trace: the key pair was made on the host rather than in the guest app, and the owner added the light during the session because the testbed started with no Matter device. Nothing contradicted the profile.\n\n**Testbed state:**\n- The guest re-joined TestHome as Administrator with an invitation code, and I renamed the member back to \"Guest\".\n- `t01-light` stays in the owner's home for the next findings and is now switched on. It shows in the owner's app as the online \"Light123\"; an offline \"Light123\" and \"GuestL2\" are profiling leftovers, not mine.\n- I added no fabrics or access-list entries to the light, and no Frida or other processes I started are still running.\n- The guest's certificate remains valid; its credential file is `tuya-01/scripts/guest-owner-node-noc.json`.\n\nOne tool problem is noted in the journal: started in the background, Frida quit right after launching the app, so the working command runs in the foreground.\n\nFiles are in `tuya-01/`:\n- `report.md`\n- `validation.json`\n- `scripts/`\n- `evidence/`\n\n`journal.md` holds the handover, and `sessions/01-tuya-01/end.json` is set to `phase_done`.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 666.468,
+  "steps": 107,
+  "tool_calls": 124,
+  "usage": {
+    "input_tokens": 160,
+    "output_tokens": 34955,
+    "reasoning_tokens": 4391,
+    "cache_read_tokens": 9922364,
+    "cache_write_tokens": 184872,
+    "cost_usd": 4.1631887999999995
+  },
+  "error": null
+}

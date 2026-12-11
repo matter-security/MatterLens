@@ -1,0 +1,24 @@
+# Aqara Home Android app under test. The APKs are not committed; they are
+# kept in `local_dir` (under the ignored workspace/).
+
+package = "com.lumiunited.aqarahome.play"
+version_name = "6.4.6"
+version_code = 7194
+min_sdk = 26
+target_sdk = 36
+abis = ["arm64-v8a"]
+source = "Google Play install on a test phone (last updated 2026-11-16), pulled with adb on 2026-11-25"
+
+local_dir = "workspace/aqara/apks/6.4.6"
+# Split app: install the original splits together (keeps the vendor signature).
+install = ["splits/base.apk", "splits/split_config.arm64_v8a.apk"]
+# The app is packed (SecNeo / DexHelper): splits/base.apk holds only the
+# loader's classes.dex. For JADX: the dex the app decrypts at run time, dumped
+# from memory with Frida in spawn mode, put back into base.apk in place of the
+# loader (unsigned; see aqara-notes.md, "Packing").
+analysis_apk = "unpacked.apk"
+
+[sha256]
+"splits/base.apk" = "7f30a3ae7225fd83d6fc2fc16bee16175c091f7deffd6734c98c7a030e22f4e2"
+"splits/split_config.arm64_v8a.apk" = "408036b255373cc29ec696613b473e0c357e80b67ebd04e9dca0ffc8c9c2f85a"
+"unpacked.apk" = "8372b4066418444bf56785d19970968788b6b9b33eff2feab20f53746a18f735"

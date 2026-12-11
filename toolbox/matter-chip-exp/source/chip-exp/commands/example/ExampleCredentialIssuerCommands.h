@@ -1,0 +1,155 @@
+/*
+ *   Copyright (c) 2021-2022 Project CHIP Authors
+ *   All rights reserved.
+ *
+ *   Licensed under the Apache License, Version 2.0 (the "License");
+ *   you may not use this file except in compliance with the License.
+ *   You may obtain a copy of the License at
+ *
+ *       http://www.apache.org/licenses/LICENSE-2.0
+ *
+ *   Unless required by applicable law or agreed to in writing, software
+ *   distributed under the License is distributed on an "AS IS" BASIS,
+ *   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ *   See the License for the specific language governing permissions and
+ *   limitations under the License.
+ *
+ */
+
+#pragma once
+
+#include <commands/common/CredentialIssuerCommands.h>
+#include <commands/common/MatterCredentials.h>
+#include <controller/CHIPDeviceControllerFactory.h>
+#include <controller/ExampleOperationalCredentialsIssuer.h>
+#include <credentials/DeviceAttestationCredsProvider.h>
+#include <credentials/attestation_verifier/DefaultDeviceAttestationVerifier.h>
+#include <credentials/attestation_verifier/DeviceAttestationVerifier.h>
+#include <credentials/examples/DeviceAttestationCredsExample.h>
+
+class ExampleCredentialIssuerCommands : public CredentialIssuerCommands
+{
+public:
+    CHIP_ERROR InitializeCredentialsIssuer(chip::PersistentStorageDelegate & storage) override
+    {
+        if (mMode == MatterCredentialMode::kICAC)
+        {
+            return CHIP_NO_ERROR;
+        }
+        return mOpCredsIssuer.Initialize(storage);
+    }
+    CHIP_ERROR ConfigureCredentials(const MatterCredentialConfig & config) override
+    {
+        mMode = config.GetMode();
+        return mMode == MatterCredentialMode::kICAC ? mConfiguredIssuer.Configure(config) : CHIP_NO_ERROR;
+    }
+    CHIP_ERROR SetupDeviceAttestation(chip::Controller::SetupParams & setupParams,
+                                      const chip::Credentials::AttestationTrustStore * trustStore,
+                                      chip::Credentials::DeviceAttestationRevocationDelegate * revocationDelegate) override
+    {
+        chip::Credentials::SetDeviceAttestationCredentialsProvider(chip::Credentials::Examples::GetExampleDACProvider());
+
+        mDacVerifier = chip::Credentials::GetDefaultDACVerifier(trustStore, revocationDelegate);
+        VerifyOrDie(mDacVerifier != nullptr);
+
+        mDacVerifier->EnableCdTestKeySupport(mAllowTestCdSigningKey);
+        mDacVerifier->EnableVerboseLogs(true);
+        setupParams.deviceAttestationVerifier = mDacVerifier;
+
+        return CHIP_NO_ERROR;
+    }
+
+    chip::Controller::OperationalCredentialsDelegate * GetCredentialIssuer() override
+    {
+        // NOC mode imports a complete controller identity (NOC chain + operational key) and never
+        // issues NOCs. DeviceCommissioner::Init nonetheless requires a non-null operational
+        // credentials delegate, so hand back a valid-but-unused delegate: the operational NOC chain
+        // is installed directly via SetupParams, so this delegate's issuing methods are never invoked.
+        if (mMode == MatterCredentialMode::kNOC)
+        {
+            return static_cast<chip::Controller::OperationalCredentialsDelegate *>(&mConfiguredIssuer);
+        }
+        return mMode == MatterCredentialMode::kICAC ? static_cast<chip::Controller::OperationalCredentialsDelegate *>(&mConfiguredIssuer)
+                                                      : static_cast<chip::Controller::OperationalCredentialsDelegate *>(&mOpCredsIssuer);
+    }
+    void SetTargetCATValues(chip::CATValues cats) override
+    {
+        if (mMode == MatterCredentialMode::kICAC)
+        {
+            mConfiguredIssuer.SetTargetCATValues(cats);
+        }
+        else if (mMode == MatterCredentialMode::kDefault)
+        {
+            mOpCredsIssuer.SetCATValuesForNextNOCRequest(cats);
+        }
+    }
+    CHIP_ERROR GenerateControllerNOCChain(chip::NodeId nodeId, chip::FabricId fabricId, const chip::CATValues & cats,
+                                          chip::Crypto::P256Keypair & keypair, chip::MutableByteSpan & rcac,
+                                          chip::MutableByteSpan & icac, chip::MutableByteSpan & noc) override
+    {
+        if (mMode == MatterCredentialMode::kICAC)
+        {
+            return mConfiguredIssuer.GenerateNOCChainAfterValidation(nodeId, fabricId, cats, keypair.Pubkey(), rcac, icac, noc);
+        }
+        VerifyOrReturnError(mMode != MatterCredentialMode::kNOC, CHIP_ERROR_INCORRECT_STATE);
+        return mOpCredsIssuer.GenerateNOCChainAfterValidation(nodeId, fabricId, cats, keypair.Pubkey(), rcac, icac, noc);
+    }
+
+    CHIP_ERROR AddAdditionalCDVerifyingCerts(const std::vector<std::vector<uint8_t>> & additionalCdCerts) override
+    {
+        VerifyOrReturnError(mDacVerifier != nullptr, CHIP_ERROR_INCORRECT_STATE);
+
+        for (const auto & cert : additionalCdCerts)
+        {
+            auto cdTrustStore = mDacVerifier->GetCertificationDeclarationTrustStore();
+            VerifyOrReturnError(cdTrustStore != nullptr, CHIP_ERROR_INCORRECT_STATE);
+            ReturnErrorOnFailure(cdTrustStore->AddTrustedKey(chip::ByteSpan(cert.data(), cert.size())));
+        }
+
+        return CHIP_NO_ERROR;
+    }
+
+    void SetCredentialIssuerOption(CredentialIssuerOptions option, bool isEnabled) override
+    {
+        switch (option)
+        {
+        case CredentialIssuerOptions::kMaximizeCertificateSizes:
+            mUsesMaxSizedCerts = isEnabled;
+            mOpCredsIssuer.SetMaximallyLargeCertsUsed(mUsesMaxSizedCerts);
+            break;
+        case CredentialIssuerOptions::kAllowTestCdSigningKey:
+            mAllowTestCdSigningKey = isEnabled;
+            if (mDacVerifier != nullptr)
+            {
+                mDacVerifier->EnableCdTestKeySupport(isEnabled);
+            }
+            break;
+        default:
+            break;
+        }
+    }
+
+    bool GetCredentialIssuerOption(CredentialIssuerOptions option) override
+    {
+        switch (option)
+        {
+        case CredentialIssuerOptions::kMaximizeCertificateSizes:
+            return mUsesMaxSizedCerts;
+        case CredentialIssuerOptions::kAllowTestCdSigningKey:
+            return mAllowTestCdSigningKey;
+        default:
+            return false;
+        }
+    }
+
+protected:
+    bool mUsesMaxSizedCerts = false;
+    // Starts true for legacy purposes
+    bool mAllowTestCdSigningKey = true;
+
+private:
+    chip::Controller::ExampleOperationalCredentialsIssuer mOpCredsIssuer;
+    ConfiguredOperationalCredentialsIssuer mConfiguredIssuer;
+    MatterCredentialMode mMode = MatterCredentialMode::kDefault;
+    chip::Credentials::DeviceAttestationVerifier * mDacVerifier;
+};

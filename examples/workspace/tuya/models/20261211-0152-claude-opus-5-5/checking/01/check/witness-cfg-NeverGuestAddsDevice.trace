@@ -1,0 +1,40 @@
+VIOLATED NeverGuestAddsDevice (trace of 7 states); 503 distinct states; 1 s
+
+State 1  Initial predicate
+  homeRole = [ownerApp |-> "Owner", guestApp |-> "None"]
+  caseSessions = {}
+  guestInACLList = FALSE
+  entities[cloud] = [keys |-> {[keyPair |-> kRoot, half |-> "private"]}, certs |-> {rcacId}, windowCode |-> "Setup"]
+  entities[ownerApp] = [keys |-> {[keyPair |-> kOwner, half |-> "private"]}, certs |-> {ownerNOCId, rcacId}, epochIPKs |-> {TuyaIPK}, windowCode |-> "Setup", baseMatterRoles |-> {"PASECommissioner"}]
+  entities[guestApp] = [epochIPKs |-> {TuyaIPK}, windowCode |-> "Setup", baseMatterRoles |-> {"PASECommissioner"}]
+  entities[light] = [setupCodeHolders |-> {ownerApp}, keys |-> {[keyPair |-> kLight, half |-> "private"]}, certs |-> {lightNOCId}, installedFabrics |-> {<<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>}, acl |-> {[ fabric |-> <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, privilege |-> 5, authMode |-> "CASE", subjects |-> { [nodeId |-> ownerNodeId, type |-> "Node"], [type |-> "CAT", cat |-> [id |-> 1, version |-> 1]] } ]}, windowCode |-> "Setup", baseMatterRoles |-> {"MatterDevice"}, trustedRoots |-> {rcacId}, fabricIPKs |-> {<< <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, TuyaIPK >>}]
+  entities[guestDevice] = [setupCodeHolders |-> {guestApp}, windowCode |-> "Setup", baseMatterRoles |-> {"MatterDevice"}, commissioningWindow |-> "Open"]
+  paseSessions = {}
+  allocatedKeyPairs = {kLight, kOwner, kRoot}
+  certificates[rcacId] = [nodeId |-> NoNodeId, kind |-> "RCAC", subjectPublicKey |-> [keyPair |-> kRoot, half |-> "public"], issuer |-> SelfSigned, fabricId |-> NoFabricId]
+  certificates[ownerNOCId] = [nodeId |-> ownerNodeId, kind |-> "NOC", subjectPublicKey |-> [keyPair |-> kOwner, half |-> "public"], issuer |-> rcacId, fabricId |-> HomeFabricId]
+  certificates[lightNOCId] = [nodeId |-> lightNodeId, kind |-> "NOC", subjectPublicKey |-> [keyPair |-> kLight, half |-> "public"], issuer |-> rcacId, fabricId |-> HomeFabricId]
+State 2  ShareHome (Tuya)
+  homeRole[guestApp]: "None" -> "Administrator"
+  guestInACLList: FALSE -> TRUE
+State 3  AppGenerateKey (Tuya)
+  entities[guestApp].keys: + [keyPair |-> k4, half |-> "private"]
+  allocatedKeyPairs: + k4
+State 4  CloudIssueControllerNOC (Tuya)
+  entities[guestApp].certs: + c4, rcacId
+  certificates[c4]: <absent> -> [nodeId |-> guestNodeId, cats |-> {}, kind |-> "NOC", subjectPublicKey |-> [keyPair |-> k4, half |-> "public"], issuer |-> rcacId, fabricId |-> HomeFabricId]
+State 5  AddDevice (Tuya)
+  entities[guestDevice].keys: + [keyPair |-> kGD, half |-> "private"]
+  entities[guestDevice].certs: + gdNOCId
+  entities[guestDevice].installedFabrics: + <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>
+  entities[guestDevice].acl: + [ fabric |-> <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, privilege |-> 5, authMode |-> "CASE", subjects |-> {[nodeId |-> guestNodeId, type |-> "Node"]} ]
+  entities[guestDevice].trustedRoots: + rcacId
+  entities[guestDevice].fabricIPKs: + << <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, TuyaIPK >>
+  paseSessions: + [ device |-> guestDevice, commissioner |-> guestApp, associatedFabric |-> <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>> ]
+  allocatedKeyPairs: + kGD
+  certificates[gdNOCId]: <absent> -> [nodeId |-> gdNodeId, cats |-> {}, kind |-> "NOC", subjectPublicKey |-> [keyPair |-> kGD, half |-> "public"], issuer |-> rcacId, fabricId |-> HomeFabricId]
+State 6  EstablishCASEToDevice (Tuya)
+  caseSessions: + [ fabric |-> <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, initiator |-> guestApp, initiatorNOC |-> c4, responderNOC |-> gdNOCId, responder |-> guestDevice ]
+State 7  CompleteCommissioning (Tuya)
+  entities[guestDevice].commissioningWindow: "Open" -> "Closed"
+  paseSessions: - [ device |-> guestDevice, commissioner |-> guestApp, associatedFabric |-> <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>> ]

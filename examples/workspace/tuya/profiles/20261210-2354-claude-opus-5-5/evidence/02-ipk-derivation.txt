@@ -1,0 +1,11 @@
+INPUT SOURCE: cli
+epoch_key (16Bytes)            hex: 7468696e67636c6970736d6174746572
+fabric_id (int)                dec: 40241093
+root_public_key (65Bytes)      hex: 04a4dc93db10e1b82ad51d091e0c007c61c3aaeac8f4bae2b972885f08e12439fccc481d11eae23221f72816bb74530fbd9390832b7f83b207739d99f0a66e5af2
+compressed_fabric_id (8Bytes)  hex: 0d35f503bcceadec
+
+operational_ipk (16Bytes):
+  hex   : 3c0c79d828aa6e2f81b07ef4844e8f04
+  base64: PAx52Ciqbi+BsH70hE6PBA==
+  tlv_b64: FSQBACQCATYDFSQEACUFsW0wBhA8DHnYKKpuL4GwfvSETo8EGBUkBAAkBQAwBhAAAAAAAAAAAAAAAAAAAAAAGBUkBAAkBQAwBhAAAAAAAAAAAAAAAAAAAAAAGBgkBwAY
+  bytes : 60, 12, 121, 216, 40, 170, 110, 47, 129, 176, 126, 244, 132, 78, 143, 4

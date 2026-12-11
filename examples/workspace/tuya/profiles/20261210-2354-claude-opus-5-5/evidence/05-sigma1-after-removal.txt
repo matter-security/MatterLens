@@ -1,0 +1,32 @@
+== light1
+[MATTERLENS] MARK 2026-12-11T00:51:07+00:00 05-owner-removes-guest
+[MATTERLENS] MARK 2026-12-11T00:51:50+00:00 05-guest-restart-after-removal
+[MATTERLENS] MARK 2026-12-11T00:52:06+00:00 05-owner-restart-after-removal
+2026-12-10 18:52:09.880 DEBUG MessageExchange Message « for: SC/Sigma1 id: •unsecured#e17d6a0a47efb25f⇵edca✉08
+[MATTERLENS] MARK 2026-12-11T00:52:19+00:00 05-owner-open-devices-after-removal
+[MATTERLENS] MARK 2026-12-11T00:53:12+00:00 05-reshare
+[MATTERLENS] MARK 2026-12-11T00:53:52+00:00 05-guest-accepts
+[MATTERLENS] MARK 2026-12-11T00:54:39+00:00 05-guest-restart-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:55:32+00:00 05-guest-open-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:56:19+00:00 05-guest-restart2-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:57:18+00:00 05-guest-refresh-after-rejoin
+[MATTERLENS] MARK 2026-12-11T01:00:02+00:00 05-owner-restart-after-reshare
+2026-12-10 19:00:12.729 DEBUG MessageExchange Message « for: SC/Sigma1 id: •unsecured#1d805c631f5192e1⇵980a✉0b
+[MATTERLENS] MARK 2026-12-11T01:00:51+00:00 05-owner-open-after-reshare
+[MATTERLENS] MARK 2026-12-11T01:01:13+00:00 05-guest-restart3
+== light2
+[MATTERLENS] MARK 2026-12-11T00:51:07+00:00 05-owner-removes-guest
+[MATTERLENS] MARK 2026-12-11T00:51:51+00:00 05-guest-restart-after-removal
+[MATTERLENS] MARK 2026-12-11T00:52:06+00:00 05-owner-restart-after-removal
+2026-12-10 18:52:10.114 DEBUG MessageExchange Message « for: SC/Sigma1 id: •unsecured#3cbf487c2e9faef2⇵edcd✉08
+[MATTERLENS] MARK 2026-12-11T00:52:19+00:00 05-owner-open-devices-after-removal
+[MATTERLENS] MARK 2026-12-11T00:53:12+00:00 05-reshare
+[MATTERLENS] MARK 2026-12-11T00:53:52+00:00 05-guest-accepts
+[MATTERLENS] MARK 2026-12-11T00:54:39+00:00 05-guest-restart-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:55:32+00:00 05-guest-open-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:56:19+00:00 05-guest-restart2-after-rejoin
+[MATTERLENS] MARK 2026-12-11T00:57:18+00:00 05-guest-refresh-after-rejoin
+[MATTERLENS] MARK 2026-12-11T01:00:02+00:00 05-owner-restart-after-reshare
+2026-12-10 19:00:13.364 DEBUG MessageExchange Message « for: SC/Sigma1 id: •unsecured#d782aeca8d71140a⇵980d✉0b
+[MATTERLENS] MARK 2026-12-11T01:00:51+00:00 05-owner-open-after-reshare
+[MATTERLENS] MARK 2026-12-11T01:01:13+00:00 05-guest-restart3

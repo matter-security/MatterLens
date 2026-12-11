@@ -1,0 +1,17 @@
+# SmartThings Android app under test. The APK is not committed; it is kept in
+# `local_dir` (under the ignored workspace/).
+
+package = "com.samsung.android.oneconnect"
+version_name = "1.8.54.23"
+version_code = 185423010
+min_sdk = 31
+target_sdk = 36
+abis = ["arm64-v8a", "armeabi-v7a"]
+source = "Google Play update on the guest phone (2026-11-21), pulled with adb on 2026-11-22 and installed on the owner emulator with adb install -r"
+
+local_dir = "workspace/smartthings/apks/1.8.54.23"
+install = ["base.apk"]          # a single APK, no splits
+analysis_apk = "base.apk"
+
+[sha256]
+"base.apk" = "ddd3edf48c3d6c83060e80028e10c3c327059d355cc4d029f01712468b93986f"

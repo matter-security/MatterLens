@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "final_text": "Session 03 is finished: changing the guest from Administrator to Common Member and back changed nothing on the device.\n\nI ran it on light1 and checked the device after each step: right after each change, after restarting both apps, after opening the device on the owner phone, and with the guest toggling the light in both roles.\n\n**What happened on the device**\n- **Nothing changed.** No phone wrote the ACL, and the fabrics, certificates and root CA are exactly as before.\n- **The guest kept full device access as a Common Member.** Its node id `0x059E1314` stayed in the device's Administer entry, and its on/off commands were accepted both over its old CASE session and over a new one after an app restart.\n- **The guest's controller identity doesn't depend on its role.** The node id, CAT `0xDC54/0xE575` and fabric `0x026607C5` were the same in both roles. Both apps reload their certificate chain every time they start, so I can't tell whether the cloud issued a new certificate on restart.\n\n**What happened in the apps**\n- As a Common Member, the guest's device settings page loses Share Device, Share via Matter Gateway, Matter Service and Remove Device. They come back when the role is restored.\n- The \"Use Device\" limit on a Common Member is therefore enforced only in the app's UI. Doing those hidden actions anyway is now listed as a later-phase candidate.\n\n**Still not visible**\n- I still can't see the cloud requests, so I don't know which role-change API the app called or whether the cloud's list of who should be in the ACL changed. No phone ever wrote that list to the device.\n- I made one more Frida attempt. Even a script that does nothing gets the app killed, and the kill comes from its native code, not from its Java code or its crash handler. The likely culprits are `libthing_security.so` and `libthing_session_generation.so`. Cloud traffic stays unreadable until that's solved, which also blocks the next phase.\n\n**Testbed:** the guest is back to Administrator, light1 is unchanged, both apps are on their home page, and HTTP Toolkit interception is still off on both phones.\n\n**Next session:** opening a pairing window (Share Over Matter / Share via Matter Gateway) as the owner and as the Administrator guest, then the Administrator guest deleting a device. Removing the guest comes last because re-sharing may need a person.\n\nThe write-up is in `scenarios/guest-role-change.md`, with updates to `cloud-api.md`, `chip-sdk.md`, `app-data.md` and the journal; `end.json` is set to `continue`.",
+  "harness": "claude",
+  "harness_version": "2.1.330",
+  "model": "claude-opus-5-5",
+  "reasoning_effort": null,
+  "session_id": "REDACTED",
+  "exit_code": 0,
+  "duration_seconds": 509.166,
+  "steps": 102,
+  "tool_calls": 116,
+  "usage": {
+    "input_tokens": 166,
+    "output_tokens": 33664,
+    "reasoning_tokens": 4699,
+    "cache_read_tokens": 10213416,
+    "cache_write_tokens": 154044,
+    "cost_usd": 3.9489792000000006
+  },
+  "error": null
+}

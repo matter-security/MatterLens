@@ -1,0 +1,17 @@
+description = "APKEditor: merges split APKs (base + config splits) into one standard APK."
+kind = "download"
+version = "1.4.9"
+agent_path = ["{tool_dir}/bin"]
+
+[[install.artifacts]]
+url = "https://github.com/REAndroid/APKEditor/releases/download/V1.4.9/APKEditor-1.4.9.jar"
+sha256 = "a9cd40df818845456be6d696de6110c89edf4b0a0580cb83438ed6b25a366e67"
+
+[paths]
+jar = "{dir}/APKEditor-1.4.9.jar"
+executable = "{tool_dir}/bin/apkeditor"
+
+[check]
+command = ["{executable}", "-version"]   # prints the version, exits with 2
+exit_code = 2
+expect = 'APKEditor version 1\.4\.9'

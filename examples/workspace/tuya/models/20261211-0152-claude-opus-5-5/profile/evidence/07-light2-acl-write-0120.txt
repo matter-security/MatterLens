@@ -1,0 +1,51 @@
+2026-12-10 19:20:47.595 DEBUG MessageExchange Message « for: SC/StandaloneAck id: @1:ca280d2•860b⇵d775✉0cf814a8 type: 0x0/0x10 acked: 00083fd4
+2026-12-10 19:20:47.627 DEBUG MessageExchange New exchange « @1:ca280d2•860b⇵d776 protocol: 1 peerSess: 860b SAT: 4s SAI: 300ms SII: 500ms maxTrans: 5 MRP
+2026-12-10 19:20:47.627 DEBUG MessageExchange Message « for: I/WriteRequest id: @1:ca280d2•860b⇵d776✉0cf814a9 type: 0x1/0x6 reqAck size: 61 payload: 1528002801360215370124020024031f24040018360215240105240202360307d6bc90fdfdffffff06d280a20c18340424fe0118181818280324ff0c18
+
+[MATTERLENS] ▶ WRITE  Attributes
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:29236
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34315 exchange 55158
+  timed           false
+  suppressReply   false
+  moreChunks      false
+  attributes
+    - endpoint 0  AccessControl(0x001F).Acl(0x0000) = [{"privilege":5,"authMode":2,"subjects":["0xFFFFFFFDFD90BCD6","0xCA280D2"],"targets":null,"fabricIndex":1}]
+──────────────────────────────────────────────────────────────────────────────
+
+2026-12-10 19:20:47.629 INFO InteractionServer Write « @1:ca280d2•860b⇵d776 0.accessControl.state.acl
+2026-12-10 19:20:47.629 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.630 DEBUG AttributeWriteResponse Writing attribute 0.accessControl.state.acl=[{"privilege":5,"authMode":2,"subjects":["18446744065078770902","211976402"],"targets":null,"fabricIndex":1}]
+2026-12-10 19:20:47.630 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.631 INFO AccessControlServer Register ACL update to be delayed for fabricIndex 1
+2026-12-10 19:20:47.631 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.632 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.632 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.632 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.632 WARN CaseAuthenticatedTag CaseAuthenticatedTag Identifier 0xFD90 SHOULD NOT exceed 0xEFFF. Please choose a lower value.
+2026-12-10 19:20:47.642 DEBUG OccurrenceManager Recorded event #8 eventId: 0 clusterId: 31 endpointId: 0 priority: 1 epochTimestamp: 1796952047642 payload: { changeType: 0, adminNodeId: 94245652, adminPasscodeId: null, latestValue: { privilege: 5, authMode: 2, subjects: [ 18446744065078770902, 211976402 ], targets: null, fabricIndex: 1 }, fabricIndex: 1 }
+
+[MATTERLENS] ▶ ACL WRITE  AccessControl.acl
+──────────────────────────────────────────────────────────────────────────────
+  from      fe80::3458:7b32:7dad:d559%en0:29236
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"
+  subject   node 0x000000000CA280D2 (211976402) + CAT id=0xDC54 ver=0xE575 [0xFFFFFFFDDC54E575]
+  session 34315 exchange 55158
+  entries   1 → 1
+    [0] privilege=Administer(5) authMode=Case(2) fabricIndex=1
+         subjects=CAT id=0xFD90 ver=0xBCD6 [0xFFFFFFFDFD90BCD6] + node 0x000000000CA280D2 (211976402)
+         targets=*
+──────────────────────────────────────────────────────────────────────────────
+
+2026-12-10 19:20:47.643 DEBUG AccessControlServer ACL attribute updated, but interaction still in progress, delaying update of ACL manager for FabricIndex 1
+[MATTERLENS] MATTERLENS_OBSERVATION {"schemaVersion":1,"timestamp":"2026-12-11T01:20:47.643Z","event":"access_control.acl_changed","data":{"entryCount":1}}
+
+[MATTERLENS] ◀ RESPONSE  WriteResponse
+──────────────────────────────────────────────────────────────────────────────
+  to        fe80::3458:7b32:7dad:d559%en0:29236
+  nodeId    0x000000000CA280D2 (211976402)
+  fabric    index 1 id 0x00000000026607C5 label "Tuya"

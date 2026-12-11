@@ -1,0 +1,24 @@
+[project]
+name = "matter-spec-mcp"
+version = "0.1.0"
+description = "MCP server exposing the Matter Core Specification (multi-version) to LLM agents with exact page/section grounding"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.28.1",
+    "pymupdf>=1.28.0",
+    "pysbd>=0.3.4",
+]
+
+[project.scripts]
+matter-spec-mcp = "matter_spec_mcp.server:main"
+matter-spec-pipeline = "matter_spec_mcp.pipeline.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.10.9,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

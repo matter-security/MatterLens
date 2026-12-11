@@ -1,0 +1,9 @@
+[MATTERLENS] MARK 2026-12-11T00:51:07+00:00 05-owner-removes-guest
+[MATTERLENS] MARK 2026-12-11T00:51:51+00:00 05-guest-restart-after-removal
+[MATTERLENS] MARK 2026-12-11T00:52:06+00:00 05-owner-restart-after-removal
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:10.139Z","event":"session.opened","data":{"name":"@1:ca280d2•8602","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:10.159Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•8601","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:10.161Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•8601","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:10.184Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•8602","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+[MATTERLENS] MARK 2026-12-11T00:52:19+00:00 05-owner-open-devices-after-removal
+{"schemaVersion":1,"timestamp":"2026-12-11T00:52:35.013Z","event":"endpoint.on_off_changed","data":{"value":true}}

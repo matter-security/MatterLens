@@ -1,0 +1,14 @@
+description = """HTTP Toolkit: intercepts device traffic. Installed by the HTTP Toolkit desktop app, \
+which must be running; its server updates itself, so the version is not pinned."""
+kind = "system"
+agent_path = ["{tool_dir}/bin"]   # intercept: switch a phone's interception
+
+[paths]
+executable = "{home}/.local/share/httptoolkit-server/client/bin/httptoolkit-server"
+
+[check]
+command = ["{executable}", "--version"]
+expect = '^httptoolkit-server/\d+\.\d+\.\d+'
+
+[mcp]
+command = ["{executable}", "mcp"]

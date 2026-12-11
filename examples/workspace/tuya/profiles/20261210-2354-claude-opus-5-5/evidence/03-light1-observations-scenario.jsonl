@@ -1,0 +1,26 @@
+[MATTERLENS] MARK 2026-12-11T00:25:50+00:00 guest-role-change
+[MATTERLENS] MARK 2026-12-11T00:26:38+00:00 guest-cm-toggle-norestart
+{"schemaVersion":1,"timestamp":"2026-12-11T00:26:38.986Z","event":"endpoint.on_off_changed","data":{"value":true}}
+[MATTERLENS] MARK 2026-12-11T00:26:50+00:00 owner-app-restart
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:00.086Z","event":"session.opened","data":{"name":"@1:ca280d2•147e","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:00.321Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•147c","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:00.323Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•147c","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:00.409Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•147e","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:00.423Z","event":"session.subscriptions_changed","data":{"name":"@1:ca280d2•147e","peerNodeId":"0xca280d2","fabricIndex":1,"activeSubscriptions":2}}
+[MATTERLENS] MARK 2026-12-11T00:27:17+00:00 owner-open-device
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:22.204Z","event":"endpoint.on_off_changed","data":{"value":false}}
+[MATTERLENS] MARK 2026-12-11T00:27:44+00:00 guest-app-restart-cm
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:47.464Z","event":"session.opened","data":{"name":"@1:59e1314•147f","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:47.489Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•147d","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:47.490Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•147d","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:47.513Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•147f","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:27:47.522Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•147f","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":2}}
+[MATTERLENS] MARK 2026-12-11T00:28:40+00:00 guest-cm-toggle-after-restart
+{"schemaVersion":1,"timestamp":"2026-12-11T00:28:41.235Z","event":"endpoint.on_off_changed","data":{"value":true}}
+[MATTERLENS] MARK 2026-12-11T00:29:24+00:00 guest-role-restore-admin
+[MATTERLENS] MARK 2026-12-11T00:29:50+00:00 guest-app-restart-admin
+{"schemaVersion":1,"timestamp":"2026-12-11T00:29:52.482Z","event":"session.opened","data":{"name":"@1:59e1314•1480","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:29:52.554Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•147f","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:29:52.557Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•147f","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":0}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:29:52.746Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•1480","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":1}}
+{"schemaVersion":1,"timestamp":"2026-12-11T00:29:52.762Z","event":"session.subscriptions_changed","data":{"name":"@1:59e1314•1480","peerNodeId":"0x59e1314","fabricIndex":1,"activeSubscriptions":2}}

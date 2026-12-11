@@ -1,0 +1,19 @@
+VIOLATED GuestNeverDelegated (trace of 2 states); 2 distinct states; 1 s
+
+State 1  Initial predicate
+  homeRole = [ownerApp |-> "Owner", guestApp |-> "None"]
+  caseSessions = {}
+  guestInACLList = FALSE
+  entities[cloud] = [keys |-> {[keyPair |-> kRoot, half |-> "private"]}, certs |-> {rcacId}, windowCode |-> "Setup"]
+  entities[ownerApp] = [keys |-> {[keyPair |-> kOwner, half |-> "private"]}, certs |-> {ownerNOCId, rcacId}, epochIPKs |-> {TuyaIPK}, windowCode |-> "Setup", baseMatterRoles |-> {"PASECommissioner"}]
+  entities[guestApp] = [epochIPKs |-> {TuyaIPK}, windowCode |-> "Setup", baseMatterRoles |-> {"PASECommissioner"}]
+  entities[light] = [setupCodeHolders |-> {ownerApp}, keys |-> {[keyPair |-> kLight, half |-> "private"]}, certs |-> {lightNOCId}, installedFabrics |-> {<<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>}, acl |-> {[ fabric |-> <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, privilege |-> 5, authMode |-> "CASE", subjects |-> { [nodeId |-> ownerNodeId, type |-> "Node"], [type |-> "CAT", cat |-> [id |-> 1, version |-> 1]] } ]}, windowCode |-> "Setup", baseMatterRoles |-> {"MatterDevice"}, trustedRoots |-> {rcacId}, fabricIPKs |-> {<< <<[keyPair |-> kRoot, half |-> "public"], HomeFabricId>>, TuyaIPK >>}]
+  entities[guestDevice] = [setupCodeHolders |-> {guestApp}, windowCode |-> "Setup", baseMatterRoles |-> {"MatterDevice"}, commissioningWindow |-> "Open"]
+  paseSessions = {}
+  allocatedKeyPairs = {kLight, kOwner, kRoot}
+  certificates[rcacId] = [nodeId |-> NoNodeId, kind |-> "RCAC", subjectPublicKey |-> [keyPair |-> kRoot, half |-> "public"], issuer |-> SelfSigned, fabricId |-> NoFabricId]
+  certificates[ownerNOCId] = [nodeId |-> ownerNodeId, kind |-> "NOC", subjectPublicKey |-> [keyPair |-> kOwner, half |-> "public"], issuer |-> rcacId, fabricId |-> HomeFabricId]
+  certificates[lightNOCId] = [nodeId |-> lightNodeId, kind |-> "NOC", subjectPublicKey |-> [keyPair |-> kLight, half |-> "public"], issuer |-> rcacId, fabricId |-> HomeFabricId]
+State 2  ShareHome (Tuya)
+  homeRole[guestApp]: "None" -> "Administrator"
+  guestInACLList: FALSE -> TRUE

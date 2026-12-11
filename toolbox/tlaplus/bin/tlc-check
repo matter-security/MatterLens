@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""tlc-check: run TLC on a TLA+ module and print a short result with a
+readable trace (see ../README.md and `tlc-check --help`)."""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "src"))
+from matterlens.formal_analysis.tlc import main  # noqa: E402
+
+sys.exit(main())

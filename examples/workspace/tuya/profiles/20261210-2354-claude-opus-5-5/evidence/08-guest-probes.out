@@ -1,0 +1,52 @@
+loaded 7377
+Spawned `com.tuya.smart`. Resuming main thread!
+hooks set 7377
+
+=== 2026-12-11T01:45:30.596Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953529220,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:45:41.504Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953540261,"success":true,"status":"ok"}
+
+=== 2026-12-11T01:45:51.636Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953550444,"success":true,"status":"ok"}
+
+### PROBE G-nodealloc-ctl 2026-12-11T01:45:54.627Z {"label":"G-nodealloc-ctl","api":"smartlife.m.matter.node.alloc","v":"1.0","gid":32987xxxx,"post":{"uuid":null,"counter":null,"encryptedStr":null,"type":0,"elementId":null,"options":"{\"nodeRecovery\":false}"}}
+
+=== 2026-12-11T01:45:55.099Z smartlife.m.matter.node.alloc v1.0 gid=32987xxxx [Business] PROBE=G-nodealloc-ctl
+>> {"options":"{\"nodeRecovery\":false}","type":0}
+<< {"result":{"cats":[-8630780714],"nodeId":4294967304},"t":1796953553821,"success":true,"status":"ok"}
+### RESULT G-nodealloc-ctl success=true code=null msg=null result={"cats":[-8630780714],"nodeId":4294967304}
+
+### PROBE G-nodebatch 2026-12-11T01:45:55.106Z {"label":"G-nodebatch","api":"smartlife.m.matter.device.node.batch.get","v":"1.0","post":{"devIds":["ebbda3ylahjj5zbo","eb91ea9pwfqcb2b9"]}}
+
+=== 2026-12-11T01:45:55.513Z smartlife.m.matter.device.node.batch.get v1.0 gid=0 [Business] PROBE=G-nodebatch
+>> {"devIds":["ebbda3ylahjj5zbo","eb91ea9pwfqcb2b9"]}
+<< {"result":[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}],"t":1796953554203,"success":true,"status":"ok"}
+### RESULT G-nodebatch success=true code=null msg=null result=[{"control":false,"devId":"eb91ea9pwfqcb2b9","fabricId":40241093,"nodeId":4294967301},{"control":false,"devId":"ebbda3ylahjj5zbo","fabricId":40241093,"nodeId":4294967297}]
+
+=== 2026-12-11T01:46:00.826Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"8370BAB4C3E7530F1CA4ADB61CFFAE1A\",\"uuid\":\"bec52f4c0b075e59\"},{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"bec52f4c0b075e59"},{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953559452,"succe
+
+=== 2026-12-11T01:46:11.294Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"8370BAB4C3E7530F1CA4ADB61CFFAE1A\",\"uuid\":\"bec52f4c0b075e59\"},{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"bec52f4c0b075e59"},{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953569966,"succe
+
+=== 2026-12-11T01:46:22.565Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953581269,"success":true,"status":"ok"}
+
+### PROBE GCM-nodealloc 2026-12-11T01:46:26.659Z {"label":"GCM-nodealloc","api":"smartlife.m.matter.node.alloc","v":"1.0","gid":32987xxxx,"post":{"uuid":null,"counter":null,"encryptedStr":null,"type":0,"elementId":null,"options":"{\"nodeRecovery\":false}"}}
+
+=== 2026-12-11T01:46:27.042Z smartlife.m.matter.node.alloc v1.0 gid=32987xxxx [Business] PROBE=GCM-nodealloc
+>> {"options":"{\"nodeRecovery\":false}","type":0}
+<< {"t":1796953585780,"success":false,"errorCode":"PERMISSION_DENIED","status":"error","errorMsg":"No access"}
+### RESULT GCM-nodealloc success=false code=PERMISSION_DENIED msg=No access result=null
+
+=== 2026-12-11T01:46:33.546Z m.thing.device.bind.status.get.batch v2.0 gid=0 [Business]
+>> {"data":"[{\"encryptValue\":\"9DF6B25CE7544E49B356C0FADC95A16C\",\"uuid\":\"665c9467c8344562\"}]"}
+<< {"result":[{"deviceBind":true,"resetFactory":false,"success":true,"uuid":"665c9467c8344562"}],"t":1796953592332,"success":true,"status":"ok"}
